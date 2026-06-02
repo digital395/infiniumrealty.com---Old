@@ -1,0 +1,12 @@
+services:
+  nodeapp:
+    container_name: infiniumrealty_com
+    image: node:18
+    working_dir: /usr/src/app
+    volumes:
+      - /home/ubuntu/bcb/infiniumrealty_com:/usr/src/app
+    ports:
+      - "4033:4033"
+    command: "npm start"
+    environment:
+      - NODE_ENV=production

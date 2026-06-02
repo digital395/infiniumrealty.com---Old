@@ -1,0 +1,845 @@
+import { Roboto } from "next/font/google";
+import Head from "next/head";
+import TopHeader from "@/components/top-header";
+import Header from "@/components/header";
+import Projects from "@/components/projects";
+import BrandSection from "@/components/brand-section";
+import QueryForm from "@/components/query-form";
+import Footer from "@/components/footer";
+import Link from "next/link";
+import Image from "next/image";
+import Services from "@/components/services";
+import Whatsapp from "@/components/whatsapp";
+
+const inter = Roboto({
+  weight: ["100", "300", "400", "500", "700", "900"],
+  subsets: ["latin"],
+});
+
+export default function OurProjects() {
+  return (
+    <main className={`min-h-screen ${inter.className}`}>
+      <Head>
+        <title>
+          Real Estate Blog | Latest information and updates on property
+          investment | Infinium Realty
+        </title>
+        <meta
+          name="description"
+          content="Stay informed with the latest insights, trends, and tips in real estate on the Infinium blog"
+        />
+        <meta
+          property="og:title"
+          content="Real Estate Blog | Latest information and updates on property investment | Infinium Realty"
+        />
+        <meta
+          property="og:description"
+          content="Stay informed with the latest insights, trends, and tips in real estate on the Infinium blog"
+        />
+        <meta property="og:image" content="/images/blogs/coimbatore.jpg" />
+      </Head>
+      {/* <TopHeader /> */}
+      <Header />
+      <section className="flex flex-col gap-2 container mx-auto pt-12 blue-text">
+        <h1 className="text-center text-xl">Blogs</h1>
+        <div className="flex gap-4 items-center justify-center text-xs">
+          <Link className="underline" href={"/"}>
+            Home
+          </Link>{" "}
+          &gt; <span className="text-gray-400">Blogs</span>
+        </div>
+      </section>
+      <section className="container mx-auto px-4 py-14">
+        <div className="flex flex-col gap-12 justify-start items-start lg:w-2/3 mx-auto">
+          <div className="grid lg:grid-cols-2 gap-12">
+            {/**bolg1 */}
+
+            <div className="relative min-h-[250px]">
+              <Link
+                href={
+                  "/blogs/this-is-what-your-best-life-in-coimbatore-looks-like-and-it-starts-at-rs97-lakhs"
+                }
+              >
+                <Image
+                  src={"/images/blogs/altitude/altitude1x1.webp"}
+                  fill
+                  className="object-cover object-center"
+                />
+              </Link>
+            </div>
+            {/*blog 1 update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link
+                  href={
+                    "/blogs/this-is-what-your-best-life-in-coimbatore-looks-like-and-it-starts-at-rs97-lakhs"
+                  }
+                >
+                  This Is What Your Best Life in Coimbatore Looks Like. And It
+                  Starts at ₹97 Lakhs
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  16<sup>th</sup> May 2026
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+
+              <p className="text-gray-400">
+                There is a moment every homebuyer knows. You walk into a space,
+                look around, and think: yes, this is it. This is the life I have
+                been working towards.
+                <a
+                  className="text-gray-500 "
+                  href="https://altitude.infiniumrealty.com/"
+                >
+                  {" "}
+                  Infinium Altitude
+                </a>{" "}
+                on Sathy Main Road, Ganapathy is built for exactly that moment.
+                Not just a home. A complete lifestyle upgrade in the right
+                location, at a price that makes it possible right now.{" "}
+              </p>
+              <Link
+                href="/blogs/this-is-what-your-best-life-in-coimbatore-looks-like-and-it-starts-at-rs97-lakhs"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+
+            {/**bolg1 completed */}
+
+            {/**bolg2 */}
+            <div className="relative min-h-[250px]">
+              <Link
+                href={
+                  "/blogs/coimbatore-has-been-waiting-for-this-infinium-altitude-on-sathy-main-road-isfinally-here"
+                }
+              >
+                <Image
+                  src={"/images/blogs/altitude/2altitude1x1.webp"}
+                  fill
+                  className="object-cover object-center"
+                />
+              </Link>
+            </div>
+            {/*blog 1 update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link
+                  href={
+                    "/blogs/coimbatore-has-been-waiting-for-this-infinium-altitude-on-sathy-main-road-isfinally-here"
+                  }
+                >
+                  Coimbatore Has Been Waiting for This. Infinium Altitude on
+                  Sathy Main Road Is Finally Here
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  15<sup>th</sup> May 2026
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+
+              <p className="text-gray-400">
+                If you have been looking for luxury apartments in Coimbatore
+                that genuinely deliver on that promise, the wait is over.
+                Infinium Developers has launched Infinium Altitude, a landmark
+                high-rise residential community on Sathy Main Road, Ganapathy,
+                and it is already redefining what premium living looks like in
+                this city.{" "}
+              </p>
+              <Link
+                href="/blogs/coimbatore-has-been-waiting-for-this-infinium-altitude-on-sathy-main-road-isfinally-here"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+            {/**bolg2 completed  */}
+            {/**bolg3 */}
+            <div className="relative min-h-[250px]">
+              <Link
+                href={
+                  "/blogs/infinium-central-16-luxury-premium-mediterranean-style-villas-coimbatore"
+                }
+              >
+                <Image
+                  src={"/images/blogs/award-mobile.jpeg"}
+                  fill
+                  className="object-cover object-center"
+                />
+              </Link>
+            </div>
+            {/*blog 1 update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link
+                  href={
+                    "/blogs/infinium-central-16-luxury-premium-mediterranean-style-villas-coimbatore"
+                  }
+                >
+                  Infinium Central 16: Luxury, Premium & Mediterranean Style
+                  Villas in Coimbatore
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  30<sup>th</sup> January 2026
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+
+              <p className="text-gray-400">
+                Infinium Central 16 is an exclusive villa project that blends
+                heritage, sophistication, and contemporary luxury, redefining
+                premium villas in Coimbatore. Designed for discerning homeowners
+                who value legacy, craftsmanship, and modern comforts, this
+                enclave is more than an address it is a tribute to Coimbatore
+                real estate and the city’s cultural and architectural
+                history.{" "}
+              </p>
+              <Link
+                href="/blogs/infinium-central-16-luxury-premium-mediterranean-style-villas-coimbatore"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+            {/**bolg3 completed*/}
+
+            <div className="relative min-h-[250px]">
+              <Link href={"/blogs/why-nri-coimbatore-real-estate"}>
+                <Image
+                  src={"/images/blogs/infinium-blog471.jpg"}
+                  fill
+                  className="object-cover object-center"
+                />
+              </Link>
+            </div>
+            {/*blog 1 update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link href={"/blogs/why-nri-coimbatore-real-estate"}>
+                  Why NRI Investment in Coimbatore Real Estate Is Growing
+                  Rapidly
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  22<sup>nd</sup> December 2025
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+
+              <p className="text-gray-400">
+                For many Non-Resident Indians (NRIs) from Tamil Nadu, Coimbatore
+                is more than just a city, it’s an emotion. Known for its safety,
+                pleasant climate, strong culture, and welcoming lifestyle,
+                Coimbatore has emerged as one of the top real estate investment
+                destinations for NRIs in South India. Today, NRI investment in
+                Coimbatore real estate is driven by both emotional connection
+                and strong financial returns.{" "}
+              </p>
+              <Link
+                href="/blogs/why-nri-coimbatore-real-estate"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+
+            <div className="relative min-h-[250px]">
+              <Link href={"/blogs/transport-connectivity"}>
+                <Image
+                  src={"/images/blogs/mobile-connectivity.jpg"}
+                  fill
+                  className="object-cover object-center"
+                />
+              </Link>
+            </div>
+            {/*blog 1 update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link href={"/blogs/transport-connectivity"}>
+                  Top Upcoming Developments Shaping the Next Chapter for
+                  Coimbatore
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  22<sup>nd</sup> November 2025
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+
+              <p className="text-gray-400">
+                Coimbatore is poised for a new era of infrastructure-driven
+                growth. With its strong industrial foundation and growing
+                reputation as a tech-friendly city, Coimbatore’s future depends
+                heavily on strategic upgrades in connectivity and urban
+                amenities. This blog highlights key verified developments that
+                are likely to reshape the city’s landscape and potential.{" "}
+              </p>
+              <Link
+                href="/blogs/transport-connectivity"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+            {/*blog 1 update on 25th april start  */}
+            <div className="relative min-h-[250px]">
+              <Link href={"/blogs/lotus-meadows"}>
+                <Image
+                  src={"/images/blogs/lotus-final-392.jpg"}
+                  fill
+                  className="object-cover object-center"
+                />
+              </Link>
+            </div>
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link href={"/blogs/lotus-meadows"}>
+                  The Grand Launch of Lotus Meadows: A New Chapter in Coimbatore
+                  Living
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  12<sup>th</sup> September 2025
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+
+              <p className="text-gray-400">
+                We are thrilled to announce the grand launch of Infinium Lotus
+                Meadows, a premium residential community that redefines luxury
+                living in Coimbatore. Located in the fast-growing and
+                well-connected neighborhood of Saravanampatti. The grand launch
+                event is set for September 12th, 13th, and 14th, offering a
+                unique opportunity to explore this exceptional project. .{" "}
+              </p>
+              <Link
+                href="/blogs/lotus-meadows"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+            <div className="relative min-h-[250px]">
+              <Link href={"/blogs/myth-vs-reality"}>
+                <Image
+                  src={"/images/blogs/myth-400.jpg"}
+                  fill
+                  className="object-cover object-center"
+                />
+              </Link>
+            </div>
+
+            {/*blog 1 update on 25th april start  */}
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link href={"/blogs/myth-vs-reality"}>
+                  Myth vs Reality: What You Need to Know Before Buying an
+                  Apartment - An Infinium Perspective
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  25<sup>th</sup> August 2025
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+
+              <p className="text-gray-400">
+                Buying an apartment is one of life’s biggest dreams. But with
+                glossy advertisements everywhere, constant advice from friends
+                and family and the fear of making the wrong move, it’s easy to
+                fall for myths instead of facts. At Infinium, we’ve met
+                countless homebuyers who started their journey with doubts but
+                ended up making confident, well - informed decisions. Let’s bust
+                some of the common myths around home buying and focus on what
+                really matters. .{" "}
+              </p>
+              <Link
+                href="/blogs/myth-vs-reality"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+
+            {/*blog 1 update on 25th april end  */}
+            <div className="relative min-h-[250px]">
+              <Link
+                href={
+                  "/blogs/top-5-reasons-why-you-should-invest-in-coimbatore-real-estate"
+                }
+              >
+                <Image
+                  src={"/images/blogs/top_5_reasons_to_invest_in_cbe.jpg"}
+                  fill
+                  className="object-cover object-center"
+                />
+              </Link>
+            </div>
+
+            {/*blog 1 update on 25th april start  */}
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link
+                  href={
+                    "/blogs/top-5-reasons-why-you-should-invest-in-coimbatore-real-estate"
+                  }
+                >
+                  Top 5 - Reasons Why You Should Invest in Coimbatore Real
+                  Estate
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  24<sup>th</sup> April 2025
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+
+              <p className="text-gray-400">
+                Coimbatore, which is also known as the “Manchester of South
+                India”, has become a prospect for premium real estate
+                investment. Discover why the city is the ideal place for you to
+                make the leap, whether as a first-time homebuyer or experienced
+                investor, combining growth, affordability, and lifestyle.
+                Continuing on that note, here is a low down on the top five
+                reasons why Coimbatore deserves a spot on your real estate
+                radar.{" "}
+              </p>
+              <Link
+                href="/blogs/top-5-reasons-why-you-should-invest-in-coimbatore-real-estate"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+            {/*blog 2 update on 25th april end  */}
+            <div className="relative min-h-[250px]">
+              <Link
+                href={
+                  "/blogs/sky-high-living-exclusive-living-for-those-who-demand-the-best"
+                }
+              >
+                <Image
+                  src={"/images/blogs/Blog-banner-sky9.jpg"}
+                  fill
+                  className="object-cover object-center"
+                />
+              </Link>
+            </div>
+
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link
+                  href={
+                    "/blogs/sky-high-living-exclusive-living-for-those-who-demand-the-best"
+                  }
+                >
+                  Sky High Living: Exclusive Living for those who demand the
+                  Best
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  29<sup>th</sup> Nov 2024
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+              <p className="text-gray-400">
+                In the heart of Coimbatore, a city known for its rich cultural
+                heritage and rapid modernization, lies a residential haven that
+                redefines the concept of premium living. Launching Infinium
+                Sky9, a majestic 2 and 3 BHK apartment located on
+                Veeriyampalayam Road, Goldwins, just a stone's throw away from
+                Avinashi Road.{" "}
+              </p>
+              <Link
+                href="/blogs/sky-high-living-exclusive-living-for-those-who-demand-the-best"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+          </div>
+
+          <div className="grid lg:grid-cols-2 gap-12">
+            <div className="relative min-h-[250px]">
+              <Link
+                href={
+                  "/blogs/infinium-crimson-crest-luxury-living-peelamedu-coimbatore/"
+                }
+              >
+                <Image
+                  src={"/images/blogs/Blog1.jpg"}
+                  fill
+                  className="object-cover object-center"
+                />
+              </Link>
+            </div>
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link
+                  href={
+                    "/blogs/infinium-crimson-crest-luxury-living-peelamedu-coimbatore/"
+                  }
+                >
+                  Launching Infinium Crimson Crest: A New Benchmark for
+                  Astounding Living in Coimbatore
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  17<sup>th</sup> Oct 2024
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+              <p className="text-gray-400">
+                At Infinium Developers, we are thrilled to announce the launch
+                of Infinium Crimson Crest, premier 2 and 3 BHK apartments in
+                Coimbatore that set a new standard for premium living.
+              </p>
+              <Link
+                href="/blogs/infinium-crimson-crest-luxury-living-peelamedu-coimbatore/"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+          </div>
+
+          <div className="grid lg:grid-cols-2 gap-12">
+            <div className="relative min-h-[250px]">
+              <Link
+                href={
+                  "/blogs/launching-central-16-all-things-you-need-to-know/"
+                }
+              >
+                <Image
+                  src={"/images/blogs/reality.jpg"}
+                  fill
+                  className="object-cover"
+                />
+              </Link>
+            </div>
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link
+                  href={
+                    "/blogs/launching-central-16-all-things-you-need-to-know/"
+                  }
+                >
+                  From Concept to Reality: All things you need to know about our
+                  Soon-to-Be-Launched Project
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  13<sup>th</sup> Aug 2024
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+              <p className="text-gray-400">
+                At Infinium Developers, we are delighted to unveil our latest
+                project: Infinium Central 16, a collection of luxurious
+                Mediterranean-style villas situated in the heart of Coimbatore.
+              </p>
+              <Link
+                href="/blogs/launching-central-16-all-things-you-need-to-know/"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+          </div>
+
+          <div className="grid lg:grid-cols-2 gap-12">
+            <div className="relative min-h-[250px]">
+              <Link
+                href={"/blogs/reasons-to-invest-in-coimbatore-prime-location/"}
+              >
+                <Image
+                  src={"/images/blogs/coimbatore.jpg"}
+                  fill
+                  className="object-cover"
+                />
+              </Link>
+            </div>
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link
+                  href={
+                    "/blogs/reasons-to-invest-in-coimbatore-prime-location/"
+                  }
+                >
+                  Why Coimbatore Is the Best Place to Invest in Real Estate: A
+                  City of Opportunities
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  05<sup>th</sup> Jun 2023
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+              <p className="text-gray-400">
+                When it comes to real estate investment, choosing the right
+                location is crucial for long-term growth and returns.
+              </p>
+              <Link
+                href="/blogs/reasons-to-invest-in-coimbatore-prime-location/"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+          </div>
+
+          <div className="grid lg:grid-cols-2 gap-12">
+            <div className="relative min-h-[250px]">
+              <Link href={"/blogs/benefits-of-home-loans-in-india/"}>
+                <Image
+                  src={"/images/blogs/home-loan.jpg"}
+                  fill
+                  className="object-cover"
+                />
+              </Link>
+            </div>
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link href={"/blogs/benefits-of-home-loans-in-india/"}>
+                  Unlocking the Power of Home Loans: Exploring the Benefits in
+                  India
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  07<sup>th</sup> Jun 2023
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+              <p className="text-gray-400">
+                Buying a home is a significant milestone in one's life, and for
+                most people, it requires financial support
+              </p>
+              <Link
+                href="/blogs/benefits-of-home-loans-in-india/"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+      <Whatsapp />
+    </main>
+  );
+}
