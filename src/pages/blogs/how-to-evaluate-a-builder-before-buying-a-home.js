@@ -100,7 +100,7 @@ export default function OurProjects() {
               </div>
               <div className="relative min-h-[300px] lg:min-h-[500px] w-full lg:w-full mx-auto">
                 <Image
-                  src={"/images/blogs/5.webp"}
+                  src={"/images/blogs/8.webp"}
                   fill
                   className="object-contain object-right"
                 />
