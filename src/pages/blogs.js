@@ -51,8 +51,344 @@ export default function OurProjects() {
       </section>
       <section className="container mx-auto px-4 py-14">
         <div className="flex flex-col gap-12 justify-start items-start lg:w-2/3 mx-auto">
+           
+        
           <div className="grid lg:grid-cols-2 gap-12">
+ <div className="relative min-h-[250px]">
+              <Link
+                href={
+                  "/blogs/how-to-evaluate-a-builder-before-buying-a-home"
+                }
+              >
+                <Image
+                  src={"/images/blogs/5.webp"}
+                  fill
+                  className="object-cover object-center"
+                />
+              </Link>
+            </div>
+            {/*blog 1 update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link
+                  href={
+                    "/blogs/how-to-evaluate-a-builder-before-buying-a-home"
+                  }
+                >
+                 How to Evaluate a Builder Before Buying a Home
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  28<sup>th</sup> June 2026
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+
+              <p className="text-gray-400">
+       Avoiding wrong developers saves stress, making it vital to learn how to evaluate a builder before buying a home. When filtering the best builders in Coimbatore, check past delivery records. A solid builder credibility checklist helps you partner with trusted teams like Infinium Realty at Infinium Altitude.
+         {/* <a
+                  className="text-gray-500 "
+                  href="https://altitude.infiniumrealty.com/"
+                >
+                  {" "}
+                  Infinium Altitude
+                </a>{" "}
+                on Sathy Main Road, Ganapathy is built for exactly that moment.
+                Not just a home. A complete lifestyle upgrade in the right
+                location, at a price that makes it possible right now.{" "} */}
+              </p>
+              <Link
+                href="/blogs/how-to-evaluate-a-builder-before-buying-a-home"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+
+            <div className="relative min-h-[250px]">
+              <Link
+                href={
+                  "/blogs/premium-apartments-in-ganapathy"
+                }
+              >
+                <Image
+                  src={"/images/blogs/4.webp"}
+                  fill
+                  className="object-cover object-center"
+                />
+              </Link>
+            </div>
+            {/*blog 1 update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link
+                  href={
+                    "/blogs/premium-apartments-in-ganapathy"
+                  }
+                >
+                  Secure Your Value in Apartments in Ganapathy
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  21<sup>st</sup> June 2026
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+
+              <p className="text-gray-400">
+        Ganapathy is a fully developed micro-city with established infrastructure. Buyers choose modern apartments in Ganapathy because the location offers instant daily utility and strong connectivity. Those tracking luxury apartments on Sathy Main Road favor this area for its rapid growth. Infinium Altitude by Infinium Realty offers the perfect property investment in Ganapathy.                {/* <a
+                  className="text-gray-500 "
+                  href="https://altitude.infiniumrealty.com/"
+                >
+                  {" "}
+                  Infinium Altitude
+                </a>{" "}
+                on Sathy Main Road, Ganapathy is built for exactly that moment.
+                Not just a home. A complete lifestyle upgrade in the right
+                location, at a price that makes it possible right now.{" "} */}
+              </p>
+              <Link
+                href="/blogs/premium-apartments-in-ganapathy"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+
+              <div className="relative min-h-[250px]">
+              <Link
+                href={
+                  "/blogs/rera-approved-projects-in-coimbatore"
+                }
+              >
+                <Image
+                  src={"/images/blogs/3.webp"}
+                  fill
+                  className="object-cover object-center"
+                />
+              </Link>
+            </div>
+            {/*blog 1 update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link
+                  href={
+                    "/blogs/rera-approved-projects-in-coimbatore"
+                  }
+                >
+                  How Smart Buyers Secure Their Investment via RERA Approved Projects in Coimbatore
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  14<sup>th</sup> June 2026
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+
+              <p className="text-gray-400">
+             Smart property investors look past marketing fluff to find verified compliance. Understanding the direct benefits of RERA for homebuyers is essential to protecting your savings from risk. Opting for certified properties ensures total legal safety in home buying by making every layout promise legally binding. To provide this peace of mind, premium developments by Infinium Realty, like Infinium Altitude, are built entirely as RERA approved projects in Coimbatore.
+                {/* <a
+                  className="text-gray-500 "
+                  href="https://altitude.infiniumrealty.com/"
+                >
+                  {" "}
+                  Infinium Altitude
+                </a>{" "}
+                on Sathy Main Road, Ganapathy is built for exactly that moment.
+                Not just a home. A complete lifestyle upgrade in the right
+                location, at a price that makes it possible right now.{" "} */}
+              </p>
+              <Link
+                href="/blogs/rera-approved-projects-in-coimbatore"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+
+            <div className="relative min-h-[250px]">
+              <Link
+                href={
+                  "/blogs/property-investment-in-coimbatore-cost-of-waiting"
+                }
+              >
+                <Image
+                  src={"/images/blogs/2.webp"}
+                  fill
+                  className="object-cover object-center"
+                />
+              </Link>
+            </div>
+            {/*blog 1 update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link
+                  href={
+                    "/blogs/property-investment-in-coimbatore-cost-of-waiting"
+                  }
+                >
+                  The True Cost of Delaying Your Property Investment in Coimbatore
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  7<sup>th</sup> June 2026
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+
+              <p className="text-gray-400">
+              Waiting to buy home in Coimbatore is a costly mistake disguised as patience. In a fast-developing city, delaying your property investment in Coimbatore means watching prices rise while top inventory disappears. Early buyers at Infinium Altitude by Infinium Realty secured premium luxury apartments in Coimbatore at launch prices, gaining an immediate financial edge.
+                {/* <a
+                  className="text-gray-500 "
+                  href="https://altitude.infiniumrealty.com/"
+                >
+                  {" "}
+                  Infinium Altitude
+                </a>{" "}
+                on Sathy Main Road, Ganapathy is built for exactly that moment.
+                Not just a home. A complete lifestyle upgrade in the right
+                location, at a price that makes it possible right now.{" "} */}
+              </p>
+              <Link
+                href="/blogs/property-investment-in-coimbatore-cost-of-waiting"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
             {/**bolg1 */}
+            <div className="relative min-h-[250px]">
+              <Link
+                href={
+                  "/blogs/apartments-in-saravanampatti-coimbatore-guide"
+                }
+              >
+                <Image
+                  src={"/images/blogs/1.1.webp"}
+                  fill
+                  className="object-cover object-center"
+                />
+              </Link>
+            </div>
+            {/*blog 1 update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link
+                  href={
+                    "/blogs/apartments-in-saravanampatti-coimbatore-guide"
+                  }
+                >
+                  Why Saravanampatti is Coimbatore's Most Exciting Address Right Now
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  1<sup>st</sup> June 2026
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+
+              <p className="text-gray-400">
+               Saravanampatti, once a quiet outskirt of Coimbatore, has been gaining a lot of traction over
+the last decade as it has rapidly become one of the city’s most active residential and
+commercial hubs, and for all good reasons.
+                {/* <a
+                  className="text-gray-500 "
+                  href="https://altitude.infiniumrealty.com/"
+                >
+                  {" "}
+                  Infinium Altitude
+                </a>{" "}
+                on Sathy Main Road, Ganapathy is built for exactly that moment.
+                Not just a home. A complete lifestyle upgrade in the right
+                location, at a price that makes it possible right now.{" "} */}
+              </p>
+              <Link
+                href="/blogs/saravanampatti-coimbatore-most-exciting-address"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
 
             <div className="relative min-h-[250px]">
               <Link
