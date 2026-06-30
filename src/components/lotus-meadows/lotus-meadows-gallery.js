@@ -3,7 +3,14 @@ import { Carousel } from "react-responsive-carousel";
 
 export default function () {
   const [activeGallery, setActiveGallery] = useState("ext");
+const [activeMonth, setActiveMonth] = useState("january");
+const [showMonthSelector, setShowMonthSelector] = useState(false);
+const handleMonthChange = (e) => {
+  const month = e.target.value;
 
+  setActiveMonth(month);
+  setActiveGallery(month);
+};
   const renderPrevArrows = (onClickHandler, hasPrev, label) => {
     return (
       <button
@@ -92,6 +99,292 @@ export default function () {
         >
           Amenities
         </button>
+           <button
+          onClick={() => {
+          setShowMonthSelector(true);
+  setActiveMonth("january");
+  setActiveGallery("january");
+          }}
+          className={`px-6 whitespace-nowrap py-2 text-center border seperator-border-color rounded-r-lg border-l-0 ${
+           activeGallery == "january"? "primary-btn" : ""
+          }`}
+        >
+          Actual Site Images
+        </button>
+        
+      </div>
+       {/* Conditionally render month selector based on `showMonthSelector` */}
+      {showMonthSelector && (
+        <div className="flex mb-4 items-center justify-center">
+          <label htmlFor="month-select" className="mr-3 font-semibold">
+            Select Month:
+          </label>
+          <select
+            id="month-select"
+            value={activeMonth}
+            onChange={handleMonthChange}
+            className="border border-gray-300 rounded-lg px-4 py-2"
+          >
+           
+                  <option value="january">January 2026</option>
+                <option value="february">February 2026</option>
+                   <option value="march">March 2026</option>
+                           <option value="april">April 2026</option>
+                            <option value="may26">May 2026</option>
+                         <option value="june2026">June 2026</option> 
+                           
+
+          </select>
+        </div>
+      )}
+
+       <div className={`${activeGallery == "january" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/jan26/p2.jpg"}
+            />
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/jan26/p7.jpg"}
+            />
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/jan26/p9.jpg"}
+            />
+          </div>
+        </Carousel>
+      </div>
+  <div className={`${activeGallery == "february" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/feb26/p1.jpg"}
+            />
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/feb26/p2.jpg"}
+            />
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/feb26/p6.jpg"}
+            />
+          </div>
+        </Carousel>
+      </div>
+      <div className={`${activeGallery == "march" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/mar26/p1.jpg"}
+            />
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/mar26/p6.jpg"}
+            />
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/mar26/pP8.jpg"}
+            />
+          </div>
+        </Carousel>
+      </div>
+ <div className={`${activeGallery == "april" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/apr26/p1.jpg"}
+            />
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/apr26/p3.jpg"}
+            />
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/apr26/p8.jpg"}
+            />
+          </div>
+        </Carousel>
+      </div>
+
+ <div className={`${activeGallery == "may26" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/may26/p2.jpg"}
+            />
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/may26/p3.jpg"}
+            />
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/may26/p5.jpg"}
+            />
+          </div>
+        </Carousel>
+      </div>
+
+       <div className={`${activeGallery == "june2026" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/may26/p2.jpg"}
+            />
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/may26/p3.jpg"}
+            />
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/may26/p5.jpg"}
+            />
+          </div>
+        </Carousel>
       </div>
 
       <div className={`${activeGallery == "ele" ? "block" : "hidden"}`}>

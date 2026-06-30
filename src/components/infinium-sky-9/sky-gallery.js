@@ -153,6 +153,14 @@ export default function () {
             <option value="augest">August 2025</option>
             <option value="september">September 2025</option>
             <option value="october">October 2025</option>
+             <option value="nov">November 2025</option>
+             <option value="dec">December 2025</option>
+              <option value="jan26">January 2026</option>
+                <option value="feb26">February 2026</option>
+                 <option value="march26">March 2026</option>
+                 <option value="april26">April 2026</option>
+                  <option value="may26">May 2026</option>
+                    <option value="june26">June 2026</option>
           </select>
         </div>
       )}
@@ -1006,6 +1014,433 @@ export default function () {
           </div>
         </Carousel>
       </div>
+
+ <div className={`${activeGallery == "nov" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/nov25/p2.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/nov25/p4.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/nov25/p6.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+         
+        </Carousel>
+      </div>
+
+ <div className={`${activeGallery == "dec" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/dec25/p2.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/dec25/p3.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/dec25/p5.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+         
+        </Carousel>
+      </div>
+
+
+  <div className={`${activeGallery == "jan26" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/jan26/p4.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/jan26/p8.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/jan26/p10.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+         
+        </Carousel>
+      </div>
+
+       <div className={`${activeGallery == "feb26" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/feb26/p1.jpeg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/feb26/p2.jpeg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/feb26/p4.jpeg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+         
+        </Carousel>
+      </div>
+
+    <div className={`${activeGallery == "march26" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/march26/p2.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/march26/p3.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/march26/p6.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+         
+        </Carousel>
+      </div>
+
+ <div className={`${activeGallery == "april26" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/april26/p2.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/april26/p3.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/april26/p6.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+         
+        </Carousel>
+      </div>
+
+ <div className={`${activeGallery == "may26" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/may26/p1.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/may26/p2.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/may26/p3.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+         
+        </Carousel>
+      </div>
+      
+
+       <div className={`${activeGallery == "june26" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/june26/p2.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/june26/p3.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/sky-9/Construction/june26/p6.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+         
+        </Carousel>
+      </div>
+
 
       <div className={`${activeGallery == "ext" ? "block" : "hidden"}`}>
         <Carousel

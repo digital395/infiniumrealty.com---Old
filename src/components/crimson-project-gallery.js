@@ -3,8 +3,8 @@ import { Carousel } from "react-responsive-carousel";
 
 export default function () {
   const [activeGallery, setActiveGallery] = useState("ext");
-  const [activeMonth, setActiveMonth] = useState("jan");
-  const [showMonthSelector, setShowMonthSelector] = useState(false);
+const [showMonthSelector, setShowMonthSelector] = useState(false);
+const [activeMonth, setActiveMonth] = useState("january");
   // const [windowSize,setWindowSize] = useState(1280);
   // useEffect(()=>{
   //     setWindowSize(window.innerWidth)
@@ -153,6 +153,16 @@ export default function () {
             <option value="augest">August 2025</option>
             <option value="september">September 2025</option>
             <option value="october">October 2025</option>
+             <option value="november">November 2025</option>
+                <option value="december">December 2025</option>
+                  <option value="january">January 2026</option>
+                  <option value="february">February 2026</option>
+                     <option value="march">March 2026</option>
+                         <option value="april">April 2026</option>
+                           <option value="may26">May 2026</option>
+                           <option value="june2026">June 2026</option>
+                           
+
           </select>
         </div>
       )}
@@ -1005,6 +1015,423 @@ export default function () {
           </div>
         </Carousel>
       </div>
+        <div className={`${activeGallery == "november" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/nov25/p1.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/nov25/p4.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/nov25/p8.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+         
+        </Carousel>
+      </div>
+        <div className={`${activeGallery == "december" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/dec25/p2.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/dec25/p6.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/dec25/p8.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+         
+        </Carousel>
+      </div>
+       <div className={`${activeGallery =="january" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/jan26/p3.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/jan26/p5.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/jan26/p6.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+         
+        </Carousel>
+      </div>
+        <div className={`${activeGallery =="february" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/feb26/p2.jpeg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/feb26/p4.jpeg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/feb26/p6.jpeg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+         
+        </Carousel>
+      </div>
+       <div className={`${activeGallery =="march" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/mar26/p1.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/mar26/p2.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/mar26/p3.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+         
+        </Carousel>
+      </div>
+         <div className={`${activeGallery =="april" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/apr26/p1.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/apr26/p4.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/apr26/p6.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+         
+        </Carousel>
+      </div>
+      <div className={`${activeGallery =="may26" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/may26/p2.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/may26/p3.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/may26/p4.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+         
+        </Carousel>
+      </div>
+        <div className={`${activeGallery =="june2026" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/jun26/p1.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/jun26/p3.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/crimson/Construction/jun26/p5.jpg"}
+            />
+            <div className="absolute w-full bg-black/50 text-white bottom-1 left-0 text-center">
+              {" "}
+            </div>
+          </div>
+         
+        </Carousel>
+      </div>
+    
       <div className={`${activeGallery == "ext" ? "block" : "hidden"}`}>
         <Carousel
           renderArrowPrev={renderPrevArrows}

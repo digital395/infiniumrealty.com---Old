@@ -4,7 +4,14 @@ import "react-responsive-carousel/lib/styles/carousel.min.css";
 
 export default function GallerySection() {
   const [activeGallery, setActiveGallery] = useState("ext");
+const [activeMonth, setActiveMonth] = useState("january");
+const [showMonthSelector, setShowMonthSelector] = useState(false);
+const handleMonthChange = (e) => {
+  const month = e.target.value;
 
+  setActiveMonth(month);
+  setActiveGallery(month);
+};
   // =========================
   // GALLERY IMAGES
   // =========================
@@ -34,13 +41,22 @@ export default function GallerySection() {
   // ACTIVE IMAGES
   // =========================
 
-  const galleryImages =
-    activeGallery === "ext"
-      ? exteriorImages
-      : activeGallery === "ele"
-        ? elevationImages
-        : amenitiesImages;
+const juneImages = [
+  "/images/projects/altitude/contructions/june26/p2.jpg",
+  "/images/projects/altitude/contructions/june26/p4.jpg",
+  "/images/projects/altitude/contructions/june26/p5.jpg",
+];
 
+const galleryImages =
+  activeGallery === "ext"
+    ? exteriorImages
+    : activeGallery === "ele"
+    ? elevationImages
+    : activeGallery === "am"
+    ? amenitiesImages
+   : activeGallery === "june"
+? juneImages
+: [];
   // =========================
   // CUSTOM ARROWS
   // =========================
@@ -86,7 +102,10 @@ export default function GallerySection() {
       {/* TABS */}
       <div className="flex items-center justify-center mb-10 overflow-x-auto">
         <button
-          onClick={() => setActiveGallery("ext")}
+         onClick={() => {
+  setActiveGallery("ext");
+  setShowMonthSelector(false);
+}}
           className={`px-8 py-3 border border-[#d7c3ae] rounded-l-lg transition-all duration-300 ${
             activeGallery === "ext"
               ? "bg-[#c08a4d] text-white"
@@ -97,7 +116,10 @@ export default function GallerySection() {
         </button>
 
         <button
-          onClick={() => setActiveGallery("ele")}
+   onClick={() => {
+  setActiveGallery("ele");
+  setShowMonthSelector(false);
+}}
           className={`px-8 py-3 border border-[#d7c3ae] transition-all duration-300 ${
             activeGallery === "ele"
               ? "bg-[#c08a4d] text-white"
@@ -108,7 +130,10 @@ export default function GallerySection() {
         </button>
 
         <button
-          onClick={() => setActiveGallery("am")}
+         onClick={() => {
+  setActiveGallery("am");
+  setShowMonthSelector(false);
+}}
           className={`px-8 py-3 border border-[#d7c3ae] rounded-r-lg transition-all duration-300 ${
             activeGallery === "am"
               ? "bg-[#c08a4d] text-white"
@@ -117,7 +142,87 @@ export default function GallerySection() {
         >
           Amenities
         </button>
+
+<button
+          onClick={() => {
+  setShowMonthSelector(true);
+  setActiveMonth("june");
+  setActiveGallery("june");
+}}
+          className={`px-8 py-3 border border-[#d7c3ae] rounded-r-lg transition-all duration-300 ${
+  showMonthSelector
+    ? "bg-[#c08a4d] text-white"
+    : "bg-white text-black"
+}`}
+        >
+          Actual Site Images
+        </button>
+
       </div>
+
+ {/* Conditionally render month selector based on `showMonthSelector` */}
+      {showMonthSelector && (
+        <div className="flex mb-4 items-center justify-center">
+          <label htmlFor="month-select" className="mr-3 font-semibold">
+            Select Month:
+          </label>
+          <select
+            id="month-select"
+            value={activeMonth}
+            onChange={handleMonthChange}
+            className="border border-gray-300 rounded-lg px-4 py-2"
+          >
+           
+                  <option value="june">June 2026</option>
+   
+                           
+
+          </select>
+        </div>
+      )}
+
+   {/**    <div className={`${activeGallery == "january" ? "block" : "hidden"}`}>
+        <Carousel
+          renderArrowPrev={renderPrevArrows}
+          renderArrowNext={renderNextArrows}
+          showArrows={true}
+          autoPlay={true}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showIndicators={false}
+          showThumbs={true}
+          thumbWidth={200}
+          infiniteLoop={true}
+          showStatus={false}
+          centerMode={false}
+          // centerSlidePercentage={windowSize>1023?66:100}
+        >
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/jan26/p2.jpg"}
+            />
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/jan26/p7.jpg"}
+            />
+          </div>
+          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+            <img
+              className="object-cover"
+              alt="Banner Images"
+              src={"/images/projects/lotus-meadows/construction/jan26/p9.jpg"}
+            />
+          </div>
+        </Carousel>
+      </div> */}
+
 
       {/* CAROUSEL */}
       <div className="w-full">
