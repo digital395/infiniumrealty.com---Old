@@ -3,7 +3,7 @@ import { Carousel } from "react-responsive-carousel";
 
 export default function () {
   const [activeGallery, setActiveGallery] = useState("ext");
-  const [activeMonth, setActiveMonth] = useState("jan");
+  const [activeMonth, setActiveMonth] = useState("apr");
   const [showMonthSelector, setShowMonthSelector] = useState(false); 
   // const [windowSize,setWindowSize] = useState(1280);
   // useEffect(()=>{
@@ -120,11 +120,11 @@ export default function () {
         
         <button
           onClick={() => {
-            setActiveGallery("site");
+            setActiveGallery("apr");
             setShowMonthSelector(true)
           }}
           className={`px-6 whitespace-nowrap py-2 text-center border seperator-border-color rounded-r-lg border-l-0 ${
-            activeGallery == "site" ? "primary-btn" : ""
+            activeGallery == "apr" ? "primary-btn" : ""
           }`}
         >
           Actual Site Images
@@ -145,18 +145,14 @@ export default function () {
             onChange={handleMonthChange}
             className="border border-gray-300 rounded-lg px-4 py-2"
           >
-            
-            <option value="jan">January 2025</option>
-            <option value="feb">February 2025</option>
-            <option value="mar">March 2025</option>
             <option value="apr">April 2025</option>
+            <option value="mar">March 2025</option>
+            <option value="feb">February 2025</option>
+            <option value="jan">January 2025</option>
           </select>
         </div>
       )}
-
-
-
-<div className={`${activeGallery == "jan" ? "block" : "hidden"}`}>
+      <div className={`${activeGallery == "jan" ? "block" : "hidden"}`}>
         <Carousel
           renderArrowPrev={renderPrevArrows}
           renderArrowNext={renderNextArrows}
@@ -224,9 +220,7 @@ export default function () {
          
         </Carousel>
       </div>
-
-
-<div className={`${activeGallery == "feb" ? "block" : "hidden"}`}>
+      <div className={`${activeGallery == "feb" ? "block" : "hidden"}`}>
         <Carousel
           renderArrowPrev={renderPrevArrows}
           renderArrowNext={renderNextArrows}
@@ -377,11 +371,6 @@ export default function () {
           </div>
         </Carousel>
       </div>
-
-
-
-
-
       <div className={`${activeGallery == "mar" ? "block" : "hidden"}`}>
         <Carousel
           renderArrowPrev={renderPrevArrows}
@@ -534,9 +523,6 @@ export default function () {
   
         </Carousel>
       </div>
-
-
-
       <div className={`${activeGallery == "apr" ? "block" : "hidden"}`}>
         <Carousel
           renderArrowPrev={renderPrevArrows}
@@ -683,9 +669,6 @@ export default function () {
   
         </Carousel>
       </div>
-
-
-
       <div className={`${activeGallery == "ext" ? "block" : "hidden"}`}>
         <Carousel
           renderArrowPrev={renderPrevArrows}
@@ -1163,7 +1146,6 @@ export default function () {
           </div>
         </Carousel>
       </div>
-      
     </section>
   );
 }

@@ -4,7 +4,7 @@ import { Carousel } from "react-responsive-carousel";
 export default function () {
   const [activeGallery, setActiveGallery] = useState("ext");
 const [showMonthSelector, setShowMonthSelector] = useState(false);
-const [activeMonth, setActiveMonth] = useState("january");
+const [activeMonth, setActiveMonth] = useState("june2026");
   // const [windowSize,setWindowSize] = useState(1280);
   // useEffect(()=>{
   //     setWindowSize(window.innerWidth)
@@ -120,11 +120,11 @@ const [activeMonth, setActiveMonth] = useState("january");
 
         <button
           onClick={() => {
-            setActiveGallery("site");
+            setActiveGallery("june2026");
             setShowMonthSelector(true);
           }}
           className={`px-6 whitespace-nowrap py-2 text-center border seperator-border-color rounded-r-lg border-l-0 ${
-            activeGallery == "site" ? "primary-btn" : ""
+            activeGallery == "june2026" ? "primary-btn" : ""
           }`}
         >
           Actual Site Images
@@ -143,26 +143,24 @@ const [activeMonth, setActiveMonth] = useState("january");
             onChange={handleMonthChange}
             className="border border-gray-300 rounded-lg px-4 py-2"
           >
-            <option value="jan">January 2025</option>
-            <option value="feb">February 2025</option>
-            <option value="mar">March 2025</option>
-            <option value="apr">April 2025</option>
-            <option value="may"> May 2025</option>
-            <option value="june">June 2025</option>
-            <option value="july">July 2025</option>
-            <option value="augest">August 2025</option>
-            <option value="september">September 2025</option>
-            <option value="october">October 2025</option>
+             <option value="june2026">June 2026</option>
+             <option value="may26">May 2026</option>
+             <option value="april">April 2026</option>
+             <option value="march">March 2026</option>
+             <option value="february">February 2026</option>
+             <option value="january">January 2026</option>
+             <option value="december">December 2025</option>
              <option value="november">November 2025</option>
-                <option value="december">December 2025</option>
-                  <option value="january">January 2026</option>
-                  <option value="february">February 2026</option>
-                     <option value="march">March 2026</option>
-                         <option value="april">April 2026</option>
-                           <option value="may26">May 2026</option>
-                           <option value="june2026">June 2026</option>
-                           
-
+             <option value="october">October 2025</option>
+             <option value="september">September 2025</option>
+             <option value="augest">August 2025</option>
+             <option value="july">July 2025</option>
+             <option value="june">June 2025</option>
+             <option value="may"> May 2025</option>
+             <option value="apr">April 2025</option>
+             <option value="mar">March 2025</option>
+             <option value="feb">February 2025</option>
+             <option value="jan">January 2025</option>         
           </select>
         </div>
       )}

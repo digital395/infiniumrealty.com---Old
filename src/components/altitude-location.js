@@ -62,7 +62,7 @@ export default function AltitudeLocation() {
         {/* LEFT SIDE IMAGE */}
         <div className="relative min-h-[350px] w-full">
           <Image
-            src="/images/projects/altitude/gallery/Shot_04_RK Mills.jpg"
+            src="/images/projects/altitude/Shot_04_RK Mills.jpg"
             fill
             priority
             quality={100}

@@ -3,7 +3,7 @@ import { Carousel } from "react-responsive-carousel";
 
 export default function () {
   const [activeGallery, setActiveGallery] = useState("ext");
-const [activeMonth, setActiveMonth] = useState("january");
+const [activeMonth, setActiveMonth] = useState("june2026");
 const [showMonthSelector, setShowMonthSelector] = useState(false);
 const handleMonthChange = (e) => {
   const month = e.target.value;
@@ -102,11 +102,11 @@ const handleMonthChange = (e) => {
            <button
           onClick={() => {
           setShowMonthSelector(true);
-  setActiveMonth("january");
-  setActiveGallery("january");
+  setActiveMonth("june2026");
+  setActiveGallery("june2026");
           }}
           className={`px-6 whitespace-nowrap py-2 text-center border seperator-border-color rounded-r-lg border-l-0 ${
-           activeGallery == "january"? "primary-btn" : ""
+           activeGallery == "june2026"? "primary-btn" : ""
           }`}
         >
           Actual Site Images
@@ -125,15 +125,13 @@ const handleMonthChange = (e) => {
             onChange={handleMonthChange}
             className="border border-gray-300 rounded-lg px-4 py-2"
           >
+            <option value="june2026">June 2026</option>
+            <option value="may26">May 2026</option>
+            <option value="april">April 2026</option>
+            <option value="march">March 2026</option>
+            <option value="february">February 2026</option>
+            <option value="january">January 2026</option>
            
-                  <option value="january">January 2026</option>
-                <option value="february">February 2026</option>
-                   <option value="march">March 2026</option>
-                           <option value="april">April 2026</option>
-                            <option value="may26">May 2026</option>
-                         <option value="june2026">June 2026</option> 
-                           
-
           </select>
         </div>
       )}

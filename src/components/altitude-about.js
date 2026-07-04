@@ -32,7 +32,7 @@ export default function AltitudeAbout() {
         <div className="flex justify-center lg:justify-end">
           <div className="relative w-full max-w-md lg:max-w-lg">
             <Image
-              src="/images/projects/altitude/gallery/Cam-01_Rk_Mills.jpg"
+              src="/images/projects/altitude/Cam-01_Rk_Mills.jpg"
               alt="Aerial View"
               width={600}
               height={500}
