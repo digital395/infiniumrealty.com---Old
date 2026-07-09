@@ -61,7 +61,7 @@ export default function OurProjects() {
                 }
               >
                 <Image
-                  src={"/images/blogs/5.webp"}
+                  src={"/images/blogs/5.1.webp"}
                   fill
                   className="object-cover object-center"
                 />
@@ -128,7 +128,7 @@ export default function OurProjects() {
                 }
               >
                 <Image
-                  src={"/images/blogs/4.webp"}
+                  src={"/images/blogs/4.1.webp"}
                   fill
                   className="object-cover object-center"
                 />
@@ -194,9 +194,9 @@ export default function OurProjects() {
                 }
               >
                 <Image
-                  src={"/images/blogs/3.webp"}
+                  src={"/images/blogs/3.1.webp"}
                   fill
-                  className="object-cover object-center"
+                  className="object-fill object-center"
                 />
               </Link>
             </div>
@@ -261,7 +261,7 @@ export default function OurProjects() {
                 }
               >
                 <Image
-                  src={"/images/blogs/2.webp"}
+                  src={"/images/blogs/2.1.webp"}
                   fill
                   className="object-cover object-center"
                 />
