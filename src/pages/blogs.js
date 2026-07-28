@@ -21,12 +21,13 @@ export default function OurProjects() {
     <main className={`min-h-screen ${inter.className}`}>
       <Head>
         <title>
-          Real Estate Blog | Latest information and updates on property
-          investment | Infinium Realty
+          Premium Homes in Coimbatore | Infinium Realty
+
         </title>
         <meta
           name="description"
-          content="Stay informed with the latest insights, trends, and tips in real estate on the Infinium blog"
+          content="Explore premium homes in Coimbatore by Infinium Realty. Discover luxury apartments and villas from the best real estate developers in Coimbatore.
+"
         />
         <meta
           property="og:title"
@@ -34,7 +35,7 @@ export default function OurProjects() {
         />
         <meta
           property="og:description"
-          content="Stay informed with the latest insights, trends, and tips in real estate on the Infinium blog"
+          content="Best builders in Coimbatore"
         />
         <meta property="og:image" content="/images/blogs/coimbatore.jpg" />
       </Head>
@@ -51,10 +52,311 @@ export default function OurProjects() {
       </section>
       <section className="container mx-auto px-4 py-14">
         <div className="flex flex-col gap-12 justify-start items-start lg:w-2/3 mx-auto">
-           
-        
+
+
           <div className="grid lg:grid-cols-2 gap-12">
- <div className="relative min-h-[250px]">
+
+            {/*blog 20th july update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
+            <div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+              <Link href="/blogs/july/real-estate-investment-in-coimbatore-guide">
+                <Image
+                  src="/images/blogs/july/infiniumblog25thc.webp"
+                  alt="Premium Homes in Coimbatore"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover object-center"
+                  priority
+                />
+              </Link>
+            </div>
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link
+                  href={
+                    "/blogs/july/real-estate-investment-in-coimbatore-guide"
+                  }
+                >
+                  Real Estate Investment in Coimbatore
+
+
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  25<sup>th</sup> July 2026
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+
+              <p className="text-gray-400">
+                Timing dictates success in property markets, and capturing emerging growth corridors is the gold standard for building long-term wealth. For smart buyers looking at Kovai's expanding economy, securing property during initial launch phases ensures maximum capital appreciation.    </p>
+              <Link
+                href="/blogs/july/real-estate-investment-in-coimbatore-guide"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+
+            {/*blog 20th july update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
+            <div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+              <Link href="/blogs/july/natural-ventilation-in-modern-homes-guide">
+                <Image
+                  src="/images/blogs/july/infiniumblog20thc.webp"
+                  alt="Premium Homes in Coimbatore"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover object-center"
+                  priority
+                />
+              </Link>
+            </div>
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link
+                  href={
+                    "/blogs/july/natural-ventilation-in-modern-homes-guide"
+                  }
+                >
+                  Natural Ventilation in Modern Homes
+
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  20<sup>th</sup> July 2026
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+
+              <p className="text-gray-400">
+                Coimbatore is celebrated for its pleasant year-round climate, influenced heavily by the surrounding Western Ghats. Infinium Realty champions this advantage by integrating natural ventilation in modern homes across its premier residential portfolio.         </p>
+              <Link
+                href="/blogs/july/natural-ventilation-in-modern-homes-guide"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+
+
+
+
+            {/*blog 15th july update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
+            <div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+              <Link href="/blogs/july/buying-a-home-in-coimbatore-guide">
+                <Image
+                  src="/images/blogs/july/infiniumblog15thc.webp"
+                  alt="Premium Homes in Coimbatore"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover object-center"
+                  priority
+                />
+              </Link>
+            </div>
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link
+                  href={
+                    "/blogs/july/buying-a-home-in-coimbatore-guide"
+                  }
+                >
+                  Buying a Home in Coimbatore
+
+
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  15<sup>th</sup> July 2026
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+
+              <p className="text-gray-400">
+                The Kovai real estate market is expanding rapidly, presenting buyers with an overwhelming array of residential choices. Navigating this landscape requires careful due diligence and research before investing your capital with a builder.              </p>
+              <Link
+                href="/blogs/july/buying-a-home-in-coimbatore-guide"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+
+
+
+
+            {/*blog 10th july update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
+            <div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+              <Link href="/blogs/july/luxury-apartments-in-coimbatore-guide">
+                <Image
+                  src="/images/blogs/july/infiniumblog10thc.webp"
+                  alt="Premium Homes in Coimbatore"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover object-center"
+                  priority
+                />
+              </Link>
+            </div>
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link
+                  href={
+                    "/blogs/july/luxury-apartments-in-coimbatore-guide"
+                  }
+                >
+                  Luxury Apartments in Coimbatore
+
+
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  10<sup>th</sup> July 2026
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+
+              <p className="text-gray-400">
+                Modern homebuyers look beyond basic four-wall structures in search of vibrant communities and smart investments. At Infinium Realty, we anticipate these desires by developing projects like Infinium Altitude and Infinium Sky 9.
+              </p>
+              <Link
+                href="/blogs/july/luxury-apartments-in-coimbatore-guide"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+
+
+
+
+
+
+
+            {/*blog july 5th  update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
+            <div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+              <Link href="/blogs/july/premium-homes-in-coimbatore-guide">
+                <Image
+                  src="/images/blogs/july/infiniumresize1.webp"
+                  alt="Premium Homes in Coimbatore"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover object-center"
+                  priority
+                />
+              </Link>
+            </div>
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+              <h3 className="text-3xl blue-text">
+                <Link
+                  href={
+                    "/blogs/july/premium-homes-in-coimbatore-guide"
+                  }
+                >
+                  Premium Homes in Coimbatore
+
+                </Link>
+              </h3>
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    className=""
+                    height={15}
+                  />
+                </span>
+                <span>
+                  5<sup>th</sup> July 2026
+                </span>
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                  />{" "}
+                </span>
+                <span>By - Infinium</span>
+              </div>
+
+              <p className="text-gray-400">
+                The real estate market in Kovai is evolving rapidly as homebuyers prioritize long-term asset value and upscale living. Modern families look beyond mere square footage, demanding excellent construction, prime locations, and top-tier amenities. <strong><a href="https://infiniumrealty.com/" target="_blank" rel="noopener noreferrer">Infinium Realty</a></strong> perfectly answers this call, establishing a strong reputation among the best builders in Coimbatore.
+
+              </p>
+              <Link
+                href="/blogs/july/premium-homes-in-coimbatore-guide"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+            </div>
+
+
+            {/*blog 2 update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
+            <div className="relative min-h-[250px]">
               <Link
                 href={
                   "/blogs/how-to-evaluate-a-builder-before-buying-a-home"
@@ -67,6 +369,7 @@ export default function OurProjects() {
                 />
               </Link>
             </div>
+
             {/*blog 1 update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
             <div className="relative flex flex-col gap-4 items-start justify-start">
               <h3 className="text-3xl blue-text">
@@ -75,7 +378,7 @@ export default function OurProjects() {
                     "/blogs/how-to-evaluate-a-builder-before-buying-a-home"
                   }
                 >
-                 How to Evaluate a Builder Before Buying a Home
+                  How to Evaluate a Builder Before Buying a Home
                 </Link>
               </h3>
               <div className="text-gray-500 flex items-center justify-start gap-4">
@@ -101,8 +404,8 @@ export default function OurProjects() {
               </div>
 
               <p className="text-gray-400">
-       Avoiding wrong developers saves stress, making it vital to learn how to evaluate a builder before buying a home. When filtering the best builders in Coimbatore, check past delivery records. A solid builder credibility checklist helps you partner with trusted teams like Infinium Realty at Infinium Altitude.
-         {/* <a
+                Avoiding wrong developers saves stress, making it vital to learn how to evaluate a builder before buying a home. When filtering the best builders in Coimbatore, check past delivery records. A solid builder credibility checklist helps you partner with trusted teams like Infinium Realty at Infinium Altitude.
+                {/* <a
                   className="text-gray-500 "
                   href="https://altitude.infiniumrealty.com/"
                 >
@@ -168,7 +471,7 @@ export default function OurProjects() {
               </div>
 
               <p className="text-gray-400">
-        Ganapathy is a fully developed micro-city with established infrastructure. Buyers choose modern apartments in Ganapathy because the location offers instant daily utility and strong connectivity. Those tracking luxury apartments on Sathy Main Road favor this area for its rapid growth. Infinium Altitude by Infinium Realty offers the perfect property investment in Ganapathy.                {/* <a
+                Ganapathy is a fully developed micro-city with established infrastructure. Buyers choose modern apartments in Ganapathy because the location offers instant daily utility and strong connectivity. Those tracking luxury apartments on Sathy Main Road favor this area for its rapid growth. Infinium Altitude by Infinium Realty offers the perfect property investment in Ganapathy.                {/* <a
                   className="text-gray-500 "
                   href="https://altitude.infiniumrealty.com/"
                 >
@@ -187,7 +490,7 @@ export default function OurProjects() {
               </Link>
             </div>
 
-              <div className="relative min-h-[250px]">
+            <div className="relative min-h-[250px]">
               <Link
                 href={
                   "/blogs/rera-approved-projects-in-coimbatore"
@@ -234,7 +537,7 @@ export default function OurProjects() {
               </div>
 
               <p className="text-gray-400">
-             Smart property investors look past marketing fluff to find verified compliance. Understanding the direct benefits of RERA for homebuyers is essential to protecting your savings from risk. Opting for certified properties ensures total legal safety in home buying by making every layout promise legally binding. To provide this peace of mind, premium developments by Infinium Realty, like Infinium Altitude, are built entirely as RERA approved projects in Coimbatore.
+                Smart property investors look past marketing fluff to find verified compliance. Understanding the direct benefits of RERA for homebuyers is essential to protecting your savings from risk. Opting for certified properties ensures total legal safety in home buying by making every layout promise legally binding. To provide this peace of mind, premium developments by Infinium Realty, like Infinium Altitude, are built entirely as RERA approved projects in Coimbatore.
                 {/* <a
                   className="text-gray-500 "
                   href="https://altitude.infiniumrealty.com/"
@@ -301,7 +604,7 @@ export default function OurProjects() {
               </div>
 
               <p className="text-gray-400">
-              Waiting to buy home in Coimbatore is a costly mistake disguised as patience. In a fast-developing city, delaying your property investment in Coimbatore means watching prices rise while top inventory disappears. Early buyers at Infinium Altitude by Infinium Realty secured premium luxury apartments in Coimbatore at launch prices, gaining an immediate financial edge.
+                Waiting to buy home in Coimbatore is a costly mistake disguised as patience. In a fast-developing city, delaying your property investment in Coimbatore means watching prices rise while top inventory disappears. Early buyers at Infinium Altitude by Infinium Realty secured premium luxury apartments in Coimbatore at launch prices, gaining an immediate financial edge.
                 {/* <a
                   className="text-gray-500 "
                   href="https://altitude.infiniumrealty.com/"
@@ -368,9 +671,9 @@ export default function OurProjects() {
               </div>
 
               <p className="text-gray-400">
-               Saravanampatti, once a quiet outskirt of Coimbatore, has been gaining a lot of traction over
-the last decade as it has rapidly become one of the city’s most active residential and
-commercial hubs, and for all good reasons.
+                Saravanampatti, once a quiet outskirt of Coimbatore, has been gaining a lot of traction over
+                the last decade as it has rapidly become one of the city’s most active residential and
+                commercial hubs, and for all good reasons.
                 {/* <a
                   className="text-gray-500 "
                   href="https://altitude.infiniumrealty.com/"
