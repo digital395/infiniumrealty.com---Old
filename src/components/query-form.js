@@ -90,17 +90,21 @@ useEffect(() => {
               value={message}
             ></textarea>
           </div>
-          <div className="flex gap-4">
-            <input
-              type="checkbox"
-              checked={isWhatsApp}
-              name=""
-              onChange={() => {
-                setIsWhatsApp(!isWhatsApp);
-              }}
-            />
-            <label>I want to be contacted on WhatsApp</label>
-          </div>
+         <div className="px-10 md:px-0 lg:col-span-3 space-y-3">
+
+  <label className="flex items-start gap-2 text-l text-white cursor-pointer">
+    <input
+      type="checkbox"
+      checked={isWhatsApp}
+      onChange={() => setIsWhatsApp(!isWhatsApp)}
+      className="mt-1"
+    />
+    <span>
+      I hereby consent to receive RCS messages and other business communications from Infinium Developers in relation to my enquiry, products, services, offers, and updates.
+    </span>
+  </label>
+
+</div>
           <p className="text-base text-gray-500 px-10 md:px-0 md:max-w-3xl text-start md:text-center">
           I authorise Infinium Developers & its representatives to contact me with updates and notifications via Email/ SMS/ WhatsApp/ Call. This will override DND/NDNC.
           </p>
