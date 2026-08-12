@@ -23,7 +23,7 @@ export default function () {
               quality={100}
             />
 
-            {/* Two Badge Icons */}
+            {/* Two Badge Icons 
             <div className="flex gap-3">
               <Image
                 src="/images/batch-new-banner/certificate-removebg.png" // change to your icon path
@@ -37,7 +37,7 @@ export default function () {
                 height={32}
                 alt="Badge 2"
               />
-            </div>
+            </div>*/}
           </div>
 
           <div className="flex flex-col gap-6 items-start justify-center col-span-2">

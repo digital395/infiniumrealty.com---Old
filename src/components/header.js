@@ -125,7 +125,7 @@ export default function ({ isSticky = 0 }) {
       </Head>
 
       <div className="flex items-center justify-between container mx-auto">
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-4">
           <Link href={"/"}>
             <Image
               src="/images/infinium-logo-new.png"
@@ -134,7 +134,7 @@ export default function ({ isSticky = 0 }) {
               className="w-24 md:w-auto"
             />
           </Link>
-          <Link href={"/"}>
+        {/**   <Link href={"/"}>
             <Image
               src="/images/batch-new-banner/tuv.jpg"
               width={80}
@@ -149,11 +149,11 @@ export default function ({ isSticky = 0 }) {
               height={20}
               className="w-10 md:w-auto"
             />
-          </Link>
+          </Link>*/}
           <Link href={"https://onelifehomes.com/vedapatti/"}>
             <Image
               src="/images/banners/one-life-logo.png"
-              width={80}
+              width={120}
               height={40}
               className="w-10 md:w-auto"
             />
