@@ -3,7 +3,7 @@ import { Carousel } from "react-responsive-carousel";
 
 export default function () {
   const [activeGallery, setActiveGallery] = useState("ext");
-  const [activeMonth, setActiveMonth] = useState("june26");
+  const [activeMonth, setActiveMonth] = useState("Sept26");
   const [showMonthSelector, setShowMonthSelector] = useState(false);
   // const [windowSize,setWindowSize] = useState(1280);
   // useEffect(()=>{
@@ -143,6 +143,10 @@ export default function () {
             onChange={handleMonthChange}
             className="border border-gray-300 rounded-lg px-4 py-2"
           >
+            <option value="sep26">September 2026</option>
+<option value="aug26">August 2026</option>
+<option value="jul26">July 2026</option>
+
             <option value="june26">June 2026</option>
             <option value="may26">May 2026</option>
             <option value="april26">April 2026</option>
@@ -1441,7 +1445,150 @@ export default function () {
          
         </Carousel>
       </div>
+{/* =========================
+    JULY 2026
+========================= */}
 
+<div className={`${activeGallery == "jul26" ? "block" : "hidden"}`}>
+  <Carousel
+    renderArrowPrev={renderPrevArrows}
+    renderArrowNext={renderNextArrows}
+    showArrows={true}
+    autoPlay={true}
+    verticalSwipe="standard"
+    swipeable={true}
+    preventMovementUntilSwipeScrollTolerance={true}
+    swipeScrollTolerance={50}
+    showIndicators={false}
+    showThumbs={true}
+    thumbWidth={200}
+    infiniteLoop={true}
+    showStatus={false}
+    centerMode={false}
+  >
+
+    <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+      <img
+        className="object-cover"
+        alt="Sky 9 July 2026 - Image 1"
+        src={"/images/projects/sky-9/Construction/jul26/p1.jpeg"}
+      />
+    </div>
+
+    <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+      <img
+        className="object-cover"
+        alt="Sky 9 July 2026 - Image 2"
+        src={"/images/projects/sky-9/Construction/jul26/p4.jpeg"}
+      />
+    </div>
+
+    <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+      <img
+        className="object-cover"
+        alt="Sky 9 July 2026 - Image 3"
+        src={"/images/projects/sky-9/Construction/jul26/p5.jpeg"}
+      />
+    </div>
+
+  </Carousel>
+</div>
+{/* =========================
+    AUGUST 2026
+========================= */}
+
+<div className={`${activeGallery == "aug26" ? "block" : "hidden"}`}>
+  <Carousel
+    renderArrowPrev={renderPrevArrows}
+    renderArrowNext={renderNextArrows}
+    showArrows={true}
+    autoPlay={true}
+    verticalSwipe="standard"
+    swipeable={true}
+    preventMovementUntilSwipeScrollTolerance={true}
+    swipeScrollTolerance={50}
+    showIndicators={false}
+    showThumbs={true}
+    thumbWidth={200}
+    infiniteLoop={true}
+    showStatus={false}
+    centerMode={false}
+  >
+
+    <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+      <img
+        className="object-cover"
+        alt="Sky 9 August 2026 - Image 1"
+        src={"/images/projects/sky-9/Construction/aug26/P2.jpeg"}
+      />
+    </div>
+
+    <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+      <img
+        className="object-cover"
+        alt="Sky 9 August 2026 - Image 2"
+        src={"/images/projects/sky-9/Construction/aug26/P4.jpeg"}
+      />
+    </div>
+
+    <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+      <img
+        className="object-cover"
+        alt="Sky 9 August 2026 - Image 3"
+        src={"/images/projects/sky-9/Construction/aug26/P6.jpeg"}
+      />
+    </div>
+
+  </Carousel>
+</div>
+{/* =========================
+    SEPTEMBER 2026
+========================= */}
+
+<div className={`${activeGallery == "sep26" ? "block" : "hidden"}`}>
+  <Carousel
+    renderArrowPrev={renderPrevArrows}
+    renderArrowNext={renderNextArrows}
+    showArrows={true}
+    autoPlay={true}
+    verticalSwipe="standard"
+    swipeable={true}
+    preventMovementUntilSwipeScrollTolerance={true}
+    swipeScrollTolerance={50}
+    showIndicators={false}
+    showThumbs={true}
+    thumbWidth={200}
+    infiniteLoop={true}
+    showStatus={false}
+    centerMode={false}
+  >
+
+    <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+      <img
+        className="object-cover"
+        alt="Sky 9 September 2026 - Image 1"
+        src={"/images/projects/sky-9/Construction/sep26/P1.jpg"}
+      />
+    </div>
+
+    <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+      <img
+        className="object-cover"
+        alt="Sky 9 September 2026 - Image 2"
+        src={"/images/projects/sky-9/Construction/sep26/P5.jpg"}
+      />
+    </div>
+
+    <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+      <img
+        className="object-cover"
+        alt="Sky 9 September 2026 - Image 3"
+        src={"/images/projects/sky-9/Construction/sep26/P8.jpg"}
+      />
+    </div>
+
+  </Carousel>
+</div>
 
       <div className={`${activeGallery == "ext" ? "block" : "hidden"}`}>
         <Carousel

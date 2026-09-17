@@ -4,7 +4,7 @@ import { Carousel } from "react-responsive-carousel";
 export default function () {
   const [activeGallery, setActiveGallery] = useState("ext");
 const [showMonthSelector, setShowMonthSelector] = useState(false);
-const [activeMonth, setActiveMonth] = useState("june2026");
+const [activeMonth, setActiveMonth] = useState("Sept2026");
   // const [windowSize,setWindowSize] = useState(1280);
   // useEffect(()=>{
   //     setWindowSize(window.innerWidth)
@@ -143,6 +143,9 @@ const [activeMonth, setActiveMonth] = useState("june2026");
             onChange={handleMonthChange}
             className="border border-gray-300 rounded-lg px-4 py-2"
           >
+<option value="sep26">September 2026</option>
+<option value="aug26">August 2026</option>
+            <option value="jul26">July 2026</option>
              <option value="june2026">June 2026</option>
              <option value="may26">May 2026</option>
              <option value="april">April 2026</option>
@@ -1430,6 +1433,148 @@ const [activeMonth, setActiveMonth] = useState("june2026");
         </Carousel>
       </div>
     
+
+{/* =========================
+    JULY 2026
+========================= */}
+
+<div className={`${activeGallery == "jul26" ? "block" : "hidden"}`}>
+  <Carousel
+    renderArrowPrev={renderPrevArrows}
+    renderArrowNext={renderNextArrows}
+    showArrows={true}
+    autoPlay={true}
+    verticalSwipe="standard"
+    swipeable={true}
+    preventMovementUntilSwipeScrollTolerance={true}
+    swipeScrollTolerance={50}
+    showIndicators={false}
+    showThumbs={true}
+    thumbWidth={200}
+    infiniteLoop={true}
+    showStatus={false}
+    centerMode={false}
+  >
+    <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+      <img
+        className="object-cover"
+        alt="Crimson July 2026 - P1"
+        src={"/images/projects/crimson/Construction/jul26/P1.jpeg"}
+      />
+    </div>
+
+    <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+      <img
+        className="object-cover"
+        alt="Crimson July 2026 - P3"
+        src={"/images/projects/crimson/Construction/jul26/P3.jpeg"}
+      />
+    </div>
+
+    <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+      <img
+        className="object-cover"
+        alt="Crimson July 2026 - P4"
+        src={"/images/projects/crimson/Construction/jul26/P4.jpeg"}
+      />
+    </div>
+  </Carousel>
+</div>
+{/* =========================
+    AUGUST 2026
+========================= */}
+
+<div className={`${activeGallery == "aug26" ? "block" : "hidden"}`}>
+  <Carousel
+    renderArrowPrev={renderPrevArrows}
+    renderArrowNext={renderNextArrows}
+    showArrows={true}
+    autoPlay={true}
+    verticalSwipe="standard"
+    swipeable={true}
+    preventMovementUntilSwipeScrollTolerance={true}
+    swipeScrollTolerance={50}
+    showIndicators={false}
+    showThumbs={true}
+    thumbWidth={200}
+    infiniteLoop={true}
+    showStatus={false}
+    centerMode={false}
+  >
+    <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+      <img
+        className="object-cover"
+        alt="Crimson August 2026 - P1"
+        src={"/images/projects/crimson/Construction/aug26/P1.jpeg"}
+      />
+    </div>
+
+    <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+      <img
+        className="object-cover"
+        alt="Crimson August 2026 - P2"
+        src={"/images/projects/crimson/Construction/aug26/P2.jpeg"}
+      />
+    </div>
+
+    <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+      <img
+        className="object-cover"
+        alt="Crimson August 2026 - P3"
+        src={"/images/projects/crimson/Construction/aug26/P3.jpeg"}
+      />
+    </div>
+  </Carousel>
+</div>
+{/* =========================
+    SEPTEMBER 2026
+========================= */}
+
+<div className={`${activeGallery == "sep26" ? "block" : "hidden"}`}>
+  <Carousel
+    renderArrowPrev={renderPrevArrows}
+    renderArrowNext={renderNextArrows}
+    showArrows={true}
+    autoPlay={true}
+    verticalSwipe="standard"
+    swipeable={true}
+    preventMovementUntilSwipeScrollTolerance={true}
+    swipeScrollTolerance={50}
+    showIndicators={false}
+    showThumbs={true}
+    thumbWidth={200}
+    infiniteLoop={true}
+    showStatus={false}
+    centerMode={false}
+  >
+    <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+      <img
+        className="object-cover"
+        alt="Crimson September 2026 - P1"
+        src={"/images/projects/crimson/Construction/sep26/P1.jpeg"}
+      />
+    </div>
+
+    <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+      <img
+        className="object-cover"
+        alt="Crimson September 2026 - P3"
+        src={"/images/projects/crimson/Construction/sep26/P3.jpg"}
+      />
+    </div>
+
+    <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
+      <img
+        className="object-cover"
+        alt="Crimson September 2026 - P5"
+        src={"/images/projects/crimson/Construction/sep26/P5.jpg"}
+      />
+    </div>
+  </Carousel>
+</div>
+
+
+
       <div className={`${activeGallery == "ext" ? "block" : "hidden"}`}>
         <Carousel
           renderArrowPrev={renderPrevArrows}

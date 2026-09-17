@@ -4,14 +4,20 @@ import "react-responsive-carousel/lib/styles/carousel.min.css";
 
 export default function GallerySection() {
   const [activeGallery, setActiveGallery] = useState("ext");
-const [activeMonth, setActiveMonth] = useState("january");
-const [showMonthSelector, setShowMonthSelector] = useState(false);
-const handleMonthChange = (e) => {
-  const month = e.target.value;
+  const [activeMonth, setActiveMonth] = useState("Sept");
+  const [showMonthSelector, setShowMonthSelector] = useState(false);
 
-  setActiveMonth(month);
-  setActiveGallery(month);
-};
+  // =========================
+  // HANDLE MONTH CHANGE
+  // =========================
+
+  const handleMonthChange = (e) => {
+    const month = e.target.value;
+
+    setActiveMonth(month);
+    setActiveGallery(month);
+  };
+
   // =========================
   // GALLERY IMAGES
   // =========================
@@ -38,27 +44,60 @@ const handleMonthChange = (e) => {
   ];
 
   // =========================
+  // ACTUAL SITE IMAGES
+  // =========================
+
+  // June 2026
+  const juneImages = [
+    "/images/projects/altitude/contructions/june26/p2.jpg",
+    "/images/projects/altitude/contructions/june26/p4.jpg",
+    "/images/projects/altitude/contructions/june26/p5.jpg",
+  ];
+
+  // July 2026
+  const julyImages = [
+    "/images/projects/altitude/contructions/july26/P2.jpeg",
+    "/images/projects/altitude/contructions/july26/P3.jpeg",
+    "/images/projects/altitude/contructions/july26/P6.jpeg",
+  ];
+
+  // August 2026
+  const augustImages = [
+    "/images/projects/altitude/contructions/aug26/P1.jpeg",
+    "/images/projects/altitude/contructions/aug26/P2.jpeg",
+    "/images/projects/altitude/contructions/aug26/P6.jpeg",
+  ];
+
+  // September 2026
+  const septemberImages = [
+    "/images/projects/altitude/contructions/sep26/P2 (1).jpg",
+    "/images/projects/altitude/contructions/sep26/P4.jpg",
+    "/images/projects/altitude/contructions/sep26/P6 (1).jpg",
+  ];
+
+  // =========================
   // ACTIVE IMAGES
   // =========================
 
-const juneImages = [
-  "/images/projects/altitude/contructions/june26/p2.jpg",
-  "/images/projects/altitude/contructions/june26/p4.jpg",
-  "/images/projects/altitude/contructions/june26/p5.jpg",
-];
+  const galleryImages =
+    activeGallery === "ext"
+      ? exteriorImages
+      : activeGallery === "ele"
+      ? elevationImages
+      : activeGallery === "am"
+      ? amenitiesImages
+      : activeGallery === "june"
+      ? juneImages
+      : activeGallery === "july"
+      ? julyImages
+      : activeGallery === "aug"
+      ? augustImages
+      : activeGallery === "sep"
+      ? septemberImages
+      : [];
 
-const galleryImages =
-  activeGallery === "ext"
-    ? exteriorImages
-    : activeGallery === "ele"
-    ? elevationImages
-    : activeGallery === "am"
-    ? amenitiesImages
-   : activeGallery === "june"
-? juneImages
-: [];
   // =========================
-  // CUSTOM ARROWS
+  // CUSTOM PREVIOUS ARROW
   // =========================
 
   const renderPrevArrows = (onClickHandler, hasPrev, label) => {
@@ -69,12 +108,17 @@ const galleryImages =
         type="button"
         onClick={onClickHandler}
         title={label}
-        className="absolute left-2 lg:left-[14%] top-1/2 -translate-y-1/2 z-20 bg-[#c08a4d] text-white w-[50px] h-[50px] rounded-full flex items-center justify-center"
+        aria-label={label}
+        className="absolute left-2 lg:left-[14%] top-1/2 -translate-y-1/2 z-20 bg-[#c08a4d] text-white w-[50px] h-[50px] rounded-full flex items-center justify-center hover:bg-[#a8753e] transition-all duration-300"
       >
         ❮
       </button>
     );
   };
+
+  // =========================
+  // CUSTOM NEXT ARROW
+  // =========================
 
   const renderNextArrows = (onClickHandler, hasNext, label) => {
     if (!hasNext) return null;
@@ -84,7 +128,8 @@ const galleryImages =
         type="button"
         onClick={onClickHandler}
         title={label}
-        className="absolute right-2 lg:right-[14%] top-1/2 -translate-y-1/2 z-20 bg-[#c08a4d] text-white w-[50px] h-[50px] rounded-full flex items-center justify-center"
+        aria-label={label}
+        className="absolute right-2 lg:right-[14%] top-1/2 -translate-y-1/2 z-20 bg-[#c08a4d] text-white w-[50px] h-[50px] rounded-full flex items-center justify-center hover:bg-[#a8753e] transition-all duration-300"
       >
         ❯
       </button>
@@ -96,17 +141,28 @@ const galleryImages =
       id="gallery"
       className="w-full py-16 bg-[#f5f5f5] flex flex-col items-center"
     >
-      {/* HEADING */}
-      <h2 className="text-4xl lg:text-6xl font-serif mb-10">Gallery</h2>
+      {/* =========================
+          HEADING
+      ========================= */}
 
-      {/* TABS */}
-      <div className="flex items-center justify-center mb-10 overflow-x-auto">
+      <h2 className="text-4xl lg:text-6xl font-serif mb-10">
+        Gallery
+      </h2>
+
+      {/* =========================
+          MAIN TABS
+      ========================= */}
+
+      <div className="flex items-center justify-center mb-10 overflow-x-auto max-w-full px-4">
+        {/* Exterior */}
+
         <button
-         onClick={() => {
-  setActiveGallery("ext");
-  setShowMonthSelector(false);
-}}
-          className={`px-8 py-3 border border-[#d7c3ae] rounded-l-lg transition-all duration-300 ${
+          type="button"
+          onClick={() => {
+            setActiveGallery("ext");
+            setShowMonthSelector(false);
+          }}
+          className={`px-6 lg:px-8 py-3 border border-[#d7c3ae] rounded-l-lg transition-all duration-300 whitespace-nowrap ${
             activeGallery === "ext"
               ? "bg-[#c08a4d] text-white"
               : "bg-white text-black"
@@ -115,12 +171,15 @@ const galleryImages =
           Exterior
         </button>
 
+        {/* Elevation */}
+
         <button
-   onClick={() => {
-  setActiveGallery("ele");
-  setShowMonthSelector(false);
-}}
-          className={`px-8 py-3 border border-[#d7c3ae] transition-all duration-300 ${
+          type="button"
+          onClick={() => {
+            setActiveGallery("ele");
+            setShowMonthSelector(false);
+          }}
+          className={`px-6 lg:px-8 py-3 border border-[#d7c3ae] transition-all duration-300 whitespace-nowrap ${
             activeGallery === "ele"
               ? "bg-[#c08a4d] text-white"
               : "bg-white text-black"
@@ -129,12 +188,15 @@ const galleryImages =
           Elevation
         </button>
 
+        {/* Amenities */}
+
         <button
-         onClick={() => {
-  setActiveGallery("am");
-  setShowMonthSelector(false);
-}}
-          className={`px-8 py-3 border border-[#d7c3ae] rounded-r-lg transition-all duration-300 ${
+          type="button"
+          onClick={() => {
+            setActiveGallery("am");
+            setShowMonthSelector(false);
+          }}
+          className={`px-6 lg:px-8 py-3 border border-[#d7c3ae] transition-all duration-300 whitespace-nowrap ${
             activeGallery === "am"
               ? "bg-[#c08a4d] text-white"
               : "bg-white text-black"
@@ -143,88 +205,56 @@ const galleryImages =
           Amenities
         </button>
 
-<button
+        {/* Actual Site Images */}
+
+        <button
+          type="button"
           onClick={() => {
-  setShowMonthSelector(true);
-  setActiveMonth("june");
-  setActiveGallery("june");
-}}
-          className={`px-8 py-3 border border-[#d7c3ae] rounded-r-lg transition-all duration-300 ${
-  showMonthSelector
-    ? "bg-[#c08a4d] text-white"
-    : "bg-white text-black"
-}`}
+            setShowMonthSelector(true);
+            setActiveMonth("june");
+            setActiveGallery("june");
+          }}
+          className={`px-6 lg:px-8 py-3 border border-[#d7c3ae] rounded-r-lg transition-all duration-300 whitespace-nowrap ${
+            showMonthSelector
+              ? "bg-[#c08a4d] text-white"
+              : "bg-white text-black"
+          }`}
         >
           Actual Site Images
         </button>
-
       </div>
 
- {/* Conditionally render month selector based on `showMonthSelector` */}
+      {/* =========================
+          MONTH SELECTOR
+      ========================= */}
+
       {showMonthSelector && (
-        <div className="flex mb-4 items-center justify-center">
-          <label htmlFor="month-select" className="mr-3 font-semibold">
+        <div className="flex flex-col sm:flex-row mb-8 items-center justify-center gap-3">
+          <label
+            htmlFor="month-select"
+            className="font-semibold text-gray-700"
+          >
             Select Month:
           </label>
+
           <select
             id="month-select"
             value={activeMonth}
             onChange={handleMonthChange}
-            className="border border-gray-300 rounded-lg px-4 py-2"
+            className="border border-gray-300 rounded-lg px-4 py-2 bg-white outline-none focus:border-[#c08a4d] cursor-pointer"
           >
-           
-                  <option value="june">June 2026</option>
-   
-                           
-
+            <option value="june">June 2026</option>
+            <option value="july">July 2026</option>
+            <option value="aug">August 2026</option>
+            <option value="sep">September 2026</option>
           </select>
         </div>
       )}
 
-   {/**    <div className={`${activeGallery == "january" ? "block" : "hidden"}`}>
-        <Carousel
-          renderArrowPrev={renderPrevArrows}
-          renderArrowNext={renderNextArrows}
-          showArrows={true}
-          autoPlay={true}
-          verticalSwipe="standard"
-          swipeable={true}
-          preventMovementUntilSwipeScrollTolerance={true}
-          swipeScrollTolerance={50}
-          showIndicators={false}
-          showThumbs={true}
-          thumbWidth={200}
-          infiniteLoop={true}
-          showStatus={false}
-          centerMode={false}
-          // centerSlidePercentage={windowSize>1023?66:100}
-        >
-          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
-            <img
-              className="object-cover"
-              alt="Banner Images"
-              src={"/images/projects/lotus-meadows/construction/jan26/p2.jpg"}
-            />
-          </div>
-          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
-            <img
-              className="object-cover"
-              alt="Banner Images"
-              src={"/images/projects/lotus-meadows/construction/jan26/p7.jpg"}
-            />
-          </div>
-          <div className="w-full relative lg:w-2/3 lg:h-[550px] bg-white flex justify-center items-center mx-auto">
-            <img
-              className="object-cover"
-              alt="Banner Images"
-              src={"/images/projects/lotus-meadows/construction/jan26/p9.jpg"}
-            />
-          </div>
-        </Carousel>
-      </div> */}
+      {/* =========================
+          CAROUSEL
+      ========================= */}
 
-
-      {/* CAROUSEL */}
       <div className="w-full">
         <Carousel
           renderArrowPrev={renderPrevArrows}
@@ -238,9 +268,14 @@ const galleryImages =
           swipeable={true}
           emulateTouch={true}
           interval={3000}
+          transitionTime={500}
+          stopOnHover={true}
         >
           {galleryImages.map((image, index) => (
-            <div key={index} className="w-full lg:w-[70%] mx-auto px-4">
+            <div
+              key={image}
+              className="w-full lg:w-[70%] mx-auto px-4"
+            >
               <img
                 src={image}
                 alt={`Gallery ${index + 1}`}
