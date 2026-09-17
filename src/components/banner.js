@@ -9,6 +9,13 @@ import { FaChevronLeft, FaChevronRight, FaTimes } from "react-icons/fa";
 
 const bannerItems = [
   {
+    url: "https://onelifehomes.com/",
+    desktopImage: "/images/banners/Onelife-banner.webp",
+    mobileImage: "/images/banners/Onelife-banner-phone.webp",
+    alt: "Onelife",
+  },
+
+  {
     url: "/projects/infinium-altitude-apartments",
     desktopImage: "/images/projects/altitude/new-price-desktop.webp",
     mobileImage: "/images/projects/altitude/new-price-mobilealtitude.webp",
@@ -120,47 +127,80 @@ export default function Banner() {
         </div>
       )}
 */}
-      <section id="home" className="banner w-full">
-        <div className="mx-auto">
-          {/* Desktop Carousel */}
-          <Carousel {...carouselSettings} className="hidden lg:block">
-            {bannerItems.map((item, index) => (
-              <Link href={item.url} key={`desktop-${index}`}>
-                <div className="relative">
-                  <Image
-                    className="h-[90vh] w-full object-contain object-top"
-                    alt={item.alt}
-                    src={item.desktopImage}
-                    width={1920}
-                    height={1080}
-                    priority={index === 0}
-                    quality={100}
-                  />
-                </div>
-              </Link>
-            ))}
-          </Carousel>
+<section id="home" className="banner w-full">
+  <div className="mx-auto">
 
-          {/* Mobile Carousel */}
-          <Carousel {...carouselSettings} className="lg:hidden">
-            {bannerItems.map((item, index) => (
-              <Link href={item.url} key={`mobile-${index}`}>
-                <div className="relative w-full">
-                  <Image
-                    className="w-full h-auto"
-                    alt={item.alt}
-                    src={item.mobileImage}
-                    width={900}
-                    height={900}
-                    priority={index === 0}
-                    quality={100}
-                  />
-                </div>
-              </Link>
-            ))}
-          </Carousel>
-        </div>
-      </section>
+    {/* Desktop Carousel */}
+    <Carousel {...carouselSettings} className="hidden lg:block">
+      {bannerItems.map((item, index) => {
+        const content = (
+          <div className="relative">
+            <Image
+              className="h-[90vh] w-full object-contain object-top"
+              alt={item.alt}
+              src={item.desktopImage}
+              width={1920}
+              height={1080}
+              priority={index === 0}
+              quality={100}
+            />
+          </div>
+        );
+
+        return item.url.startsWith("http") ? (
+          <a
+            href={item.url}
+            key={`desktop-${index}`}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {content}
+          </a>
+        ) : (
+          <Link href={item.url} key={`desktop-${index}`}>
+            {content}
+          </Link>
+        );
+      })}
+    </Carousel>
+
+    {/* Mobile Carousel */}
+    <Carousel {...carouselSettings} className="lg:hidden">
+      {bannerItems.map((item, index) => {
+        const content = (
+          <div className="relative w-full">
+            <Image
+              className="w-full h-auto"
+              alt={item.alt}
+              src={item.mobileImage}
+              width={900}
+              height={900}
+              priority={index === 0}
+              quality={100}
+            />
+          </div>
+        );
+
+        return item.url.startsWith("http") ? (
+          <a
+            href={item.url}
+            key={`mobile-${index}`}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {content}
+          </a>
+        ) : (
+          <Link href={item.url} key={`mobile-${index}`}>
+            {content}
+          </Link>
+        );
+      })}
+    </Carousel>
+
+  </div>
+</section>
+
     </>
   );
 }
