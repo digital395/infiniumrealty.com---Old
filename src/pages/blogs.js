@@ -56,7 +56,432 @@ export default function OurProjects() {
 
           <div className="grid lg:grid-cols-2 gap-12">
 
-            {/*blog 20th july update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
+
+
+  {/* =====================================================
+                BLOG 25th  - AMENITIES
+            ====================================================== */}
+
+            <div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+
+              <Link href="/blogs/aug/what-amenities-actually-add-value-to-your-property">
+
+                <Image
+                  src="/images/blogs/aug/what470x250.webp"
+                  alt="What Amenities Actually Add Value to Your Property"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover object-center"
+                />
+
+              </Link>
+
+            </div>
+
+
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+
+              <h3 className="text-3xl blue-text">
+
+                <Link href="/blogs/aug/what-amenities-actually-add-value-to-your-property">
+
+                  What Amenities Actually Add Value to Your Property
+
+                </Link>
+
+              </h3>
+
+
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    height={15}
+                    alt="Calendar"
+                  />
+                </span>
+
+                <span>
+                 25th August 2026
+                </span>
+
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                    alt="Author"
+                  />
+                </span>
+
+                <span>
+                  By - Infinium
+                </span>
+
+              </div>
+
+
+              <p className="text-gray-400">
+
+                Not all amenities are equal. Here's which ones
+                genuinely add value to your property, and which
+                ones are just there to look good in the brochure.
+
+              </p>
+
+
+              <Link
+                href="/blogs/aug/what-amenities-actually-add-value-to-your-property"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+
+            </div>
+
+
+
+{/* =====================================================
+                BLOG 20th - DESIGN TRENDS
+            ====================================================== */}
+
+            <div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+
+              <Link href="/blogs/aug/design-trends-buyers-are-asking-for-in-2026">
+
+                <Image
+                  src="/images/blogs/aug/design470x250.webp"
+                  alt="Design Trends Buyers Are Asking For in 2026"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover object-center"
+                />
+
+              </Link>
+
+            </div>
+
+
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+
+              <h3 className="text-3xl blue-text">
+
+                <Link href="/blogs/aug/design-trends-buyers-are-asking-for-in-2026">
+
+                  Design Trends Buyers Are Asking For in 2026
+
+                </Link>
+
+              </h3>
+
+
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    height={15}
+                    alt="Calendar"
+                  />
+                </span>
+
+                <span>
+                  20th August 2026
+                </span>
+
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                    alt="Author"
+                  />
+                </span>
+
+                <span>
+                  By - Infinium
+                </span>
+
+              </div>
+
+
+              <p className="text-gray-400">
+
+                What are homebuyers actually asking for in 2026?
+                A look at the design trends showing up in real
+                conversations, not just design blogs.
+
+              </p>
+
+
+              <Link
+                href="/blogs/aug/design-trends-buyers-are-asking-for-in-2026"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+
+            </div>
+
+
+
+ {/* =====================================================
+                BLOG 15th - LOCATION
+            ====================================================== */}
+
+            <div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+
+              <Link href="/blogs/aug/location-matters-more-than-size-when-choosing-a-property">
+
+                <Image
+                  src="/images/blogs/aug/location470x250.webp"
+                  alt="Location Matters More Than Size When Choosing a Property"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover object-center"
+                />
+
+              </Link>
+
+            </div>
+
+
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+
+              <h3 className="text-3xl blue-text">
+
+                <Link href="/blogs/aug/location-matters-more-than-size-when-choosing-a-property">
+
+                  Location Matters More Than Size When Choosing a Property
+
+                </Link>
+
+              </h3>
+
+
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    height={15}
+                    alt="Calendar"
+                  />
+                </span>
+
+                <span>
+                 15th August 2026
+                </span>
+
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                    alt="Author"
+                  />
+                </span>
+
+                <span>
+                  By - Infinium
+                </span>
+
+              </div>
+
+
+              <p className="text-gray-400">
+
+                Bigger isn't always better. Here's why location
+                beats square footage almost every time, and what
+                to actually look for before you buy.
+
+              </p>
+
+
+              <Link
+                href="/blogs/aug/location-matters-more-than-size-when-choosing-a-property"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+
+            </div>
+
+
+
+{/*10th blog*/}
+
+  <div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+
+              <Link href="/blogs/aug/apartment-vs-villa-which-suits-your-lifestyle-better">
+
+                <Image
+                  src="/images/blogs/aug/apartment470x25.webp"
+                  alt="Apartment vs Villa Which Suits Your Lifestyle Better"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover object-center"
+                />
+
+              </Link>
+
+            </div>
+
+
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+
+              <h3 className="text-3xl blue-text">
+
+                <Link href="/blogs/aug/apartment-vs-villa-which-suits-your-lifestyle-better">
+
+                  Apartment vs Villa: Which Suits Your Lifestyle Better?
+
+                </Link>
+
+              </h3>
+
+
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    height={15}
+                    alt="Calendar"
+                  />
+                </span>
+
+                <span>
+                 10th August 2026
+                </span>
+
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                    alt="Author"
+                  />
+                </span>
+
+                <span>
+                  By - Infinium
+                </span>
+
+              </div>
+
+
+              <p className="text-gray-400">
+
+                Apartment or villa — which one actually fits how
+                you live? A practical, no-fluff comparison to help
+                you decide, from the team at Infinium Developers.
+
+              </p>
+
+
+              <Link
+                href="/blogs/aug/apartment-vs-villa-which-suits-your-lifestyle-better"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+
+            </div>
+
+
+
+{/*5th blog*/}
+            <div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+
+              <Link href="/blogs/aug/vastu-tips-for-a-positive-and-functional-home">
+
+                <Image
+                  src="/images/blogs/aug/vastu470x250.webp"
+                  alt="Vastu Tips for a Positive and Functional Home"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover object-center"
+                  priority
+                />
+
+              </Link>
+
+            </div>
+
+
+            <div className="relative flex flex-col gap-4 items-start justify-start">
+
+              <h3 className="text-3xl blue-text">
+
+                <Link href="/blogs/aug/vastu-tips-for-a-positive-and-functional-home">
+
+                  Vastu Tips for a Positive and Functional Home
+
+                </Link>
+
+              </h3>
+
+
+              <div className="text-gray-500 flex items-center justify-start gap-4">
+
+                <span>
+                  <Image
+                    src="/images/icons/calendar.png"
+                    width={15}
+                    height={15}
+                    alt="Calendar"
+                  />
+                </span>
+
+                <span>
+                  5th August 2026
+                </span>
+
+                <span>
+                  <Image
+                    src="/images/icons/user.png"
+                    width={15}
+                    height={15}
+                    alt="Author"
+                  />
+                </span>
+
+                <span>
+                  By - Infinium
+                </span>
+
+              </div>
+
+
+              <p className="text-gray-400">
+
+                Looking for the perfect Vastu-compliant home?
+                Discover practical Vastu tips for positive energy,
+                better health, and financial growth in your new home.
+                Infinium Developers explains what really matters.
+
+              </p>
+
+
+              <Link
+                href="/blogs/aug/vastu-tips-for-a-positive-and-functional-home"
+                className="primary-btn px-6 py-2 rounded-md"
+              >
+                Read More &gt;&gt;
+              </Link>
+
+            </div>
+
+
+
+
+            {/*blog 25th july update Top Upcoming Developments Shaping the Next Chapter for Coimbatore   */}
             <div className="relative h-[250px] w-full overflow-hidden rounded-lg">
               <Link href="/blogs/july/real-estate-investment-in-coimbatore-guide">
                 <Image

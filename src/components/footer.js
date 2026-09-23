@@ -61,67 +61,82 @@ export default function () {
               </Link>
             </p>
           </div>
+<div className="flex flex-col gap-6 items-start justify-center col-span-2">
+  <h4 className="text-2xl">Useful Links</h4>
 
-          <div className="flex flex-col gap-6 items-start justify-center col-span-2">
-            <h4 className="text-2xl"> Useful Links </h4>
-            <ul className="text-gray-700 text-md">
-              <li>
-                <Link href="/# /" className="hover:underline">
-                  Home
-                </Link>
-              </li>
-              <li>
-                <Link href="/about-us" className="hover:underline">
-                  About Us
-                </Link>
-              </li>
-              <li>
-                <Link href="/team" className="hover:underline">
-                  Team
-                </Link>
-              </li>
-              <li>
-                <Link href="/blogs" className="hover:underline">
-                  Blogs
-                </Link>
-              </li>
-              <li>
-                <Link href="/awards" className="hover:underline">
-                  Awards
-                </Link>
-              </li>
-              <li>
-                <Link href="/testimonials" className="hover:underline">
-                  Testimonials
-                </Link>
-              </li>
+  <ul className="text-gray-700 text-md">
+    <li>
+      <Link href="/" className="hover:underline">
+        Home
+      </Link>
+    </li>
 
-              <li>
-                <Link
-                  href={"https://in.indeed.com/cmp/Infinium-Developers/jobs"}
-                  target="__blank"
-                  className="hover:underline"
-                >
-                  Careers
-                </Link>
-              </li>
+    <li>
+      <Link href="/about-us" className="hover:underline">
+        About Us
+      </Link>
+    </li>
 
-              <li>
-                <Link href="/contact-us" className="hover:underline">
-                  Contact
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/privacy-policy"
-                  className="hover:underline"
-                  target="__blank"
-                >
-                  Privacy Policy
-                </Link>
-              </li>
-            </ul>
-          </div>
+    <li>
+      <Link href="/team" className="hover:underline">
+        Team
+      </Link>
+    </li>
+
+    <li>
+      <Link href="/blogs" className="hover:underline">
+        Blogs
+      </Link>
+    </li>
+
+    <li>
+      <Link href="/awards" className="hover:underline">
+        Awards
+      </Link>
+    </li>
+
+    <li>
+      <Link href="/testimonials" className="hover:underline">
+        Testimonials
+      </Link>
+    </li>
+
+    <li>
+      <Link
+        href="https://in.indeed.com/cmp/Infinium-Developers/jobs"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="hover:underline"
+      >
+        Careers
+      </Link>
+    </li>
+
+    <li>
+      <Link href="/contact-us" className="hover:underline">
+        Contact
+      </Link>
+    </li>
+
+    <li>
+      <Link
+        href="/privacy-policy"
+        className="hover:underline"
+      >
+        Privacy Policy
+      </Link>
+    </li>
+
+    <li>
+      <Link
+        href="/terms-and-conditions"
+        className="hover:underline"
+      >
+        Terms & Conditions
+      </Link>
+    </li>
+  </ul>
+</div>
           <div className="flex flex-col gap-6 items-start justify-center col-span-2">
             <h4 className="text-2xl"> All Projects </h4>
             <ul className="text-gray-700 text-md">
