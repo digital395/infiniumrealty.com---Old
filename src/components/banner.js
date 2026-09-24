@@ -9,6 +9,12 @@ import { FaChevronLeft, FaChevronRight, FaTimes } from "react-icons/fa";
 
 const bannerItems = [
   {
+    url: "/",
+    desktopImage: "/images/banners/desktop-new.webp",
+    mobileImage: "/images/banners/phone-new.webp",
+    alt: "Infinium Realty",
+  },
+  {
     url: "https://onelifehomes.com/",
     desktopImage: "/images/banners/Onelife-banner.webp",
     mobileImage: "/images/banners/Onelife-banner-phone.webp",
