@@ -35,32 +35,55 @@ export default function Home() {
   const [loading, setLoading] = useState(true);
   const [show, setShow] = useState(false);
 
-  useEffect(() => {
-    if (count > 0) {
-      setLoading(false);
-    }
-    if (count % 2 === 0) {
-      var t1 = setTimeout(() => {
-        setPercentage(-23);
-        setCount(count + 1);
-      }, 1000);
-    } else if (count % 2 === 1) {
-      var t = setTimeout(() => {
-        setPercentage(-202);
-        setCount(count + 1);
-      }, 1000);
-    }
-    return () => {
-      clearTimeout(t);
-      clearTimeout(t1);
-    };
-  }, [percentage]);
+useEffect(() => {
+  const roadblockShown = localStorage.getItem("roadblockShown");
 
-  useEffect(() => {
-    if (!loading) {
-      setShow(true);
-    }
-  }, [loading]);
+  if (!roadblockShown) {
+    setShow(true);
+    localStorage.setItem("roadblockShown", "true");
+  }
+}, []);
+useEffect(() => {
+  const lastShown = localStorage.getItem("roadblockLastShown");
+  const now = Date.now();
+
+  // 24 hours in milliseconds
+  const twentyFourHours = 24 * 60 * 60 * 1000;
+
+  if (!lastShown || now - Number(lastShown) >= twentyFourHours) {
+    setShow(true);
+
+    // Store the current time
+    localStorage.setItem("roadblockLastShown", now.toString());
+  }
+}, []);
+
+  // useEffect(() => {
+  //   if (count > 0) {
+  //     setLoading(false);
+  //   }
+  //   if (count % 2 === 0) {
+  //     var t1 = setTimeout(() => {
+  //       setPercentage(-23);
+  //       setCount(count + 1);
+  //     }, 1000);
+  //   } else if (count % 2 === 1) {
+  //     var t = setTimeout(() => {
+  //       setPercentage(-202);
+  //       setCount(count + 1);
+  //     }, 1000);
+  //   }
+  //   return () => {
+  //     clearTimeout(t);
+  //     clearTimeout(t1);
+  //   };
+  // }, [percentage]);
+
+  // useEffect(() => {
+  //   if (!loading) {
+  //     setShow(true);
+  //   }
+  // }, [loading]);
   return (
     <main className={`min-h-screen ${inter.className}`}>
       <Head>
@@ -98,32 +121,38 @@ export default function Home() {
       <QueryForm />
       <Footer />
       <Whatsapp />
-      {/* <Popup
-            modal
-            overlayStyle={{ background: "rgba(0,0,0,0.8)" }}
-            closeOnDocumentClick
-            open={show}
-          >
-            {(close) => (
-              <>
-                <button
-                  onClick={() => setShow(false)}
-                  className="text-xs text-white bg-[#B3814F] px-2 py-0.5 float-right rounded-t-md"
-                >
-                  Close
-                </button>
-                <Link href={"/projects/infinium-sky-9-luxury-2-3bhk-apartments-coimbatore"}>
-                  <Image
-                    src={"/images/banners/Banners_Roadblock.jpg"}
-                    className="h-[50vh] lg:h-[80vh] w-auto mx-auto"
-                    width={1024}
-                    height={1024}
-                    alt='Loader'
-                  />
-                </Link>
-              </>
-            )}
-          </Popup> */}
+<Popup
+  modal
+  overlayStyle={{ background: "rgba(0,0,0,0.8)" }}
+  closeOnDocumentClick
+  open={show}
+  onClose={() => setShow(false)}
+>
+  {(close) => (
+    <>
+      <button
+        onClick={() => {
+          setShow(false);
+          close();
+        }}
+        className="text-xs text-white bg-[#B3814F] px-2 py-0.5 float-right rounded-t-md"
+      >
+        Close
+      </button>
+
+      {/* <Link href="/projects/infinium-sky-9-luxury-2-3bhk-apartments-coimbatore"> */}
+        <Image
+          src="/images/banners/roadblock.webp"
+          className="h-[50vh] lg:h-[80vh] w-auto mx-auto"
+          width={1024}
+          height={1024}
+          alt="Infinium"
+        />
+      {/* </Link> */}
+    </>
+  )}
+</Popup>
+
     </main>
   );
 }
