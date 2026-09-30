@@ -23,8 +23,8 @@ const bannerItems = [
 
   {
     url: "/projects/infinium-altitude-apartments",
-    desktopImage: "/images/projects/altitude/new-price-desktop.webp",
-    mobileImage: "/images/projects/altitude/new-price-mobilealtitude.webp",
+    desktopImage: "/images/banners/altidue-desktop.webp",
+    mobileImage: "/images/banners/altidue-mobile.webp",
     alt: "Altitude ",
   },
 

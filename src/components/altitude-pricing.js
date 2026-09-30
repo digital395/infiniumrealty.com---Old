@@ -40,7 +40,7 @@ export default function ConfigurationSection() {
                     1,377 sq.ft
                   </td>
                   <td className="py-3 px-4 border border-gray-400">
-                    Rs.1.01 Crs Onwards*
+                    Rs.1.07 Crs Onwards*
                   </td>
                 </tr>
                 <tr className="text-center">
@@ -90,7 +90,7 @@ export default function ConfigurationSection() {
                     Price
                   </th>
                   <td className="p-4 border border-gray-400 text-start">
-                    Rs. 1.01 Crs Onwards*
+                    Rs. 1.07 Crs Onwards*
                   </td>
                 </tr>
               </tbody>

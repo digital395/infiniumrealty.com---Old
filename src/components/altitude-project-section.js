@@ -53,7 +53,7 @@ export default function () {
             </span>
           </div>
           <p className="text-xl text-center rounded-2xl border border-gray-500 px-3 py-2">
-            Rs.1.01 Crs Onwards*
+            Rs.1.07 Crs Onwards*
           </p>
           {/*   <div className="flex flex-col gap-1 text-center">
              <div className="flex md:flex-row flex-col gap-4">
