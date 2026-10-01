@@ -10,8 +10,8 @@ import { FaChevronLeft, FaChevronRight, FaTimes } from "react-icons/fa";
 const bannerItems = [
   {
     url: "/",
-    desktopImage: "/images/banners/desktop-new.webp",
-    mobileImage: "/images/banners/phone-new.webp",
+    desktopImage: "/images/banners/desktop-new-1.webp",
+    mobileImage: "/images/banners/phone-new-1.webp",
     alt: "Infinium Realty",
   },
   {
