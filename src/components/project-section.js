@@ -47,7 +47,7 @@ export default function () {
           <div className="flex text-xl font-bold">
             {/* <span className="py-1 px-2"><span className="text-[#6b422f] block">Price</span> <span className="line-through">4.32 Crs</span></span> */}
             <span className="py-1 px-2">
-              <span className="text-[#6b422f]">Price:</span> Rs.5 Crs Onwards
+              <span className="text-[#6b422f]">Price:</span> Rs.5.5 Crs* (All Inclusive + Registration)
             </span>
           </div>
           <p className="py-2 px-4 border border-gray-500 rounded-2xl self-center font-semibold">

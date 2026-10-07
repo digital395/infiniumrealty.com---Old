@@ -30,7 +30,7 @@ export default function () {
                 <th className="p-4 border-r border-gray-400">
                   3600 Sq.Ft to 4300 Sq.Ft
                 </th>
-                <th className="p-4"> Rs.5 Crs Onwards </th>
+                <th className="p-4"> Rs.5.5 Crs* (All Inclusive + Registration) </th>
               </tr>
             </thead>
           </table>
@@ -65,7 +65,7 @@ export default function () {
               <tr>
                 <th className="p-4 border-b border-gray-400 bg-blue">Price</th>
                 <th className="p-4 border-b border-gray-400">
-                  Rs.5 Crs Onwards
+                  Rs.5.5 Crs* (All Inclusive + Registration)
                 </th>
               </tr>
             </thead>
