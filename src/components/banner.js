@@ -28,12 +28,12 @@ const bannerItems = [
     alt: "Altitude ",
   },
 
-  {
-    url: "/projects/infinium-lotus-meadows",
-    desktopImage: "/images/batch-new-banner/desktop-lm-apt.jpg",
-    mobileImage: "/images/batch-new-banner/mobile-lm-apt.jpg",
-    alt: "Lotus apartment Banner Images",
-  },
+  // {
+  //   url: "/projects/infinium-lotus-meadows",
+  //   desktopImage: "/images/batch-new-banner/desktop-lm-apt.jpg",
+  //   mobileImage: "/images/batch-new-banner/mobile-lm-apt.jpg",
+  //   alt: "Lotus apartment Banner Images",
+  // },
 ];
 
 // Custom arrow styles
