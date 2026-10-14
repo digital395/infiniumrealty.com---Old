@@ -58,6 +58,320 @@ export default function OurProjects() {
 
 
 
+{/* =====================================================
+    BLOG 25th SEPTEMBER - MULTI-FUNCTIONAL HOME
+====================================================== */}
+
+<div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+  <Link href="/blogs/sep/multi-functional-home-flexible-design-guide">
+    <Image
+      src="/images/blogs/sep/Blog-05.webp"
+      alt="Multi-Functional Spaces: How to Design a Home That Accommodates Work, Wellness, and Hosting"
+      fill
+      sizes="(max-width: 768px) 100vw, 50vw"
+      className="object-cover object-center"
+    />
+  </Link>
+</div>
+
+<div className="relative flex flex-col gap-4 items-start justify-start">
+  <h3 className="text-3xl blue-text">
+    <Link href="/blogs/sep/multi-functional-home-flexible-design-guide">
+      Multi-Functional Spaces: How to Design a Home That Accommodates Work, Wellness, and Hosting
+    </Link>
+  </h3>
+
+  <div className="text-gray-500 flex flex-wrap items-center justify-start gap-4">
+    <span>
+      <Image
+        src="/images/icons/calendar.png"
+        width={15}
+        height={15}
+        alt="Calendar"
+      />
+    </span>
+
+    <span>25th September 2026</span>
+
+    <span>
+      <Image
+        src="/images/icons/user.png"
+        width={15}
+        height={15}
+        alt="Author"
+      />
+    </span>
+
+    <span>By - Infinium</span>
+  </div>
+
+  <p className="text-gray-400">
+    Discover how a Multi-Functional Home can accommodate work,
+    wellness, and hosting through Flexible Home Design, adaptable
+    Multi-Purpose Rooms, and thoughtfully planned living spaces.
+  </p>
+
+  <Link
+    href="/blogs/sep/multi-functional-home-flexible-design-guide"
+    className="primary-btn px-6 py-2 rounded-md"
+  >
+    Read More &gt;&gt;
+  </Link>
+</div>
+
+
+{/* =====================================================
+    BLOG 20th SEPTEMBER - CUSTOMER REVIEWS
+====================================================== */}
+
+<div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+  <Link href="/blogs/sep/what-infiniums-customers-say-real-stories">
+    <Image
+      src="/images/blogs/sep/Blog-04.webp"
+      alt="What Infinium’s Customers Say: Real Stories Behind the Reviews"
+      fill
+      sizes="(max-width: 768px) 100vw, 50vw"
+      className="object-cover object-center"
+    />
+  </Link>
+</div>
+
+<div className="relative flex flex-col gap-4 items-start justify-start">
+  <h3 className="text-3xl blue-text">
+    <Link href="/blogs/sep/what-infiniums-customers-say-real-stories">
+      What Infinium’s Customers Say: Real Stories Behind the Reviews
+    </Link>
+  </h3>
+
+  <div className="text-gray-500 flex flex-wrap items-center justify-start gap-4">
+    <span>
+      <Image
+        src="/images/icons/calendar.png"
+        width={15}
+        height={15}
+        alt="Calendar"
+      />
+    </span>
+
+    <span>20th September 2026</span>
+
+    <span>
+      <Image
+        src="/images/icons/user.png"
+        width={15}
+        height={15}
+        alt="Author"
+      />
+    </span>
+
+    <span>By - Infinium</span>
+  </div>
+
+  <p className="text-gray-400">
+    Explore what homeowner reviews reveal about Infinium’s customer
+    experience, from transparent booking and responsive post-handover
+    support to the sense of community that makes a house feel like home.
+  </p>
+
+  <Link
+    href="/blogs/sep/what-infiniums-customers-say-real-stories"
+    className="primary-btn px-6 py-2 rounded-md"
+  >
+    Read More &gt;&gt;
+  </Link>
+</div>
+
+
+
+{/* =====================================================
+    BLOG 15th SEPTEMBER - GANAPATHY VS SARAVANAMPATTI
+====================================================== */}
+
+<div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+  <Link href="/blogs/sep/ganapathy-vs-saravanampatti-coimbatore-micro-markets">
+    <Image
+      src="/images/blogs/sep/Blog-03.webp"
+      alt="Ganapathy vs Saravanampatti: Comparing Coimbatore's Fastest-Growing Micro-Markets"
+      fill
+      sizes="(max-width: 768px) 100vw, 50vw"
+      className="object-cover object-center"
+    />
+  </Link>
+</div>
+
+<div className="relative flex flex-col gap-4 items-start justify-start">
+  <h3 className="text-3xl blue-text">
+    <Link href="/blogs/sep/ganapathy-vs-saravanampatti-coimbatore-micro-markets">
+      Ganapathy vs Saravanampatti: Comparing Coimbatore's Fastest-Growing Micro-Markets
+    </Link>
+  </h3>
+
+  <div className="text-gray-500 flex flex-wrap items-center justify-start gap-4">
+    <span>
+      <Image
+        src="/images/icons/calendar.png"
+        width={15}
+        height={15}
+        alt="Calendar"
+      />
+    </span>
+
+    <span>15th September 2026</span>
+
+    <span>
+      <Image
+        src="/images/icons/user.png"
+        width={15}
+        height={15}
+        alt="Author"
+      />
+    </span>
+
+    <span>By - Infinium</span>
+  </div>
+
+  <p className="text-gray-400">
+    Compare Ganapathy and Saravanampatti in Coimbatore to understand
+    their connectivity, price trajectories, social infrastructure,
+    rental demand, and investment potential.
+  </p>
+
+  <Link
+    href="/blogs/sep/ganapathy-vs-saravanampatti-coimbatore-micro-markets"
+    className="primary-btn px-6 py-2 rounded-md"
+  >
+    Read More &gt;&gt;
+  </Link>
+</div>
+
+
+
+
+{/* =====================================================
+    BLOG 10th SEPTEMBER - ASPIRATIONAL LIVING
+====================================================== */}
+
+<div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+  <Link href="/blogs/sep/inside-infiniums-design-philosophy-aspirational-living">
+    <Image
+      src="/images/blogs/sep/Blog-02.webp"
+      alt="Inside Infinium's Design Philosophy: What Aspirational Living Actually Looks Like"
+      fill
+      sizes="(max-width: 768px) 100vw, 50vw"
+      className="object-cover object-center"
+    />
+  </Link>
+</div>
+
+<div className="relative flex flex-col gap-4 items-start justify-start">
+  <h3 className="text-3xl blue-text">
+    <Link href="/blogs/sep/inside-infiniums-design-philosophy-aspirational-living">
+      Inside Infinium’s Design Philosophy: What "Aspirational Living" Actually Looks Like
+    </Link>
+  </h3>
+
+  <div className="text-gray-500 flex flex-wrap items-center justify-start gap-4">
+    <span>
+      <Image
+        src="/images/icons/calendar.png"
+        width={15}
+        height={15}
+        alt="Calendar"
+      />
+    </span>
+
+    <span>10th September 2026</span>
+
+    <span>
+      <Image
+        src="/images/icons/user.png"
+        width={15}
+        height={15}
+        alt="Author"
+      />
+    </span>
+
+    <span>By - Infinium</span>
+  </div>
+
+  <p className="text-gray-400">
+    Discover what Aspirational Living actually means through thoughtful
+    Home Design, flexible layouts, natural light, lasting materials,
+    and well-planned Community Living with Infinium.
+  </p>
+
+  <Link
+    href="/blogs/sep/inside-infiniums-design-philosophy-aspirational-living"
+    className="primary-btn px-6 py-2 rounded-md"
+  >
+    Read More &gt;&gt;
+  </Link>
+</div>
+
+
+
+{/* =====================================================
+    BLOG 5th SEPTEMBER - SMART HOME
+====================================================== */}
+
+<div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+  <Link href="/blogs/sep/smart-home-energy-efficient-blueprint">
+    <Image
+      src="/images/blogs/sep/Blog-01.webp"
+      alt="The Ultimate 2026 Smart Home & Energy Efficiency Blueprint"
+      fill
+      sizes="(max-width: 768px) 100vw, 50vw"
+      className="object-cover object-center"
+    />
+  </Link>
+</div>
+
+<div className="relative flex flex-col gap-4 items-start justify-start">
+  <h3 className="text-3xl blue-text">
+    <Link href="/blogs/sep/smart-home-energy-efficient-blueprint">
+      The Ultimate 2026 Smart Home & Energy Efficiency Blueprint
+    </Link>
+  </h3>
+
+  <div className="text-gray-500 flex flex-wrap items-center justify-start gap-4">
+    <span>
+      <Image
+        src="/images/icons/calendar.png"
+        width={15}
+        height={15}
+        alt="Calendar"
+      />
+    </span>
+
+    <span>5th September 2026</span>
+
+    <span>
+      <Image
+        src="/images/icons/user.png"
+        width={15}
+        height={15}
+        alt="Author"
+      />
+    </span>
+
+    <span>By - Infinium</span>
+  </div>
+
+  <p className="text-gray-400">
+    Discover essential Smart Home and Home Automation upgrades
+    for 2026. Explore solar-ready wiring, energy-efficient systems,
+    smart locks, and connected security designed to reduce
+    long-term costs and improve everyday living.
+  </p>
+
+  <Link
+    href="/blogs/sep/smart-home-energy-efficient-blueprint"
+    className="primary-btn px-6 py-2 rounded-md"
+  >
+    Read More &gt;&gt;
+  </Link>
+</div>
+
   {/* =====================================================
                 BLOG 25th  - AMENITIES
             ====================================================== */}
