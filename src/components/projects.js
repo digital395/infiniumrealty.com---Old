@@ -25,7 +25,11 @@ export default function ({ shoTopImage = true }) {
               Discover Our {shoTopImage ? "Latest" : ""} Project
             </h3>
           </div>
-
+          <div className="w-full px-4 lg:px-20">
+            <h4 className="text-3xl font-semibold text-center">
+              Ongoing Projects
+            </h4>
+          </div>
           <div className="grid md:grid-cols-2 px-4 lg:px-20 gap-6">
             {/* First Project */}
             <div className="flex flex-col gap-4 items-center justify-start w-full max-w-full px-4">
@@ -116,73 +120,108 @@ export default function ({ shoTopImage = true }) {
 
           {/* Second Row */}
           <div className="grid md:grid-cols-2 px-4 lg:px-20 gap-4">
-            {/* Central 16 */}
-            <div className="flex flex-col gap-4 items-center justify-start lg:w-full lg:mx-auto">
-              <div className="w-full relative h-[250px] lg:h-[400px] p-0 m-0">
-                <Link href="/projects/4bhk-villas-for-sale-coimbatore-central-16">
-                  <Image
-                    src="/images/central-16.jpg"
+              <div className="flex flex-col gap-4 items-center justify-start w-full max-w-full px-4">
+              <div className="relative w-full rounded-md overflow-hidden">
+                <Image
+                  src="/images/central-16.jpg"
                     alt="Central 16 Project"
-                    fill
-                    className="object-contain object-left-bottom"
-                  />
-                  <span className="absolute right-0 bottom-0 px-3 py-1 text-sm text-gray-50 bg-black/50">
-                    Coimbatore, Tamil Nadu
-                  </span>
-                </Link>
+                  width={1200} // Set based on original aspect ratio
+                  height={800}
+                  layout="responsive"
+                  className="rounded-md object-cover"
+                  priority
+                />
+                {/* Overlay label */}
+                <span className="absolute right-0 bottom-0 px-3 py-1 text-xs sm:text-sm text-white bg-black/50 z-10">
+                  Coimbatore, Tamil Nadu
+                </span>
+                {/* Link over entire image */}
+                <Link
+                  href="/projects/4bhk-villas-for-sale-coimbatore-central-16"
+                  className="absolute inset-0 z-0"
+                />
               </div>
-              <Link href="/projects/4bhk-villas-for-sale-coimbatore-central-16">
-                4 BHK Villas, Ramanathapuram
-              </Link>
-              <Link href="/projects/4bhk-villas-for-sale-coimbatore-central-16">
-                Coimbatore
-              </Link>
+
               <Link
                 href="/projects/4bhk-villas-for-sale-coimbatore-central-16"
-                className="primary-btn rounded-lg py-2 px-4 text-sm uppercase"
+                className="text-center text-sm sm:text-base font-medium"
               >
-                Know More
+                 4 BHK Villas, Ramanathapuram
               </Link>
-            </div>
-            {/* Crimson Crest */}
-            <div className="flex flex-col gap-4 items-center justify-start lg:w-full lg:mx-auto">
-              <div className="w-full relative h-[250px] lg:h-[400px] p-0 m-0">
-                <Link href="/projects/crimson-crest-2-3bhk-apartments-peelamedu-coimbatore">
-                  <Image
-                    src="/images/projects/crimson/infinum-elevation.jpeg"
-                    alt="Crimson Crest Project"
-                    fill
-                    className="object-contain object-left-bottom"
-                  />
-                  <span className="absolute right-0 bottom-0 px-3 py-1 text-sm text-gray-50 bg-black/50">
-                    Coimbatore, Tamil Nadu
-                  </span>
-                </Link>
-              </div>
-              <Link href="/projects/crimson-crest-2-3bhk-apartments-peelamedu-coimbatore">
-                2 & 3 BHK Apartments, Peelamedu
-              </Link>
-              <Link href="/projects/crimson-crest-2-3bhk-apartments-peelamedu-coimbatore">
+
+              <Link
+                href="/projects/4bhk-villas-for-sale-coimbatore-central-16"
+                className="text-center text-sm text-gray-600"
+              >
                 Coimbatore
               </Link>
+
               <Link
-                href="/projects/crimson-crest-2-3bhk-apartments-peelamedu-coimbatore"
-                className="primary-btn rounded-lg py-2 px-4 text-sm uppercase"
+                href="/projects/4bhk-villas-for-sale-coimbatore-central-16"
+                className="primary-btn rounded-lg py-2 px-4 text-xs sm:text-sm uppercase"
               >
                 Know More
               </Link>
             </div>
-          </div>
+             <div className="flex flex-col gap-4 items-center justify-start w-full max-w-full px-4">
+              <div className="relative w-full rounded-md overflow-hidden">
+                <Image
+                   src="/images/new-banner/infinium-logo-villa.jpg"
+                    alt="Infinium Villas"
+                  width={1200} // Set based on original aspect ratio
+                  height={800}
+                  layout="responsive"
+                  className="rounded-md object-cover"
+                  priority
+                />
+                {/* Overlay label */}
+                <span className="absolute right-0 bottom-0 px-3 py-1 text-xs sm:text-sm text-white bg-black/50 z-10">
+                  Coimbatore, Tamil Nadu
+                </span>
+                {/* Link over entire image */}
+                <Link
+                  href="/projects/infinium-lotus-meadows"
+                  className="absolute inset-0 z-0"
+                />
+              </div>
 
+              <Link
+                href="/projects/infinium-lotus-meadows"
+                className="text-center text-sm sm:text-base font-medium"
+              >
+   3 & 4 BHK Villas, Saravanampatti
+                       </Link>
+
+              <Link
+                href="/projects/infinium-lotus-meadows"
+                className="text-center text-sm text-gray-600"
+              >
+                Coimbatore
+              </Link>
+
+              <Link
+                href="/projects/infinium-lotus-meadows"
+                className="primary-btn rounded-lg py-2 px-4 text-xs sm:text-sm uppercase"
+              >
+                Know More
+              </Link>
+            </div>
+        
+          </div>
+<div className="w-full px-4 lg:px-20 mt-8">
+  <h4 className="text-3xl font-semibold text-center">
+    Completed Projects
+  </h4>
+</div>
           {/* Third Row */}
           <div className="grid md:grid-cols-2 px-4 lg:px-20 gap-6">
             {/* Project 5 */}
             <div className="flex flex-col gap-4 items-center justify-start w-full px-4">
               <div className="relative w-full rounded-md overflow-hidden">
-                <Link href="/projects/infinium-lotus-meadows">
+                <Link href="/projects/crimson-crest-2-3bhk-apartments-peelamedu-coimbatore">
                   <Image
-                    src="/images/new-banner/infinium-logo-villa.jpg"
-                    alt="Infinium Villas"
+                    src="/images/projects/crimson/infinum-elevation.jpeg"
+                    alt="Crimson Crest Project"
                     width={1200}
                     height={800}
                     className="rounded-md object-cover"
@@ -195,21 +234,21 @@ export default function ({ shoTopImage = true }) {
               </div>
 
               <Link
-                href="/projects/infinium-lotus-meadows"
+                href="/projects/crimson-crest-2-3bhk-apartments-peelamedu-coimbatore"
                 className="text-center text-sm sm:text-base font-medium"
               >
-                3 & 4 BHK Villas, Saravanampatti
+                  2 & 3 BHK Apartments, Peelamedu
               </Link>
 
               <Link
-                href="/projects/infinium-lotus-meadows"
+                href="/projects/crimson-crest-2-3bhk-apartments-peelamedu-coimbatore"
                 className="text-center text-sm text-gray-600"
               >
                 Coimbatore
               </Link>
 
               <Link
-                href="/projects/infinium-lotus-meadows"
+                href="/projects/crimson-crest-2-3bhk-apartments-peelamedu-coimbatore"
                 className="primary-btn rounded-lg py-2 px-4 text-xs sm:text-sm uppercase"
               >
                 Know More

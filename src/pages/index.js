@@ -8,7 +8,7 @@ import HomeAbout from "@/components/home-about";
 import Seperator from "@/components/seperator";
 import MisiionVision from "@/components/misiion-vision";
 import VideoSection from "@/components/VideoSection";
-import Projects from "@/components/projects";
+import Projects from "@/components/overview-project";
 import BrandSection from "@/components/brand-section";
 import Services from "@/components/services";
 import NewsMedia from "@/components/news-media";

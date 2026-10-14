@@ -37,6 +37,37 @@ export default function ({ isSticky = 0 }) {
       menuRef.current.classList.add("hidden");
     }
   };
+
+  const completedProjects = [
+    {
+      name: "Crimson Crest – Peelamedu",
+      href: "/projects/crimson-crest-2-3bhk-apartments-peelamedu-coimbatore",
+    },
+    {
+      name: "Sky 9 – Goldwins",
+      href: "/projects/infinium-sky-9-luxury-2-3bhk-apartments-coimbatore",
+    },
+  ];
+
+  const ongoingProjects = [
+    {
+      name: "Onelife – Vedapatti",
+      href: "https://onelifehomes.com/vedapatti/",
+    },
+    {
+      name: "Altitude – Ganapathy",
+      href: "/projects/infinium-altitude-apartments",
+    },
+    {
+      name: "Lotus Meadows – Saravanampatti",
+      href: "/projects/infinium-lotus-meadows",
+    },
+    {
+      name: "Central 16 – Ramanathapuram",
+      href: "/projects/4bhk-villas-for-sale-coimbatore-central-16",
+    },
+  ];
+
   return (
     <header
       id="header"
@@ -134,7 +165,7 @@ export default function ({ isSticky = 0 }) {
               className="w-24 md:w-auto"
             />
           </Link>
-        {/**   <Link href={"/"}>
+          {/**   <Link href={"/"}>
             <Image
               src="/images/batch-new-banner/tuv.jpg"
               width={80}
@@ -243,48 +274,32 @@ export default function ({ isSticky = 0 }) {
                 arrow={false}
               >
                 <ul className="absolute bg-white border-gray-200 mt-2 py-2 w-72 font-light text-sm">
-                  <li className="px-4 py-2 text-primary hover:bg-gray-100 outline-none border-none hover:outline-none font-light">
-                    <Link href={"https://onelifehomes.com/vedapatti/"}>
-                      Onelife – Vedapatti
-                    </Link>
+                  <li className="px-4 py-2 mt-2 font-semibold text-gray-500 border-t">
+                    Ongoing Projects
                   </li>
-                  <li className="px-4 py-2 text-primary hover:bg-gray-100 outline-none border-none hover:outline-none font-light">
-                    <Link href={"/projects/infinium-altitude-apartments"}>
-                      Altitude – Ganapathy
-                    </Link>
-                  </li>
-                  <li className="px-4 py-2 text-primary hover:bg-gray-100 outline-none border-none hover:outline-none font-light">
-                    <Link href={"/projects/infinium-lotus-meadows"}>
-                      Lotus Meadows – Saravanampatti
-                    </Link>
-                  </li>
-                  <li className="px-4 py-2 text-primary hover:bg-gray-200 outline-none border-none hover:outline-none font-light">
-                    <Link
-                      href={
-                        "/projects/4bhk-villas-for-sale-coimbatore-central-16"
-                      }
+
+                  {ongoingProjects.map((project) => (
+                    <li
+                      key={project.name}
+                      className="px-4 py-2 text-primary hover:bg-gray-100"
                     >
-                      Central 16 – Ramanathapuram
-                    </Link>
+                      <Link href={project.href}>{project.name}</Link>
+                    </li>
+                  ))}
+                  <li className="px-4 py-2 font-semibold text-gray-500">
+                    Completed Projects
                   </li>
-                  <li className="px-4 py-2 text-primary hover:bg-gray-200 outline-none border-none hover:outline-none font-light">
-                    <Link
-                      href={
-                        "/projects/crimson-crest-2-3bhk-apartments-peelamedu-coimbatore"
-                      }
+
+                  {completedProjects.map((project) => (
+                    <li
+                      key={project.name}
+                      className="px-4 py-2 text-primary hover:bg-gray-100"
                     >
-                      Crimson Crest – Peelamedu
-                    </Link>
-                  </li>
-                  <li className="px-4 py-2 text-primary hover:bg-gray-100 outline-none border-none hover:outline-none font-light">
-                    <Link
-                      href={
-                        "/projects/infinium-sky-9-luxury-2-3bhk-apartments-coimbatore"
-                      }
-                    >
-                      Sky 9 – Goldwins
-                    </Link>
-                  </li>
+                      <Link href={project.href}>{project.name}</Link>
+                    </li>
+                  ))}
+
+                  {/* Ongoing Projects */}
                 </ul>
               </Popup>
             </li>
