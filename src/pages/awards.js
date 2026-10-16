@@ -79,7 +79,7 @@ export default function Infinium() {
           </div>
         </section>
 
- {/* Luxury Project of the Year 2025 */}
+        {/* Luxury Project of the Year 2025 */}
         <section className="w-full flex justify-center bg-white px-4 sm:px-8 md:px-16 pt-10 md:pt-16">
           <div className="flex flex-col md:flex-row w-full max-w-[1200px] mx-auto rounded-xl overflow-hidden shadow-md">
             {/* LEFT SIDE - Image Frame */}
@@ -126,10 +126,10 @@ export default function Infinium() {
           </div>
         </section>
 
- {/* Real Estate Developer of the Year 2025 */}
+        {/* Real Estate Developer of the Year 2025 */}
         <section className="w-full flex justify-center bg-white px-4 sm:px-8 md:px-16 pt-10 md:pt-16">
           <div className="flex flex-col md:flex-row w-full max-w-[1200px] mx-auto rounded-xl overflow-hidden shadow-md">
-             {/* Left Side - Text  */}
+            {/* Left Side - Text  */}
             <div className="w-full md:w-1/2 relative flex justify-center items-center bg-[#1b1784] text-white px-6 sm:px-8 md:px-12 py-10 overflow-hidden">
               {/* Decorative background */}
               <img
@@ -159,10 +159,7 @@ export default function Infinium() {
                 />
               </div>
             </div>
-           
-           
-           
-           
+
             {/* RIGHT SIDE - Text & Logos */}
             <div className="w-full md:w-1/2 bg-white flex justify-center items-center p-4">
               <div className="w-[568px] h-[455px] max-w-full max-h-full flex justify-center items-center">
@@ -173,8 +170,6 @@ export default function Infinium() {
                 />
               </div>
             </div>
-
-          
           </div>
         </section>
         {/* silicon */}
@@ -225,9 +220,8 @@ export default function Infinium() {
         </section>
 
         {/* Great Place to Work Certification */}
-        <section className="w-full flex flex-col md:flex-row items-stretch px-4 sm:px-8 md:px-16 bg-white pt-10 md:pt-16">
+        <section className="w-full flex flex-col md:flex-row items-stretch px-4 sm:px-8 md:px-16 bg-white pt-10 md:pt-16 pb-10 md:pb-16">
           <div className="flex flex-col md:flex-row w-full max-w-[1200px] mx-auto rounded-lg overflow-hidden shadow-md">
-           
             {/* Left Side - Text  */}
             <div className="w-full md:w-1/2 relative flex flex-col justify-center bg-[#1b1784] text-white px-6 sm:px-8 md:px-12 py-10 md:py-16 overflow-hidden">
               <img
@@ -247,7 +241,7 @@ export default function Infinium() {
                 </p>
               </div>
             </div>
-           
+
             {/* RIGHT SIDE - Text & Logos */}
             <div className="w-full md:w-1/2 bg-white flex justify-center items-center p-4">
               <img
@@ -256,27 +250,23 @@ export default function Infinium() {
                 className="w-full max-w-full h-auto object-contain"
               />
             </div>
-
-           
           </div>
         </section>
 
         {/* TÜV SÜD Certification – 14001 */}
-        <section className="w-full flex flex-col md:flex-row items-stretch px-4 sm:px-8 md:px-16 bg-white pt-10 md:pt-16">
-          <div className="flex flex-col md:flex-row w-full max-w-[1200px] mx-auto rounded-lg overflow-hidden shadow-md">
-         {/* Left Side - Text  */}
-            <div className="w-full md:w-1/2 bg-white flex justify-center items-center p-4">
+        {/* <section className="w-full flex flex-col md:flex-row items-stretch px-4 sm:px-8 md:px-16 bg-white pt-10 md:pt-16">
+          <div className="flex flex-col md:flex-row w-full max-w-[1200px] mx-auto rounded-lg overflow-hidden shadow-md"> */}
+        {/* Left Side - Text  */}
+        {/* <div className="w-full md:w-1/2 bg-white flex justify-center items-center p-4">
               <img
                 src="/images/awards/14001.jpg"
                 alt="TÜV SÜD Certification 9001"
                 className="w-full max-w-full h-auto object-contain"
               />
-            </div>
-         
-         
-         
-            {/* Right Side - Image*/}
-            <div className="w-full md:w-1/2 relative flex flex-col justify-center bg-[#1b1784] text-white px-6 sm:px-8 md:px-12 py-10 md:py-16 overflow-hidden">
+            </div> */}
+
+        {/* Right Side - Image*/}
+        {/* <div className="w-full md:w-1/2 relative flex flex-col justify-center bg-[#1b1784] text-white px-6 sm:px-8 md:px-12 py-10 md:py-16 overflow-hidden">
               <img
                 src="/images/awards/blue-frame2.png"
                 alt="Decorative Lines"
@@ -295,13 +285,13 @@ export default function Infinium() {
 
             
           </div>
-        </section>
+        </section> */}
 
         {/* TÜV SÜD Certification – 9001 */}
-        <section className="w-full flex flex-col md:flex-row items-stretch px-4 sm:px-8 md:px-16 bg-white pt-10 md:pt-16">
-          <div className="flex flex-col md:flex-row w-full max-w-[1200px] mx-auto rounded-lg overflow-hidden shadow-md">
-            {/* Left Side - Text */}
-            <div className="w-full md:w-1/2 relative flex flex-col justify-center bg-[#1b1784] text-white px-6 sm:px-8 md:px-12 py-10 md:py-16 overflow-hidden">
+        {/* <section className="w-full flex flex-col md:flex-row items-stretch px-4 sm:px-8 md:px-16 bg-white pt-10 md:pt-16">
+          <div className="flex flex-col md:flex-row w-full max-w-[1200px] mx-auto rounded-lg overflow-hidden shadow-md"> */}
+        {/* Left Side - Text */}
+        {/* <div className="w-full md:w-1/2 relative flex flex-col justify-center bg-[#1b1784] text-white px-6 sm:px-8 md:px-12 py-10 md:py-16 overflow-hidden">
               <img
                 src="/images/awards/blue-frame2.png"
                 alt="Decorative Lines"
@@ -316,10 +306,10 @@ export default function Infinium() {
                   management systems meet internationally recognized benchmarks.
                 </p>
               </div>
-            </div>
+            </div> */}
 
-            {/* Right Side - Image */}
-            <div className="w-full md:w-1/2 bg-white flex justify-center items-center p-4">
+        {/* Right Side - Image */}
+        {/* <div className="w-full md:w-1/2 bg-white flex justify-center items-center p-4">
               <img
                 src="/images/awards/9001.jpg"
                 alt="TÜV SÜD Certification 9001"
@@ -327,25 +317,23 @@ export default function Infinium() {
               />
             </div>
           </div>
-        </section>
+        </section> */}
 
         {/* TÜV SÜD Certification – 45001 */}
-        <section className="w-full flex flex-col md:flex-row items-stretch px-4 sm:px-8 md:px-16 bg-white pt-10 md:pt-16 pb-10 md:pb-16">
+        {/* <section className="w-full flex flex-col md:flex-row items-stretch px-4 sm:px-8 md:px-16 bg-white pt-10 md:pt-16 pb-10 md:pb-16">
           <div className="flex flex-col md:flex-row w-full max-w-[1200px] mx-auto rounded-lg overflow-hidden shadow-md">
-           
-            {/* Left Side - Text  */}
-            <div className="w-full md:w-1/2 bg-white flex justify-center items-center p-4">
+            */}
+        {/* Left Side - Text  */}
+        {/* <div className="w-full md:w-1/2 bg-white flex justify-center items-center p-4">
               <img
                 src="/images/awards/45001.jpg"
                 alt="TÜV SÜD Certification 45001"
                 className="w-full max-w-full h-auto object-contain"
               />
-            </div>
-           
-           
-           
-            {/* Right Side - Image */}
-            <div className="w-full md:w-1/2 relative flex flex-col justify-center bg-[#1b1784] text-white px-6 sm:px-8 md:px-12 py-10 md:py-16 overflow-hidden">
+            </div> */}
+
+        {/* Right Side - Image */}
+        {/* <div className="w-full md:w-1/2 relative flex flex-col justify-center bg-[#1b1784] text-white px-6 sm:px-8 md:px-12 py-10 md:py-16 overflow-hidden">
               <img
                 src="/images/awards/blue-frame2.png"
                 alt="Decorative Lines"
@@ -364,7 +352,7 @@ export default function Infinium() {
 
            
           </div>
-        </section>
+        </section> */}
 
         <Footer />
       </main>
