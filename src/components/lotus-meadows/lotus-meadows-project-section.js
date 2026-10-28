@@ -56,7 +56,7 @@ export default function () {
             <span className="font-bold">Rs.1.99 Crs</span> Onwards*
           </p>
           <p className="text-[18px] text-center rounded-2xl border border-gray-500 px-3 py-2 text-black opacity-70">
-            2 & 3 BHK Apartment from{" "}
+            2 BHK Apartment from{" "}
             <span className="font-bold">Rs.99 Lacs</span> Onwards*
           </p>
           {/* <p className="text-center text-xl w-full py-1 px-2 font-bold">

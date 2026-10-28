@@ -1,3 +1,4 @@
+
 export default function () {
   return (
     <section className="price-section bg-gray-100 container mx-auto px-4 py-6 lg:min-h-[350px]">
@@ -6,74 +7,85 @@ export default function () {
           <p className="subheading capitalize text-2xl md:text-5xl font-bold mb-2">
             Configuration
           </p>
-
-          {/* <div className="flex md:flex-row flex-col gap-4 md:gap-8">
-            <div className="bg-gray-300 py-2 px-4">
-              Market Price - Rs.<span className="line-through">8000/Sqft</span>
-            </div>
-            <div className="bg-black text-white py-2 px-4">
-              Infinium Price - Rs.
-              <span className="">6800/Sqft</span>
-            </div>
-             <div className="primary-btn text-white py-2 px-4">
-              Launch Offer Price - Rs.5999/Sqft
-            </div> 
-          </div> */}
         </div>
 
-        <div className="w-full md:w-2/3 border border-gray-400 rounded-xl">
+        <div className="w-full md:w-2/3 border border-gray-400 rounded-xl overflow-hidden">
+          {/* Mobile Table */}
           <table className="w-full table-auto lg:hidden">
             <thead>
               <tr className="bg-gray-100 text-center">
-                <th className="py-2 px-4 border">BHK</th>
-                <th className="py-2 px-4 border">Unit Type</th>
-                <th className="py-2 px-4 border">Super Built-up Area</th>
-                {/* <th className="py-2 px-4 border">Price per Sqft</th> */}
-                <th className="py-2 px-4 border">P Range</th>
+                <th className="py-2 px-4 border border-gray-400">BHK</th>
+                <th className="py-2 px-4 border border-gray-400">Unit Type</th>
+                <th className="py-2 px-4 border border-gray-400">
+                  Super Built-up Area
+                </th>
+                <th className="py-2 px-4 border border-gray-400">
+                  Price Range
+                </th>
               </tr>
             </thead>
+
             <tbody>
               <tr className="text-center">
-                <td className="py-2 px-4 border">2 BHK</td>
-                <td className="py-2 px-4 border">Apartment</td>
-                <td className="py-2 px-4 border">1225 Sqft</td>
-                {/* <td className="py-2 px-4 border">Rs. 6800/Sqft</td> */}
-                <td className="py-2 px-4 border">Rs. 85 Lacs Onwards*</td>
+                <td className="py-2 px-4 border border-gray-400">2 BHK</td>
+                <td className="py-2 px-4 border border-gray-400">Apartment</td>
+                <td className="py-2 px-4 border border-gray-400">1225 Sqft</td>
+                <td className="py-2 px-4 border border-gray-400">
+                  <span className="inline-block bg-red-100 text-red-600 font-bold text-xs md:text-sm px-3 py-2 rounded-md whitespace-nowrap">
+                    SOLD OUT
+                  </span>
+                </td>
               </tr>
+
               <tr className="text-center">
-                <td className="py-2 px-4 border">3 BHK</td>
-                <td className="py-2 px-4 border">Apartment</td>
-                <td className="py-2 px-4 border">1520 Sqft</td>
-                {/* <td className="py-2 px-4 border">Rs. 6800/Sqft</td> */}
-                <td className="py-2 px-4 border">Rs. 1.10 Crs Onwards*</td>
+                <td className="py-2 px-4 border border-gray-400">3 BHK</td>
+                <td className="py-2 px-4 border border-gray-400">Apartment</td>
+                <td className="py-2 px-4 border border-gray-400">1520 Sqft</td>
+                <td className="py-2 px-4 border border-gray-400">
+                  <span className="inline-block bg-red-100 text-red-600 font-bold text-xs md:text-sm px-3 py-2 rounded-md whitespace-nowrap">
+                    SOLD OUT
+                  </span>
+                </td>
               </tr>
             </tbody>
           </table>
 
+          {/* Desktop Table */}
           <table className="w-full hidden lg:table table-auto">
             <thead>
               <tr className="bg-gray-100 text-center">
-                <th className="py-2 px-4 border">BHK</th>
-                <th className="py-2 px-4 border">Unit Type</th>
-                <th className="py-2 px-4 border">Super Built-up Area</th>
-                {/* <th className="py-2 px-4 border">Price per Sqft</th> */}
-                <th className="py-2 px-4 border">Price Range</th>
+                <th className="py-2 px-4 border border-gray-400">BHK</th>
+                <th className="py-2 px-4 border border-gray-400">Unit Type</th>
+                <th className="py-2 px-4 border border-gray-400">
+                  Super Built-up Area
+                </th>
+                <th className="py-2 px-4 border border-gray-400">
+                  Price Range
+                </th>
               </tr>
             </thead>
+
             <tbody>
               <tr className="text-center">
-                <td className="py-2 px-4 border">2 BHK</td>
-                <td className="py-2 px-4 border">Apartment</td>
-                <td className="py-2 px-4 border">1225 Sqft</td>
-                {/* <td className="py-2 px-4 border">Rs. 6800/Sqft</td> */}
-                <td className="py-2 px-4 border">Rs. 85 Lacs Onwards*</td>
+                <td className="py-2 px-4 border border-gray-400">2 BHK</td>
+                <td className="py-2 px-4 border border-gray-400">Apartment</td>
+                <td className="py-2 px-4 border border-gray-400">1225 Sqft</td>
+                <td className="py-2 px-4 border border-gray-400">
+                  <span className="inline-block bg-red-100 text-red-600 font-bold text-sm px-4 py-2 rounded-md">
+                    SOLD OUT
+                  </span>
+                </td>
               </tr>
+
               <tr className="text-center">
-                <td className="py-2 px-4 border">3 BHK</td>
-                <td className="py-2 px-4 border">Apartment</td>
-                <td className="py-2 px-4 border">1520 Sqft</td>
-                {/* <td className="py-2 px-4 border">Rs. 6800/Sqft</td> */}
-                <td className="py-2 px-4 border">Rs. 1.10 Crs Onwards*</td>
+                <td className="py-2 px-4 border border-gray-400">3 BHK</td>
+                <td className="py-2 px-4 border border-gray-400">Apartment</td>
+                <td className="py-2 px-4 border border-gray-400">1520 Sqft</td>
+                <td className="py-2 px-4 border border-gray-400">
+                  <span className="inline-block bg-red-100 text-red-600 font-bold text-sm px-4 py-2 rounded-md">
+                    SOLD OUT
+                  </span>
+                </td>
               </tr>
             </tbody>
           </table>

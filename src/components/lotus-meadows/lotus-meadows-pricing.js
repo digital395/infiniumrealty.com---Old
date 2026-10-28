@@ -129,15 +129,16 @@ export default function () {
                   Rs.99 Lacs Onwards*
                 </td>
               </tr>
-              <tr className="text-center">
-                <td className="py-2 px-4 border border-gray-400">3 BHK</td>
-                <td className="py-2 px-4 border border-gray-400">Apartment</td>
-                <td className="py-2 px-4 border border-gray-400">2431 sq.ft</td>
-
-                <td className="py-2 px-4 border border-gray-400">
-                  Rs.1.40 Cr Onwards*
-                </td>
-              </tr>
+            <tr className="text-center">
+  <td className="py-2 px-4 border border-gray-400">3 BHK</td>
+  <td className="py-2 px-4 border border-gray-400">Apartment</td>
+  <td className="py-2 px-4 border border-gray-400">2431 sq.ft</td>
+  <td className="py-2 px-4 border border-gray-400">
+    <span className="inline-block bg-red-100 text-red-600 font-bold text-xs md:text-sm px-3 py-2 rounded-md whitespace-nowrap">
+      SOLD OUT
+    </span>
+  </td>
+</tr>
             </thead>
           </table>
           <table className="w-full table lg:hidden table-auto border-2 border-opacity-40 border-gray-500">
@@ -205,7 +206,9 @@ export default function () {
                   Price Range
                 </th>
                 <td className="p-4 border border-gray-400 text-start">
-                  Rs.1.40 Cr Onwards*
+                <span className="inline-block bg-red-100 text-red-600 font-bold text-xs md:text-sm px-3 py-2 rounded-md whitespace-nowrap">
+      SOLD OUT
+    </span>
                 </td>
               </tr>
             </thead>
