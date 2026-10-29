@@ -59,6 +59,333 @@ export default function OurProjects() {
 
 
 {/* =====================================================
+    BLOG 25th OCTOBER - PROPERTY INVESTMENT IN COIMBATORE
+====================================================== */}
+
+<div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+  <Link href="/blogs/oct/property-investment-in-coimbatore-apartments-investment">
+    <Image
+      src="/images/blogs/oct/Blog-05.webp"
+      alt="Property Investment in Coimbatore: What Makes a Home a Long-Term Choice?"
+      fill
+      sizes="(max-width: 768px) 100vw, 50vw"
+      className="object-cover object-center"
+    />
+  </Link>
+</div>
+
+<div className="relative flex flex-col gap-4 items-start justify-start">
+  <h3 className="text-3xl blue-text">
+    <Link href="/blogs/oct/property-investment-in-coimbatore-apartments-investment">
+      Property Investment in Coimbatore: What Makes a Home a Long-Term Choice?
+    </Link>
+  </h3>
+
+  <div className="text-gray-500 flex flex-wrap items-center justify-start gap-4">
+    <span>
+      <Image
+        src="/images/icons/calendar.png"
+        width={15}
+        height={15}
+        alt="Calendar"
+      />
+    </span>
+
+    <span>25th October 2026</span>
+
+    <span>
+      <Image
+        src="/images/icons/user.png"
+        width={15}
+        height={15}
+        alt="Author"
+      />
+    </span>
+
+    <span>By - Infinium</span>
+  </div>
+
+  <p className="text-gray-400">
+    Explore what makes a property investment in Coimbatore a long-term choice,
+    from location and construction quality to adaptable layouts and
+    residential planning. 
+  </p>
+
+  <Link
+    href="/blogs/oct/property-investment-in-coimbatore-apartments-investment"
+    className="primary-btn px-6 py-2 rounded-md"
+  >
+    Read More &gt;&gt;
+  </Link>
+</div>
+
+
+
+
+
+{/* =====================================================
+    BLOG 20th OCTOBER - GATED COMMUNITY APARTMENTS
+====================================================== */}
+
+<div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+  <Link href="/blogs/oct/gated-community-apartments-coimbatore-infinium">
+    <Image
+      src="/images/blogs/oct/Blog-04.webp"
+      alt="Gated Community Apartments in Coimbatore: A More Connected Way to Live"
+      fill
+      sizes="(max-width: 768px) 100vw, 50vw"
+      className="object-cover object-center"
+    />
+  </Link>
+</div>
+
+<div className="relative flex flex-col gap-4 items-start justify-start">
+  <h3 className="text-3xl blue-text">
+    <Link href="/blogs/oct/gated-community-apartments-coimbatore-infinium">
+      Gated Community Apartments in Coimbatore: A More Connected Way to Live
+    </Link>
+  </h3>
+
+  <div className="text-gray-500 flex flex-wrap items-center justify-start gap-4">
+    <span>
+      <Image
+        src="/images/icons/calendar.png"
+        width={15}
+        height={15}
+        alt="Calendar"
+      />
+    </span>
+
+    <span>20th October 2026</span>
+
+    <span>
+      <Image
+        src="/images/icons/user.png"
+        width={15}
+        height={15}
+        alt="Author"
+      />
+    </span>
+
+    <span>By - Infinium</span>
+  </div>
+
+  <p className="text-gray-400">
+    Discover how gated community apartments in Coimbatore combine security,
+    privacy, shared facilities, and community living. Explore how Infinium
+    Altitude brings a secure gated community experience to modern families.
+  </p>
+
+  <Link
+    href="/blogs/oct/gated-community-apartments-coimbatore-infinium"
+    className="primary-btn px-6 py-2 rounded-md"
+  >
+    Read More &gt;&gt;
+  </Link>
+</div>
+
+
+
+
+
+
+
+{/* =====================================================
+    BLOG 15th OCTOBER - FUTURE-READY HOMES IN COIMBATORE
+====================================================== */}
+
+<div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+  <Link href="/blogs/oct/future-ready-homes-coimbatore-infinium">
+    <Image
+      src="/images/blogs/oct/Blog-03.webp"
+      alt="Future-Ready Homes in Coimbatore: Designing for Tomorrow"
+      fill
+      sizes="(max-width: 768px) 100vw, 50vw"
+      className="object-cover object-center"
+    />
+  </Link>
+</div>
+
+<div className="relative flex flex-col gap-4 items-start justify-start">
+  <h3 className="text-3xl blue-text">
+    <Link href="/blogs/oct/future-ready-homes-coimbatore-infinium">
+      Future-Ready Homes in Coimbatore: Designing for Tomorrow
+    </Link>
+  </h3>
+
+  <div className="text-gray-500 flex flex-wrap items-center justify-start gap-4">
+    <span>
+      <Image
+        src="/images/icons/calendar.png"
+        width={15}
+        height={15}
+        alt="Calendar"
+      />
+    </span>
+
+    <span>15th October 2026</span>
+
+    <span>
+      <Image
+        src="/images/icons/user.png"
+        width={15}
+        height={15}
+        alt="Author"
+      />
+    </span>
+
+    <span>By - Infinium</span>
+  </div>
+
+  <p className="text-gray-400">
+    Discover how Future-Ready Homes in Coimbatore combine adaptable layouts,
+    changing work lifestyles, practical design, and community living.
+   
+  </p>
+
+  <Link
+    href="/blogs/oct/future-ready-homes-coimbatore-infinium"
+    className="primary-btn px-6 py-2 rounded-md"
+  >
+    Read More &gt;&gt;
+  </Link>
+</div>
+
+
+
+
+
+
+{/* =====================================================
+    BLOG 10th OCTOBER - HIGH-RISE LIVING IN COIMBATORE
+====================================================== */}
+
+<div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+  <Link href="/blogs/oct/high-rise-living-coimbatore-luxury-apartments">
+    <Image
+      src="/images/blogs/oct/Blog-02.webp"
+      alt="High-Rise Living in Coimbatore: A New Perspective on Urban Living"
+      fill
+      sizes="(max-width: 768px) 100vw, 50vw"
+      className="object-cover object-center"
+    />
+  </Link>
+</div>
+
+<div className="relative flex flex-col gap-4 items-start justify-start">
+  <h3 className="text-3xl blue-text">
+    <Link href="/blogs/oct/high-rise-living-coimbatore-luxury-apartments">
+      High-Rise Living in Coimbatore: A New Perspective on Urban Living
+    </Link>
+  </h3>
+
+  <div className="text-gray-500 flex flex-wrap items-center justify-start gap-4">
+    <span>
+      <Image
+        src="/images/icons/calendar.png"
+        width={15}
+        height={15}
+        alt="Calendar"
+      />
+    </span>
+
+    <span>10th October 2026</span>
+
+    <span>
+      <Image
+        src="/images/icons/user.png"
+        width={15}
+        height={15}
+        alt="Author"
+      />
+    </span>
+
+    <span>By - Infinium</span>
+  </div>
+
+  <p className="text-gray-400">
+    Discover how high-rise living in Coimbatore is transforming urban
+    lifestyles through thoughtfully planned homes, privacy, community
+    spaces, and luxury high-rise apartments with lifestyle amenities
+    at Infinium Altitude.
+  </p>
+
+  <Link
+    href="/blogs/oct/high-rise-living-coimbatore-luxury-apartments"
+    className="primary-btn px-6 py-2 rounded-md"
+  >
+    Read More &gt;&gt;
+  </Link>
+</div>
+
+
+
+
+
+{/* =====================================================
+    BLOG 5th OCTOBER - MODERN LIVING IN COIMBATORE
+====================================================== */}
+
+<div className="relative h-[250px] w-full overflow-hidden rounded-lg">
+  <Link href="/blogs/oct/modern-living-apartments-coimbatore-infinium">
+    <Image
+      src="/images/blogs/oct/Blog-01.webp"
+      alt="Modern Living in Coimbatore: What Today's Homebuyers Look for in Apartments in Coimbatore"
+      fill
+      sizes="(max-width: 768px) 100vw, 50vw"
+      className="object-cover object-center"
+    />
+  </Link>
+</div>
+
+<div className="relative flex flex-col gap-4 items-start justify-start">
+  <h3 className="text-3xl blue-text">
+    <Link href="/blogs/oct/modern-living-apartments-coimbatore-infinium">
+      Modern Living in Coimbatore: What Today’s Homebuyers Look for in Apartments in Coimbatore
+    </Link>
+  </h3>
+
+  <div className="text-gray-500 flex flex-wrap items-center justify-start gap-4">
+    <span>
+      <Image
+        src="/images/icons/calendar.png"
+        width={15}
+        height={15}
+        alt="Calendar"
+      />
+    </span>
+
+    <span>5th October 2026</span>
+
+    <span>
+      <Image
+        src="/images/icons/user.png"
+        width={15}
+        height={15}
+        alt="Author"
+      />
+    </span>
+
+    <span>By - Infinium</span>
+  </div>
+
+  <p className="text-gray-400">
+    Discover what today’s homebuyers look for in apartments in Coimbatore,
+    from connectivity and thoughtful design to recreation, security,
+    open spaces, and lifestyle amenities. 
+  </p>
+
+  <Link
+    href="/blogs/oct/modern-living-apartments-coimbatore-infinium"
+    className="primary-btn px-6 py-2 rounded-md"
+  >
+    Read More &gt;&gt;
+  </Link>
+</div>
+
+
+
+{/* =====================================================
     BLOG 25th SEPTEMBER - MULTI-FUNCTIONAL HOME
 ====================================================== */}
 
