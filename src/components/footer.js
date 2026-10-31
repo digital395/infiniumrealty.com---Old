@@ -169,26 +169,7 @@ export default function () {
                   Infinium Central 16
                 </Link>
               </li>
-              <li>
-                <Link
-                  href={
-                    "/projects/crimson-crest-2-3bhk-apartments-peelamedu-coimbatore"
-                  }
-                  className="hover:underline"
-                >
-                  Infinium Crimson Crest
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href={
-                    "/projects/infinium-sky-9-luxury-2-3bhk-apartments-coimbatore"
-                  }
-                  className="hover:underline"
-                >
-                  Infinium Sky 9
-                </Link>
-              </li>
+              
             </ul>
           </div>
           <div className="flex flex-col gap-6 items-start justify-center col-span-2">

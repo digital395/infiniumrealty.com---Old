@@ -67,7 +67,12 @@ export default function ({ isSticky = 0 }) {
       href: "/projects/4bhk-villas-for-sale-coimbatore-central-16",
     },
   ];
-
+  const upcomingProjects = [
+    {
+      name: "Harmony - Avinashi Road",
+      href: "/projects/infinium-harmony",
+    }
+  ];
   return (
     <header
       id="header"
@@ -274,9 +279,10 @@ export default function ({ isSticky = 0 }) {
                 arrow={false}
               >
                 <ul className="absolute bg-white border-gray-200 mt-2 py-2 w-72 font-light text-sm">
-                  <li className="px-4 py-2 mt-2 font-semibold text-gray-500 border-t">
-                    Ongoing Projects
-                  </li>
+                   
+                 <li className="mt-2 border-t bg-[#292861] px-4 py-2 font-semibold text-white">
+  Ongoing Projects
+</li>
 
                   {ongoingProjects.map((project) => (
                     <li
@@ -286,7 +292,19 @@ export default function ({ isSticky = 0 }) {
                       <Link href={project.href}>{project.name}</Link>
                     </li>
                   ))}
-                  <li className="px-4 py-2 font-semibold text-gray-500">
+                 <li className="mt-2 border-t bg-[#292861] px-4 py-2 font-semibold text-white">
+                    Upcoming Projects
+                  </li>
+
+                  {upcomingProjects.map((project) => (
+                    <li
+                      key={project.name}
+                      className="px-4 py-2 text-primary hover:bg-gray-100"
+                    >
+                      <Link href={project.href}>{project.name}</Link>
+                    </li>
+                  ))}
+                 <li className="mt-2 border-t bg-[#292861] px-4 py-2 font-semibold text-white">
                     Completed Projects
                   </li>
 
