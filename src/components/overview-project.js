@@ -220,7 +220,7 @@ export default function ({ shoTopImage = true }) {
 
     <div className="relative w-full rounded-md overflow-hidden">
       <Image
-        src="/images/projects/harmony/overview.webp"
+        src="/images/projects/harmony/project-overview.webp"
         alt="Harmony"
         width={1200}
         height={800}
