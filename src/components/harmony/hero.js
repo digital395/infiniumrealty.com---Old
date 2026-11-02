@@ -85,9 +85,7 @@ export default function () {
               quality={75} // Lower quality (default is 75); reduce to 60–70 for faster load
             />
 
-            <div className="absolute right-0 bottom-0 px-2 py-1 bg-black/60 text-white">
-              Model Villa Available
-            </div>
+          
           </div>
           <div className="flex flex-col lg:flex-row gap-4 items-center justify-center">
             <Link
@@ -121,9 +119,7 @@ export default function () {
               src="/images/projects/harmony/hero.webp"
               className="object-cover object-center max-h-[600px] w-[100%]"
             />
-            <div className="absolute right-0 bottom-0 px-2 py-1 bg-black/60 text-white">
-              Model Villa Available
-            </div>
+          
           </div>
           <div className="w-full flex flex-col items-start">
             <p className="w-full py-4 border-b border-gray-400 font-semibold">
