@@ -28,7 +28,7 @@ export default function () {
                 <td className="py-2 px-4 border border-gray-400">2247 sq.ft</td>
 
                 <td className="py-2 px-4 border border-gray-400">
-                  Rs.1.99 Crs Onwards*
+                  Rs.2.59 Crs Onwards*
                 </td>
               </tr>
               <tr className="text-center">
@@ -69,7 +69,7 @@ export default function () {
               <tr>
                 <th className="p-4 border border-gray-400 text-start">Price</th>
                 <td className="p-4 border border-gray-400 text-start">
-                  Rs.1.99 Crs Onwards*
+                  Rs.2.59 Crs Onwards*
                 </td>
               </tr>
             </thead>
