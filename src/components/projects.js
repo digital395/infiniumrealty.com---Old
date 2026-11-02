@@ -25,6 +25,7 @@ export default function ({ shoTopImage = true }) {
               Discover Our {shoTopImage ? "Latest" : ""} Project
             </h3>
           </div>
+
           <div className="w-full px-4 lg:px-20">
             <h4 className="text-3xl font-semibold text-center">
               Ongoing Projects
@@ -208,6 +209,62 @@ export default function ({ shoTopImage = true }) {
             </div>
         
           </div>
+
+                      <div className="w-full px-4 lg:px-20">
+            <h4 className="text-3xl font-semibold text-center">
+              Upcoming Projects
+            </h4>
+          </div>
+<div className="grid grid-cols-1 md:grid-cols-2 px-4 lg:px-20 gap-6 justify-items-center">
+
+  {/* First Project */}
+  <div className="md:col-span-2 flex flex-col gap-4 items-center justify-start w-full max-w-[720px] mx-auto px-4">
+
+    <div className="relative w-full rounded-md overflow-hidden">
+      <Image
+        src="/images/projects/harmony/overview.webp"
+        alt="Harmony"
+        width={1200}
+        height={800}
+        layout="responsive"
+        className="rounded-md object-cover"
+        priority
+      />
+
+      <span className="absolute right-0 bottom-0 px-3 py-1 text-xs sm:text-sm text-white bg-black/50 z-10">
+        Coimbatore, Tamil Nadu
+      </span>
+
+      <Link
+        href="/projects/infinium-harmony"
+        className="absolute inset-0 z-0"
+      />
+    </div>
+
+    <Link
+      href="/projects/infinium-harmony"
+      className="text-center text-sm sm:text-base font-medium"
+    >
+      3 BHK Apartments & Villa, Avinashi Road
+    </Link>
+
+    <Link
+      href="/projects/infinium-harmony"
+      className="text-center text-sm text-gray-600"
+    >
+      Coimbatore
+    </Link>
+
+    <Link
+      href="/projects/infinium-harmony"
+      className="primary-btn rounded-lg py-2 px-4 text-xs sm:text-sm uppercase"
+    >
+      Know More
+    </Link>
+
+  </div>
+</div>
+
 <div className="w-full px-4 lg:px-20 mt-8">
   <h4 className="text-3xl font-semibold text-center">
     Completed Projects
