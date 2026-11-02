@@ -53,7 +53,7 @@ export default function () {
           </div>
           <p className="text-[18px] text-center rounded-2xl border border-gray-500 px-3 py-2 text-black opacity-70">
             3 & 4 BHK Lifestyle Villas from{" "}
-            <span className="font-bold">Rs.2.59 Crs</span> Onwards*
+            <span className="font-bold">Rs.1.99 Crs</span> Onwards*
           </p>
           <p className="text-[18px] text-center rounded-2xl border border-gray-500 px-3 py-2 text-black opacity-70">
             2 BHK Apartment from{" "}
