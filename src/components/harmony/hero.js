@@ -89,7 +89,7 @@ export default function () {
           </div>
           <div className="flex flex-col lg:flex-row gap-4 items-center justify-center">
             <Link
-              href=" https://www.youtube.com/watch?v=hOExZWGLkLU"
+              href="https://www.youtube.com/watch?v=hOExZWGLkLU"
               className="primary-btn py-2 px-4"
               target="_blank"
             >

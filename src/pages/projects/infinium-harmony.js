@@ -22,13 +22,19 @@ export default function(){
     return(
         <main className={`min-h-screen ${inter.className} w-full relative`}>
             <Head>
-                <title>Infinium Lotus Meadows</title>
+                <title>Infinium Harmony</title>
                 <meta
                 name="description"
-                content="Infinium Lotus Meadows is a luxurious residential project offering modern amenities and serene living spaces."
+                content="Apartments and villas in one thoughtfully 
+planned community. 90 residences across 
+3.22 acres, minutes from the airport and 
+the Kalapatti IT corridor"
                 />
-                <meta property="og:title" content="Infinium Lotus Meadows" />
-                <meta property="og:description" content="Infinium Lotus Meadows is a luxurious residential project offering modern amenities and serene living spaces." />
+                <meta property="og:title" content="Infinium Harmony" />
+                <meta property="og:description" content="Apartments and villas in one thoughtfully 
+planned community. 90 residences across 
+3.22 acres, minutes from the airport and 
+the Kalapatti IT corridor" />
                 <meta property="og:image" content="/images/projects/harmony/logo.png" />
                 <script src='/js/common.js' />
             </Head>
