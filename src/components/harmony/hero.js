@@ -107,7 +107,7 @@ export default function () {
             src="/images/projects/harmony/logo.png"
             width={843}
             height={827}
-            alt="sky-9 Logo"
+            alt="Harmony Logo"
             className="w-2/3 md:w-1/2"
             quality={100}
           />

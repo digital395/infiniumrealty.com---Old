@@ -8,6 +8,12 @@ import "react-responsive-carousel/lib/styles/carousel.min.css";
 import { FaChevronLeft, FaChevronRight, FaTimes } from "react-icons/fa";
 
 const bannerItems = [
+    {
+    url: "/projects/4bhk-villas-for-sale-coimbatore-central-16",
+    desktopImage: "/images/banners/central-desktop.jpeg",
+    mobileImage: "/images/banners/central-phone.jpeg",
+    alt: "Central 16",
+  },
   {
     url: "/",
     desktopImage: "/images/banners/desktop-new-1.webp",
