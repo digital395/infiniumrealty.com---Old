@@ -169,7 +169,7 @@ export default function () {
         <div className="flex w-full flex-col items-center justify-center gap-6">
           <div className="flex w-full items-center justify-center">
              <Link
-              href="/harmony-brochure.pdf"
+              href="/harmony-e-brochure.pdf"
               className="primary-btn py-2 px-2"
               target="_blank"
             >
