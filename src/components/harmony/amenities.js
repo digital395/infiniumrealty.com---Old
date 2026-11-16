@@ -4,45 +4,58 @@ import { Carousel } from "react-responsive-carousel";
 import "react-responsive-carousel/lib/styles/carousel.min.css";
 
 const amenities = [
-  // PROPOSED AMENITIES
-  "Entry Feature Wall / Project Entry",
-  "Entry Water Feature",
-  "Tree / Palm Court Plaza",
-  "Senior Citizen's Alcove",
-  "Leisure Pathway",
-  "Seating Alcove",
-  "Multi-Play / Pickle Ball Court",
-  "Multipurpose Court",
+  "Indoor Gym",
+  "Party Hall",
+  "Sauna",
+  "Steam Room",
+  "Indoor Games Room",
+  "Meeting Room",
+  "Yoga/Meditation Room",
+  "Clubhouse with Double Height Reception & Lobby",
+  "Social Plaza",
+  "Fitness Zone",
+  "Pet’s Play Zone",
+  "Viewing Deck",
+  "BBQ Plaza",
+  "Pickle Ball Court",
+  "Multipurpose Turf",
   "Outdoor Gym",
-  "Aroma Garden",
+  "Kid's Play Area",
+  "Adventure Park",
+  "Tot - Lot Play Area",
+  "Senior Citizen's Alcove",
+  "Seating Alcove",
   "Yoga Deck",
   "Meditation Garden",
   "Multipurpose / Party Lawn",
   "Stepped Seating",
-
-  // OSR AMENITIES
-  "Garden of Time / Seasonal Garden",
-  "Kid's Play Area",
-  "Adventure Park",
-  "Tot-Lot Play Area",
-  "Butterfly / Pollinator Garden",
-  "OSR Entry Plaza",
   "Floor Play - Hopscotch",
   "Sensory Path / Reflexology Pathway",
-
-  // TERRACE LEVEL / CLUBHOUSE AMENITIES
-  "Social Plaza",
-  "Fitness Zone",
-  "Pet's Play Zone",
-  "Viewing Deck",
-  "BOQ Plaza",
-  "Multipurpose Hall",
-  "Yoga / Meditation Room",
-  "Gym",
-  "Steam & Sauna",
-  "Meeting Room",
-  "Indoor Games",
+  "Tree / Palm Court Plaza",
+  "Leisure Pathway",
+  "Aroma Garden",
+  "Garden Of Time / Seasonal Garden",
+  "Butterfly / Pollinator Garden",
+  "Entry Feature Wall",
+  "Entry Water Feature",
+  "Entry Plaza",
+  "Well Defined Driveway",
+  "Featured Lighting For Elevation",
+  "Security Room",
+  "Maid’s Room & Toilet",
+  "Driver’s Room & Toilet",
+  "Rain Water Harvesting",
+  "Water Treatment Plant",
+  "Sewage Treatment Plant",
+  "CCTV Surveillance",
+  "24 X 7 Security",
+  "Intercom Provision",
+  "App Based Entry/Exit Controls",
+  "Power Backup For Common Areas",
+  "Visitor’s Parking",
+  "EV Charging Provision"
 ];
+
 const amenitySlides = [
   {
     name: "Entry Feature Wall / Project Entry",
@@ -201,7 +214,7 @@ const prev = () => {
     <section id="amenities" className="w-full px-4 py-14">
       <div className="container mx-auto flex flex-col gap-4 md:gap-8 items-center justify-center">
         <h4 className="subheading">Amenities</h4>
-        <p className="text-center font-semibold text-xl">30+ Amenities</p>
+        <p className="text-center font-semibold text-xl">50 Amenities</p>
         <div className="max-w-full flex flex-col lg:flex-row gap-8 items-start justify-start">
 <Carousel
   className="max-w-full mx-auto lg:w-1/2"

@@ -5,8 +5,22 @@ import Location from "../icons/location";
 import Clubhouse from "../icons/clubhouse";
 import Amenities from "../icons/amenities";
 import Apartment from "../icons/apartment";
+import QueryForm from "../query-form";
+import { useState } from "react";
 
 export default function () {
+  const [showPopup, setShowPopup] = useState(false);
+
+  const handleBrochureSuccess = () => {
+    const downloadLink = document.createElement("a");
+    downloadLink.href = "/harmony-e-brochure.pdf";
+    downloadLink.download = "harmony-e-brochure.pdf";
+    document.body.appendChild(downloadLink);
+    downloadLink.click();
+    downloadLink.remove();
+    setShowPopup(false);
+  };
+
   return (
     <section className="bg-[#e4e0dc] relative mb-[5px] py-4">
       <div className="container mx-auto flex gap-4 px-4 py-4 items-start justify-start ">
@@ -18,7 +32,7 @@ export default function () {
           Projects
         </Link>{" "}
         &gt;
-        <span className="text-gray-500">Infinium Lotus Meadows</span>
+        <span className="text-gray-500">Infiniumn Harmony</span>
       </div>
 
       {/* For Desktop view */}
@@ -28,7 +42,7 @@ export default function () {
             src="/images/projects/harmony/logo.png"
             width={943}
             height={927}
-            alt="Lotus Meadows Logo"
+            alt="Infiniumn Harmony Logo"
             className="w-2/3 md:w-2/3"
             quality={100}
           />
@@ -38,7 +52,7 @@ export default function () {
           <p className="py-2 px-4 border border-gray-500 rounded-xl self-center font-semibold">
             <span className="flex gap-2 items-center text-xl">
               <Location fill="#6b422f" />
-              <span className="py-1 px-2 text-xl">OFF AVINASHI ROAD</span>
+              <span className="py-1 px-2 text-xl">Off.Avinashi Road, opp. Reeds World School</span>
             </span>
           </p>
           <div className="flex flex-col md:flex-row gap-3 opacity-70 justify-center text-[16px] text-black">
@@ -46,7 +60,7 @@ export default function () {
               90 Units - 3.22 Acres
             </span>
             <span className="rounded-2xl border border-gray-500 px-3 py-2">
-              30+ Lifestyle Amenities
+              50 Lifestyle Amenities
             </span>
           </div>
           <div className="flex flex-col md:flex-row gap-3 opacity-70 justify-center text-[16px] text-black">
@@ -88,13 +102,13 @@ export default function () {
           
           </div>
           <div className="flex flex-col lg:flex-row gap-4 items-center justify-center">
-             <Link
-              href="/harmony-e-brochure.pdf"
+            <button
+              type="button"
+              onClick={() => setShowPopup(true)}
               className="primary-btn py-2 px-4"
-              target="_blank"
             >
               Download Brochure
-            </Link>
+            </button>
             <Link
               href="https://www.youtube.com/watch?v=hOExZWGLkLU"
               className="primary-btn py-2 px-4"
@@ -114,7 +128,7 @@ export default function () {
             src="/images/projects/harmony/logo.png"
             width={843}
             height={827}
-            alt="Harmony Logo"
+            alt="Infiniumn Harmony Logo"
             className="w-2/3 md:w-1/2"
             quality={100}
           />
@@ -132,7 +146,7 @@ export default function () {
             <p className="w-full py-4 border-b border-gray-400 font-semibold">
               <span className="flex gap-2 items-center text-xl">
                 <Location fill="#6b422f" />
-                <span className="py-2 px-1 text-2xl">OFF AVINASHI ROAD</span>
+                <span className="py-2 px-1 text-2xl">Off.Avinashi Road, opp. Reeds World School</span>
               </span>
             </p>
             <p className="w-full py-4 border-b border-gray-400 font-normal">
@@ -144,7 +158,7 @@ export default function () {
             <p className="w-full py-4 border-b border-gray-400 font-normal">
               <span className="flex gap-2 items-start text-xl">
                 <Amenities fill="#6b422f" />
-                <span className="py-2 px-2">30+ Lifestyle Amenities</span>
+                <span className="py-2 px-2">50 Lifestyle Amenities</span>
               </span>
             </p>
             <div className="flex w-full flex-col items-center">
@@ -168,13 +182,13 @@ export default function () {
         </div>
         <div className="flex w-full flex-col items-center justify-center gap-6">
           <div className="flex w-full items-center justify-center">
-             <Link
-              href="/harmony-e-brochure.pdf"
+            <button
+              type="button"
+              onClick={() => setShowPopup(true)}
               className="primary-btn py-2 px-2"
-              target="_blank"
             >
               Download Brochure
-            </Link>
+            </button>
             <Link
               href="https://www.youtube.com/watch?v=hOExZWGLkLU"
               className="primary-btn px-6 py-2 text-center"
@@ -186,6 +200,24 @@ export default function () {
           </div>
         </div>
       </div>
+      {showPopup && (
+        <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/60 p-4">
+          <div
+            className="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-lg"
+            style={{ backgroundColor: "#292465" }}
+          >
+            <button
+              type="button"
+              onClick={() => setShowPopup(false)}
+              className="absolute right-4 top-4 z-20 flex h-8 w-8 items-center justify-center rounded-full bg-black/70 text-xl text-white"
+            >
+              ×
+            </button>
+
+            <QueryForm showBG={false} onSuccess={handleBrochureSuccess} />
+          </div>
+        </div>
+      )}
     </section>
   );
 }

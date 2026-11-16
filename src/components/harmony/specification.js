@@ -333,7 +333,7 @@ export default function () {
     <div>200mm for external walls & 100mm for internal walls</div>
 
     <div>Floor-Floor Height (incl. slab)</div>
-    <div>Will be maintained at 2975 mm</div>
+    <div>Will be maintained at 2950 mm</div>
 
     <div>ATT</div>
     <div>Anti-termite treatment will be done</div>
@@ -360,8 +360,7 @@ export default function () {
 
     <div>Exterior Walls</div>
     <div>
-      Exterior faces of the building will be finished with 1 coat of primer
-      & 2 coats of Emulsion paint with color as per architect design
+      Finished with 1 coat of primer and 2 coats of emulsion paint, with colour as per architect design
     </div>
 
     <div>Bathroom</div>
@@ -373,14 +372,7 @@ export default function () {
     <div>Kitchen</div>
     <div>Open Kitchen</div>
 
-    <div>Utility</div>
-    <div>
-      Glazed/Matte ceramic wall tile of size 600 x 600mm for a height of
-      1200mm from finished floor level (wherever applicable)
-    </div>
 
-    <div>Toilet Ceiling</div>
-    <div>Grid type false ceiling</div>
   </div>
 
   {/* FLOOR FINISH */}
@@ -399,10 +391,10 @@ export default function () {
     <div>Anti-skid ceramic tiles of size 600mm x 600mm</div>
 
     <div>Balcony / Utility</div>
-    <div>Anti-skid ceramic tiles of size 300mm x 300mm</div>
+    <div>Anti-skid ceramic tiles of size 200mm x 1200mm</div>
 
-    <div>Private Open Terrace</div>
-    <div>Pressed tiles finish</div>
+    <div>Private Open Terrace (if applicable)</div>
+    <div>Pressed clay tile finish</div>
 
     <div>Corridor</div>
     <div>Vitrified tiles</div>
@@ -417,8 +409,9 @@ export default function () {
       KITCHEN, UTILITY & DINING
     </div>
 
-    <div>Kitchen</div>
-    <div>Open Kitchen</div>
+    <div>Kitchen / Utility </div>
+    <div>Open kitchen/utility (plumbing and
+electrical provision will be provided)</div>
 
     <div>Electrical Points</div>
     <div>
@@ -426,29 +419,15 @@ export default function () {
     </div>
 
     <div>CP Fittings</div>
-    <div>ROCA / Jaquar / equivalent will be provided</div>
-
-    <div>Sink</div>
-    <div>Single bowl SS sink with drain board</div>
+    <div>Jaquar/equivalent</div>
 
     <div>Dining Washbasin</div>
     <div>
-      Based on architect’s design intent wherever applicable
+      Countertop wash basin
     </div>
   </div>
 
   {/* BALCONY */}
-  <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
-    <div
-      className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
-      onClick={onHeadClick}
-    >
-      BALCONY
-    </div>
-
-    <div>Handrail</div>
-    <div>MS handrail as per architect’s design</div>
-  </div>
 
   {/* BATHROOMS */}
   <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
@@ -459,22 +438,16 @@ export default function () {
       BATHROOMS
     </div>
 
-    <div>Sanitary Fixtures</div>
-    <div>ROCA / Jaquar / equivalent will be provided</div>
+    <div>Sanitary Fixture</div>
+    <div>Jaquar/equivalent</div>
 
     <div>CP Fittings</div>
-    <div>ROCA / Jaquar / equivalent will be provided</div>
+    <div>Jaquar/equivalent</div>
 
-    <div>Master Bedroom - Bathroom</div>
+    <div>Bathrooms</div>
     <div>
-      Wall mounted WC with cistern, Health faucet, Single lever diverter,
-      Overhead Shower and a semi pedestal wash basin
-    </div>
-
-    <div>Other Bathrooms</div>
-    <div>
-      Wall mounted WC with cistern, Health faucet, Single lever diverter,
-      Overhead shower with a semi pedestal wash basin
+      Wall-mounted WC with cistern, health faucet, single-lever diverter,
+      overhead rain shower with a semi-pedestal wash basin
     </div>
   </div>
 
@@ -489,14 +462,8 @@ export default function () {
 
     <div>Main Door</div>
     <div>
-      Good quality full wrap wooden frame with laminated door of size
-      1050 x 2100mm with polished finish
-    </div>
-
-    <div>Main Door Ironmongeries</div>
-    <div>
-      Digital door lock with 4 options – key, card, fingerprint & PIN,
-      tower bolts, door viewer & door stopper
+      Teakwood frame with veneer polished shutter of size 1050 x 2100 mm
+      with digital lock (Keycard/fingerprint/PIN access)
     </div>
 
     <div>Bedroom Doors</div>
@@ -504,20 +471,9 @@ export default function () {
       Good quality wooden frame with laminated door of size 900 x 2100mm
     </div>
 
-    <div>Bedroom Door Ironmongeries</div>
-    <div>
-      Godrej or equivalent lock, door stopper, door bush, tower bolt, etc.
-    </div>
-
     <div>Bathroom Doors</div>
     <div>
-      Good quality WPC frame with laminated door of size 750 x 2100mm with
-      waterproofing on inner side
-    </div>
-
-    <div>Bathroom Door Ironmongeries</div>
-    <div>
-      Thumb turn lock of Godrej / equivalent, door bush, etc.
+      Good-quality WPC frame with laminated door of size 750 x 2100 mm
     </div>
   </div>
 
@@ -532,19 +488,12 @@ export default function () {
 
     <div>Windows</div>
     <div>
-      UPVC / Aluminium windows with sliding shutter, see-through plain glass
-      and without grills
+      UPVC / aluminium sliding windows, plain glass and grills
     </div>
 
     <div>French Doors</div>
     <div>
-      UPVC / Aluminium frame and doors with toughened glass
-    </div>
-
-    <div>Ventilators</div>
-    <div>
-      UPVC / Aluminium frame of fixed louvered / open-able shutter for ODU
-      access
+      UPVC / aluminium frame and doors with plain glass
     </div>
   </div>
 
@@ -558,44 +507,50 @@ export default function () {
     </div>
 
     <div>Power Supply</div>
-    <div>3 PHASE power supply connection</div>
+    <div>3-phase power supply connection</div>
 
     <div>Safety Device</div>
-    <div>MCB & ELCB (Earth Leakage Circuit Breaker)</div>
+    <div>MCBs and RCCBs</div>
 
     <div>Switches & Sockets</div>
     <div>
-      Modular box & modular switches & sockets of good quality IS brand
+      Legrand / equivalent modular box, modular switches and sockets
     </div>
 
     <div>Wires</div>
     <div>
-      Fire Retardant Low Smoke (FRLS) copper wire of a good quality IS brand
+      Fire Retardant Low Smoke (FRLS) copper wire of a good-quality IS brand
     </div>
 
     <div>Hob Point</div>
     <div>Point provided in the kitchen</div>
 
-    <div>DTH / TV Points</div>
-    <div>DTH point will be given in Living and all Bedrooms</div>
+    <div>DTH/TV Points</div>
+    <div>Point in living and all bedrooms</div>
 
-    <div>Telephone</div>
-    <div>Point in Living & Master Bedroom</div>
-
-    <div>Data</div>
-    <div>Point in Living & Master Bedroom</div>
+    <div>Internet/FTTH</div>
+    <div>Point in living</div>
 
     <div>Split Air Conditioner</div>
-    <div>Point in Living & all bedrooms</div>
+    <div>Point in living and all bedrooms</div>
 
     <div>Exhaust Fan</div>
-    <div>Point will be given in all bathrooms</div>
+    <div>Point in living and all bathrooms</div>
 
     <div>Geyser</div>
     <div>Geyser point will be provided in all bathrooms</div>
 
     <div>Back-up</div>
-    <div>2BHK - 500 W & 3BHK - 750 W</div>
+    <div>2BHK – 500W and 3BHK – 750W</div>
+
+    <div>Home Automation</div>
+    <div>Lighting and fans</div>
+
+    <div>Exhaust Fan</div>
+    <div>Point will be given in all bathrooms</div>
+
+    <div>EV Provision</div>
+    <div>Provided in car parking</div>
   </div>
 </section>
 <section
@@ -628,7 +583,7 @@ export default function () {
       200mm external walls & 100mm internal walls with solid blocks
     </div>
 
-    <div>Floor-to-floor Height</div>
+    <div>Configuration</div>
     <div>3150 mm</div>
 
     <div>ATT</div>

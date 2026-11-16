@@ -17,7 +17,7 @@ export default function Section() {
           </p>
 
           <p className="text-[#4a4a4a] mt-4">
-            Designed to bring a sense of balance to everyday living, Harmony combines well-planned residences, community spaces and convenient connectivity. With 2 & 3 BHK apartments and 3 & 4 BHK villas, it offers the freedom to find a home that feels perfectly in tune with your way of life.
+            Designed to bring a sense of balance to everyday living, Harmony combines well-planned residences, community spaces and convenient connectivity. With 3 BHK apartments and 3 & 4 BHK villas, it offers the freedom to find a home that feels perfectly in tune with your way of life.
 
           </p>
 
@@ -28,7 +28,7 @@ export default function Section() {
             <ul className="list-disc pl-5 mt-2 space-y-2 text-[#4a4a4a]">
               <li>
                 <strong>A Choice of Homes:</strong>
-                2 & 3 BHK apartments and 3 & 4 BHK villas, thoughtfully planned for different lifestyle needs.
+                3 BHK apartments and 3 & 4 BHK villas, thoughtfully planned for different lifestyle needs.
               </li>
               <li>
                 <strong>Well-Connected Location:</strong> Off Avinashi Road, with convenient access to Coimbatore International Airport, Kalapatti IT corridor and key city destinations.
@@ -42,7 +42,7 @@ export default function Section() {
 
               </li>
               <li>
-                <strong>Everyday Convenience:</strong>  Close to reputed schools, colleges, multi-speciality hospitals and major IT destinations.
+                <strong>Everyday Convenience:</strong>  Close to reputed schools, colleges, IT, malls, multi-speciality hospitals and major destinations.
 
               </li>
               <li>

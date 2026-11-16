@@ -120,6 +120,22 @@ const elevationImages = [
     image: "/images/projects/harmony/gallery/elevations/5.webp",
     title: "",
   },
+    {
+    image: "/images/projects/harmony/gallery/elevations/6.webp",
+    title: "",
+  },
+   {
+    image: "/images/projects/harmony/gallery/elevations/7.webp",
+    title: "",
+  },
+   {
+    image: "/images/projects/harmony/gallery/elevations/8.webp",
+    title: "",
+  },
+  {
+    image: "/images/projects/harmony/gallery/elevations/9.webp",
+    title: "",
+  },
 ];
 
   // =========================================================
@@ -166,6 +182,16 @@ const amenitiesImages = [
   { image: "/images/projects/harmony/gallery/amenities/37.webp", title: "" },
   { image: "/images/projects/harmony/gallery/amenities/38.webp", title: "" },
   { image: "/images/projects/harmony/gallery/amenities/39.webp", title: "" },
+   { image: "/images/projects/harmony/gallery/amenities/40.webp", title: "" },
+    { image: "/images/projects/harmony/gallery/amenities/41.webp", title: "" },
+     { image: "/images/projects/harmony/gallery/amenities/42.webp", title: "" },
+      { image: "/images/projects/harmony/gallery/amenities/43.webp", title: "" },
+       { image: "/images/projects/harmony/gallery/amenities/44.webp", title: "" },
+       { image: "/images/projects/harmony/gallery/amenities/45.webp", title: "" },
+       { image: "/images/projects/harmony/gallery/amenities/46.webp", title: "" },
+       { image: "/images/projects/harmony/gallery/amenities/47.webp", title: "" },
+       { image: "/images/projects/harmony/gallery/amenities/48.webp", title: "" },
+
 ];
 
   // =========================================================

@@ -23,7 +23,7 @@ export default function () {
             height={100}
             quality={100}
           />
-          <span>55 Spacious Apartments 2 & 3 BHK Homes</span>
+          <span>55 Spacious Apartments 3 BHK Homes</span>
         </div>
         <div className="relative tab cursor-pointer text-center text-xs w-[100px] flex flex-col gap-2 mx-auto">
           <Image
@@ -64,7 +64,7 @@ export default function () {
             height={100}
             quality={100}
           />
-          Well-Planned Structures Stilt + 5 Floors | Ground + 1 + Terrace
+          Well-Planned Structures Stilt <br/>+ 5 Floors | Ground + 1 + Terrace
         </div>
         {/* <div className='relative tab cursor-pointer text-center text-xs w-[100px] mx-auto'>
                             <Image alt='Feature Icon' src="/images/projects/central-16/power.png" width={100} height={100} quality={100} />

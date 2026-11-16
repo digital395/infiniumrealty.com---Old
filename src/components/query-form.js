@@ -3,7 +3,7 @@ import axios from "axios";
 import { useRouter } from "next/router";
 import { useCallback, useEffect, useState } from "react";
 
-function QueryForm() {
+function QueryForm({ onSuccess, showBG = true }) {
   const [name, setName] = useState("");
   const router = useRouter();
   const [email, setEmail] = useState("");
@@ -46,6 +46,8 @@ function QueryForm() {
     setError("");
     setSuccess("");
 
+    let submittedSuccessfully = false;
+
     try {
       const res = await axios.post("/api/leads", {
         name,
@@ -71,12 +73,17 @@ function QueryForm() {
         setEmail("");
         setPhone("");
         setMessage("");
+        submittedSuccessfully = true;
       }
     } catch (e) {
       setSuccess("");
       setError(e.response?.data?.message || "Server error");
     } finally {
       setIsSubmitting(false);
+    }
+
+    if (submittedSuccessfully && onSuccess) {
+      onSuccess();
     }
   }, [
     name,
@@ -89,15 +96,18 @@ function QueryForm() {
     isWhatsApp,
     isSubmitting,
     router,
+    onSuccess,
   ]);
-
   useEffect(() => {
     setSource(router.query.utm_source);
     setMedium(router.query.utm_medium);
     setCampaign(router.query.utm_campaign);
   }, [router.query]);
   return (
-    <section id="enquire-now" className="bg-blue text-white pt-14">
+    <section
+      id="enquire-now"
+      className={`${showBG ? "bg-blue" : ""} text-white pt-14`}
+    >
       <div className="m-0 w-full">
         <div className="flex flex-col gap-6 items-center justify-center container mx-auto pb-14">
           <div className="text-sm uppercase text-gray-50">Quick Contact</div>
@@ -188,13 +198,15 @@ function QueryForm() {
           </button>
         </div>
       </div>
-      <div className="w-full relative h-[15px] lg:h-[74px] p-0 m-0">
-        <Image
-          src="/images/building-bg.png"
-          fill={true}
-          className="object-contain"
-        />
-      </div>
+      {showBG && (
+        <div className="w-full relative h-[15px] lg:h-[74px] p-0 m-0">
+          <Image
+            src="/images/building-bg.png"
+            fill={true}
+            className="object-contain"
+          />
+        </div>
+      )}
     </section>
   );
 }

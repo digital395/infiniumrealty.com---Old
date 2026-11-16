@@ -233,21 +233,6 @@ export default function () {
 
                 <tr className="text-center">
                   <td className="py-2 px-4 border border-gray-400">
-                    2 BHK
-                  </td>
-                  <td className="py-2 px-4 border border-gray-400">
-                    Apartment
-                  </td>
-                  <td className="py-2 px-4 border border-gray-400">
-                    1084 sq.ft. 
-                  </td>
-                  <td className="py-2 px-4 border border-gray-400">
-                    Price on Request
-                  </td>
-                </tr>
-
-                <tr className="text-center">
-                  <td className="py-2 px-4 border border-gray-400">
                     3 BHK
                   </td>
                   <td className="py-2 px-4 border border-gray-400">
@@ -266,45 +251,6 @@ export default function () {
             {/* Mobile Tables */}
             <div className="flex flex-col gap-6 lg:hidden">
               {/* 2 BHK Apartment */}
-              <table className="w-full table-auto border-2 border-opacity-40 border-gray-500">
-                <tbody>
-                  <tr>
-                    <th className="p-4 border border-gray-400 text-start">
-                      BHK
-                    </th>
-                    <td className="p-4 border border-gray-400 text-start">
-                      2 BHK
-                    </td>
-                  </tr>
-
-                  <tr>
-                    <th className="p-4 border border-gray-400 text-start">
-                      Unit Type
-                    </th>
-                    <td className="p-4 border border-gray-400 text-start">
-                      Apartment
-                    </td>
-                  </tr>
-
-                  <tr>
-                    <th className="p-4 border border-gray-400 text-start">
-                      Super Built-up Area
-                    </th>
-                    <td className="p-4 border border-gray-400 text-start">
-                      1084 sq.ft. 
-                    </td>
-                  </tr>
-
-                  <tr>
-                    <th className="p-4 border border-gray-400 text-start">
-                      Price
-                    </th>
-                    <td className="p-4 border border-gray-400 text-start">
-                      Price on Request
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
 
               {/* 3 BHK Apartment */}
               <table className="w-full table-auto border-2 border-opacity-40 border-gray-500">
