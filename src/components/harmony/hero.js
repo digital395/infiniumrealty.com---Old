@@ -89,7 +89,7 @@ export default function () {
           </div>
           <div className="flex flex-col lg:flex-row gap-4 items-center justify-center">
              <Link
-              href="/harmony-brochure.pdf"
+              href="/harmony-e-brochure.pdf"
               className="primary-btn py-2 px-4"
               target="_blank"
             >
