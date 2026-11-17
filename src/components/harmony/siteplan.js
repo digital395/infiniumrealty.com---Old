@@ -32,6 +32,8 @@ const villa = [
   "/images/projects/harmony/floorplan/villa/24.webp",
   "/images/projects/harmony/floorplan/villa/25.webp",
   "/images/projects/harmony/floorplan/villa/26.webp",
+  "/images/projects/harmony/floorplan/villa/27.webp",
+  "/images/projects/harmony/floorplan/villa/28.webp",
 ];
 const apartment = [
   "/images/projects/harmony/floorplan/apartment/1.webp",
@@ -43,10 +45,6 @@ const apartment = [
  const master = [
   "/images/projects/harmony/floorplan/master/1.webp",
 
- ];
-  const rowvilla = [
-  "/images/projects/harmony/floorplan/rowvilla/1.webp",
-  "/images/projects/harmony/floorplan/rowvilla/2.webp",
  ];
   const renderPrevArrows = (onClickHandler, hasPrev, label) => {
     return (
@@ -130,19 +128,11 @@ const apartment = [
         </button>
         <button
           onClick={() => setActiveG(1)}
-          className={`px-6 py-2 text-center border seperator-border-color whitespace-nowrap ${
+          className={`px-6 py-2 text-center border seperator-border-color whitespace-nowrap rounded-r-lg ${
             activeG == 1 ? "primary-btn" : ""
           }`}
         >
           Apartment Floor Plan
-        </button>
-        <button
-          onClick={() => setActiveG(3)}
-          className={`px-6 py-2 text-center border seperator-border-color whitespace-nowrap rounded-r-lg ${
-            activeG == 3 ? "primary-btn" : ""
-          }`}
-        >
-          Row Villa Floor Plan
         </button>
       </div>
 
@@ -198,40 +188,6 @@ const apartment = [
   showStatus={false}
 >
   {villa.map((src, index) => (
-    <div
-      key={src}
-      className="relative mx-auto flex h-[350px] w-full items-center justify-center bg-white lg:w-2/3 md:h-[600px]"
-    >
-      <Image
-        priority={index === 0}
-        className="rounded-2xl object-contain"
-        alt={`Villa Floor Plan ${index + 1}`}
-        fill
-        sizes="(max-width: 1024px) 100vw, 66vw"
-        src={src}
-      />
-    </div>
-  ))}
-</Carousel>
-      </div>
-
-      <div className={`${activeG == 3 ? "block" : "hidden"}`}>
-   <Carousel
-  showArrows={true}
-  className="relative mx-auto w-full px-4"
-  autoPlay={false}
-  verticalSwipe="standard"
-  swipeable={true}
-  preventMovementUntilSwipeScrollTolerance={true}
-  swipeScrollTolerance={50}
-  showThumbs={false}
-  showIndicators={false}
-  renderArrowNext={renderNextArrows}
-  renderArrowPrev={renderPrevArrows}
-  infiniteLoop={true}
-  showStatus={false}
->
-  {rowvilla.map((src, index) => (
     <div
       key={src}
       className="relative mx-auto flex h-[350px] w-full items-center justify-center bg-white lg:w-2/3 md:h-[600px]"

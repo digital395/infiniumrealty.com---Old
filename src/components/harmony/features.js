@@ -73,7 +73,7 @@ export default function () {
         <div className="relative tab cursor-pointer text-center text-xs w-[100px] mx-auto">
           <Image
             alt="Feature Icon"
-            src="/images/projects/harmony/features/7.svg"
+            src="/images/projects/harmony/features/9.svg"
             width={100}
             height={100}
             quality={100}

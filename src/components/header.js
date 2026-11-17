@@ -71,7 +71,15 @@ export default function ({ isSticky = 0 }) {
     {
       name: "Harmony - Avinashi Road",
       href: "/projects/infinium-harmony",
-    }
+    },
+    // {
+    //   name: "Harmony Villa",
+    //   href: "/projects/harmony-villa",
+    // },
+    // {
+    //   name: "Harmony Apartments",
+    //   href: "/projects/harmony-apartments",
+    // }
   ];
   return (
     <header

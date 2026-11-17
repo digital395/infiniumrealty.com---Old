@@ -1,0 +1,195 @@
+import Image from "next/image";
+import Link from "next/link";
+import CallIcon from "../icons/call-icon";
+import Location from "../icons/location";
+import QueryForm from "../query-form";
+import { useState } from "react";
+
+export default function () {
+  const [showPopup, setShowPopup] = useState(false);
+
+  const handleBrochureSuccess = () => {
+    const downloadLink = document.createElement("a");
+    downloadLink.href = "/harmony-e-brochure.pdf";
+    downloadLink.download = "harmony-e-brochure.pdf";
+    document.body.appendChild(downloadLink);
+    downloadLink.click();
+    downloadLink.remove();
+    setShowPopup(false);
+  };
+
+  return (
+    <section className="bg-[#e4e0dc] relative mb-[5px] py-4">
+      <div className="container mx-auto flex gap-4 px-4 py-4 items-start justify-start ">
+        <Link className="underline" href={"/"}>
+          Home
+        </Link>{" "}
+        &gt;
+        <Link className="underline" href={"/projects"}>
+          Projects
+        </Link>{" "}
+        &gt;
+        <span className="text-gray-500">Harmony Apartments</span>
+      </div>
+
+      {/* For Desktop view */}
+      <div className="hidden container mx-auto w-full lg:flex flex-col lg:flex-row px-4 py-2 items-center lg:items-start justify-center gap-4">
+        <div className="flex flex-col gap-4 w-full lg:w-[40%] lg:gap-7 items-center">
+          <Image
+            src="/images/projects/hummingbird/logo.png"
+            width={943}
+            height={927}
+            alt="Codename Humming Bird logo"
+            className="w-2/3 md:w-2/3"
+            quality={100}
+          />
+          <p className="text-2xl capitalize text-center">
+            Where Life Finds Its Own Rhythm{" "}
+          </p>
+          <p className="py-2 px-4 border border-gray-500 rounded-xl self-center font-semibold">
+            <span className="flex gap-2 items-center text-xl">
+              <Location fill="#6b422f" />
+              <span className="py-1 px-2 text-xl font-bold">OFF AVINASHI ROAD</span>
+            </span>
+          </p>
+          <div className="flex flex-wrap gap-2 opacity-70 justify-center text-[16px] text-black">
+            <span>55 Apartments</span>
+            <span aria-hidden="true">|</span>
+            <span>3.22 Acres</span>
+            <span aria-hidden="true">|</span>
+            <span>50 Lifestyle Amenities</span>
+          </div>
+          <p className="text-[16px] text-center rounded-2xl border border-gray-500 px-3 py-2 text-black opacity-70">
+            3 BHK Apartments from <span className="font-bold">1.10 Crs</span>{" "}
+            Onwards*
+          </p>
+          {/* <p className="text-center text-xl w-full py-1 px-2 font-bold">
+            <span className="text-[#6b422f]">Price:</span> Rs. 72 Lacs Onwards*
+          </p> */}
+          <p className="py-2 px-4 border border-gray-500 rounded-2xl self-center font-semibold">
+            <span className="flex gap-2 items-center text-xl">
+              <CallIcon fill="#6b422f" />
+              <span className="py-1 px-2">+91 97870 10000</span>
+            </span>
+          </p>
+        </div>
+        <div className="flex flex-col items-center gap-6 w-full lg:w-[60%] py-5">
+          <div className="relative">
+            <Image
+              src="/images/projects/harmony/hero.webp"
+              alt="Infinium Banner"
+              width={1200} // adjust based on actual layout
+              height={600}
+              className="object-cover object-center w-full max-h-[600px]"
+              priority // Optional: forces immediate loading
+              quality={75} // Lower quality (default is 75); reduce to 60–70 for faster load
+            />
+
+          
+          </div>
+          <div className="flex flex-col lg:flex-row gap-4 items-center justify-center">
+            <button
+              type="button"
+              onClick={() => setShowPopup(true)}
+              className="primary-btn py-2 px-4"
+            >
+              Download Brochure
+            </button>
+            <Link
+              href="https://www.youtube.com/watch?v=hOExZWGLkLU"
+              className="primary-btn py-2 px-4"
+              target="_blank"
+            >
+              Walkthrough Video
+            </Link>
+          </div>
+        </div>
+      </div>
+
+      {/* For mobile view */}
+      <div className="lg:hidden container mx-auto w-full flex flex-col lg:flex-row px-4 py-4 items-center lg:items-start justify-center gap-4">
+        <div className="flex flex-col gap-4 w-full items-center">
+          <div></div>
+          <Image
+            src="/images/projects/hummingbird/logo.png"
+            width={843}
+            height={827}
+            alt="Codename Humming Bird logo"
+            className="w-2/3 md:w-1/2"
+            quality={100}
+          />
+          <p className="text-2xl text-center">
+            Where Life Finds Its Own Rhythm
+          </p>
+          <div className="relative">
+            <img
+              src="/images/projects/harmony/hero.webp"
+              className="object-cover object-center max-h-[600px] w-[100%]"
+            />
+          
+          </div>
+          <div className="w-full flex flex-col items-start">
+            <p className="w-full py-4 border-b border-gray-400 font-semibold">
+              <span className="flex gap-2 items-center text-xl">
+                <Location fill="#6b422f" />
+                <span className="py-2 px-1 text-2xl font-bold">OFF AVINASHI ROAD</span>
+              </span>
+            </p>
+            <p className="w-full py-4 border-b border-gray-400 text-center font-normal">
+              55 Apartments | 3.22 Acres | 50 Lifestyle Amenities
+            </p>
+            <div className="flex w-full flex-col items-center">
+              <p className="text-[18px] text-center rounded-2xl border border-gray-500 px-3 py-2 text-black opacity-70">
+                3 BHK Apartments from{" "}
+                <span className="font-bold">1.10 Crs</span> Onwards*
+              </p>
+            </div>
+          </div>
+          <p className="py-2 px-4 border border-gray-500 rounded-2xl self-center font-semibold text">
+            <span className="flex gap-2 items-center text-2xl">
+              <CallIcon fill="#6b422f" />
+              <span className="py-2 px-3">+91 97870 10000</span>
+            </span>
+          </p>
+        </div>
+        <div className="flex w-full flex-col items-center justify-center gap-6">
+          <div className="flex w-full items-center justify-center">
+            <button
+              type="button"
+              onClick={() => setShowPopup(true)}
+              className="primary-btn py-2 px-2"
+            >
+              Download Brochure
+            </button>
+            <Link
+              href="https://www.youtube.com/watch?v=hOExZWGLkLU"
+              className="primary-btn px-6 py-2 text-center"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Walkthrough Video
+            </Link>
+          </div>
+        </div>
+      </div>
+      {showPopup && (
+        <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/60 p-4">
+          <div
+            className="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-lg"
+            style={{ backgroundColor: "#292465" }}
+          >
+            <button
+              type="button"
+              onClick={() => setShowPopup(false)}
+              className="absolute right-4 top-4 z-20 flex h-8 w-8 items-center justify-center rounded-full bg-black/70 text-xl text-white"
+            >
+              ×
+            </button>
+
+            <QueryForm showBG={false} onSuccess={handleBrochureSuccess} />
+          </div>
+        </div>
+      )}
+    </section>
+  );
+}
