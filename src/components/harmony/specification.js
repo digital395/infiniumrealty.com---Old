@@ -10,7 +10,329 @@ export default function () {
   id="spec-table"
   className="container mx-auto lg:w-2/3 grid items-stretch justify-stretch gap-6 px-4 py-12"
 >
-  <h4 className="subheading w-full text-center">Villa Specifications</h4>
+  <h4 className="subheading w-full text-center">
+     Villas & Town Houses Specifications
+  </h4>
+{/* SPECIFICATIONS - VILLAS & TOWN HOUSES */}
+{/* SPECIFICATIONS - VILLAS & TOWN HOUSES */}
+<div className="tb-heading w-full grid grid-cols-3 gap-px justify-center text-left">
+
+  {/* Main Title */}
+  <div
+    className="col-span-3 text-center primary-btn px-4 py-2 rounded-sm"
+    onClick={onHeadClick}
+  >
+    SPECIFICATIONS
+  </div>
+
+  {/* Column Headers */}
+  <div className="px-4 py-3 font-semibold text-center !text-center">
+    KEY FEATURE
+  </div>
+
+  <div className="px-4 py-3 font-semibold text-center !text-center">
+    VILLAS
+  </div>
+
+  <div className="px-4 py-3 font-semibold text-center !text-center">
+    TOWN HOUSES
+  </div>
+
+  {/* Living & Dining */}
+  <div className="px-4 py-3 !text-left">
+    Living & Dining
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Marble flooring
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Vitrified tiles (1800 × 1200 mm)
+  </div>
+
+  {/* Master Bedroom */}
+  <div className="px-4 py-3 !text-left">
+    Master Bedroom
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Wooden flooring
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Vitrified tiles (1200 × 600 mm)
+  </div>
+
+  {/* Other Bedrooms, Kitchen & Utility */}
+  <div className="px-4 py-3 !text-left">
+    Other Bedrooms, Kitchen & Utility
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Vitrified tiles (1200 × 600 mm)
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Vitrified tiles (1200 × 600 mm)
+  </div>
+
+  {/* Bathroom Flooring */}
+  <div className="px-4 py-3 !text-left">
+    Bathroom Flooring
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Anti-skid ceramic tiles (1200 × 600 mm)
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Anti-skid ceramic tiles (600 × 600 mm)
+  </div>
+
+  {/* Staircase */}
+  <div className="px-4 py-3 !text-left">
+    Staircase
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Marble flooring
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Granite flooring
+  </div>
+
+  {/* Balcony Flooring */}
+  <div className="px-4 py-3 !text-left">
+    Balcony Flooring
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Anti-skid ceramic tiles (200 × 1200 mm)
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Anti-skid ceramic tiles (400 × 400 mm)
+  </div>
+
+  {/* Main Door */}
+  <div className="px-4 py-3 !text-left">
+    Main Door
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Teak wooden frame with veneer shutter of size 1200 × 2400 mm, with polish.
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Teak wooden frame with veneer shutter of size 1050 × 2400 mm, with polish.
+  </div>
+
+  {/* Bedroom Doors */}
+  <div className="px-4 py-3 !text-left">
+    Bedroom Doors
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Seasoned wooden frame with laminated door of size 900 × 2400 mm
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Seasoned wooden frame with laminated door of size 900 × 2100 mm
+  </div>
+
+  {/* Bathroom Doors */}
+  <div className="px-4 py-3 !text-left">
+    Bathroom Doors
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Good-quality WPC frame with laminated door of size 750 × 2400 mm
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Good-quality WPC frame with laminated door of size 750 × 2100 mm
+  </div>
+
+  {/* Smart Features */}
+  <div className="px-4 py-3 !text-left">
+    Smart Features
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Digital door lock with 6-options (Key, Card, Fingerprint, PIN, Camera and
+    App Control)
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Digital door lock with 4-options (Key, Card, Fingerprint and PIN)
+  </div>
+
+  {/* Windows */}
+  <div className="px-4 py-3 !text-left">
+    Windows
+  </div>
+  <div className="px-4 py-3 !text-left">
+    UPVC / Aluminium with SS mosquito mesh
+  </div>
+  <div className="px-4 py-3 !text-left">
+    UPVC / Aluminium
+  </div>
+
+  {/* Bathroom Wall Finish */}
+  <div className="px-4 py-3 !text-left">
+    Bathroom Wall Finish
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Glazed/matte ceramic wall tile (1200 × 600 mm) for a height of 2400 mm
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Glazed/matte ceramic wall tile (1200 × 600 mm) for a height of 2100 mm
+  </div>
+
+  {/* CP & Sanitary Fittings */}
+  <div className="px-4 py-3 !text-left">
+    CP & Sanitary Fittings
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Kohler/American Standard/equivalent
+  </div>
+  <div className="px-4 py-3 !text-left">
+    ROCA/Jaguar/equivalent
+  </div>
+
+  {/* Master Bedroom Bathroom */}
+  <div className="px-4 py-3 !text-left">
+    Master Bedroom Bathroom
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Wall-mounted WC with cistern, health faucet, single-lever diverter,
+    hand shower, overhead rain shower with glass partition and countertop
+    wash basin
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Wall-mounted WC with cistern, health faucet, single-lever diverter,
+    rain shower and countertop wash basin
+  </div>
+
+  {/* Other Bathrooms */}
+  <div className="px-4 py-3 !text-left">
+    Other Bathrooms
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Wall-mounted WC with cistern, health faucet, single-lever diverter,
+    overhead shower with a countertop wash basin
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Wall-mounted WC with cistern, health faucet, single-lever diverter,
+    overhead shower with a semi-pedestal wash basin
+  </div>
+
+  {/* Bathroom Lights */}
+  <div className="px-4 py-3 !text-left">
+    Bathroom Lights
+  </div>
+  <div className="px-4 py-3 !text-left">
+    Sensor provision for toilet lights
+  </div>
+  <div className="px-4 py-3 !text-left">
+    -
+  </div>
+
+</div>
+  {/* KEY FEATURES - VILLAS & TOWN HOUSES */}
+  <div className="tb-heading w-full grid grid-cols-3 gap-px justify-center">
+    <div className="font-bold">KEY FEATURES</div>
+    <div className="font-bold">VILLAS</div>
+    <div className="font-bold">TOWN HOUSES</div>
+
+    <div>Living & Dining</div>
+    <div>Marble flooring</div>
+    <div>Vitrified tiles (1800 × 1200 mm)</div>
+
+    <div>Master Bedroom</div>
+    <div>Wooden flooring</div>
+    <div>Vitrified tiles (1200 × 600 mm)</div>
+
+    <div>Other Bedrooms, Kitchen & Utility</div>
+    <div>Vitrified tiles (1200 × 600 mm)</div>
+    <div>Vitrified tiles (1200 × 600 mm)</div>
+
+    <div>Bathroom Flooring</div>
+    <div>Anti-skid ceramic tiles (1200 × 600 mm)</div>
+    <div>Anti-skid ceramic tiles (600 × 600 mm)</div>
+
+    <div>Staircase</div>
+    <div>Marble Flooring</div>
+    <div>Granite flooring</div>
+
+    <div>Balcony Flooring</div>
+    <div>Anti-skid ceramic tiles (200 × 1200 mm)</div>
+    <div>Anti-skid ceramic tiles (400 × 400 mm)</div>
+
+    <div>Main Door</div>
+    <div>
+      Teak wooden frame with veneer shutter of size 1200 × 2400 mm, with
+      polish.
+    </div>
+    <div>
+      Teak wooden frame with veneer shutter of size 1050 × 2400 mm, with
+      polish.
+    </div>
+
+    <div>Bedroom Doors</div>
+    <div>
+      Seasoned wooden frame with laminated door of size 900 × 2400 mm
+    </div>
+    <div>
+      Seasoned wooden frame with laminated door of size 900 × 2100 mm.
+    </div>
+
+    <div>Bathroom Doors</div>
+    <div>
+      Good-quality WPC frame with laminated door of size 750 × 2400 mm.
+    </div>
+    <div>
+      Good-quality WPC frame with laminated door of size 750 × 2100 mm.
+    </div>
+
+    <div>Smart Features</div>
+    <div>
+      Digital door lock with 6-options (Key, Card, Fingerprint, PIN, Camera
+      and App Control)
+    </div>
+    <div>
+      Digital door lock with 4-options (Key, Card, Fingerprint and PIN)
+    </div>
+
+    <div>Windows</div>
+    <div>UPVC / Aluminium with SS mosquito mesh</div>
+    <div>UPVC / Aluminium</div>
+
+    <div>Bathroom Wall Finish</div>
+    <div>
+      Glazed/matte ceramic wall tile (1200 × 600 mm) for a height of 2400 mm
+    </div>
+    <div>
+      Glazed/matte ceramic wall tile (1200 × 600 mm) for a height of 2100 mm
+    </div>
+
+    <div>CP & Sanitary Fittings</div>
+    <div>Kohler/American Standard/equivalent</div>
+    <div>ROCA/Jaguar/equivalent</div>
+
+    <div>Master Bedroom Bathroom</div>
+    <div>
+      Wall-mounted WC with cistern, health faucet, single-lever diverter,
+      hand shower, overhead rain shower with glass partition and countertop
+      wash basin
+    </div>
+    <div>
+      Wall-mounted WC with cistern, health faucet, single-lever diverter,
+      rain shower and countertop wash basin
+    </div>
+
+    <div>Other Bathrooms</div>
+    <div>
+      Wall-mounted WC with cistern, health faucet, single-lever diverter,
+      overhead shower with a countertop wash basin
+    </div>
+    <div>
+      Wall-mounted WC with cistern, health faucet, single-lever diverter,
+      overhead shower with a semi-pedestal wash basin
+    </div>
+
+    <div>Bathroom Lights</div>
+    <div>Sensor provision for toilet lights</div>
+    <div>-</div>
+  </div>
+
+  {/* COMMON SPECIFICATIONS */}
+
+  <h4 className="subheading w-full text-center">
+   Villas & Town Houses Common Specifications
+  </h4>
 
   {/* STRUCTURE */}
   <div
@@ -18,19 +340,24 @@ export default function () {
     onClick={onHeadClick}
   >
     <div className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm">
-      STRUCTURE
+      1. STRUCTURE
     </div>
+
+    <div>Floors</div>
+    <div>Ground + 1st floor</div>
 
     <div>Structural System</div>
     <div>
-      RCC Framed Structure designed for seismic compliant (Zone 3)
+      RCC framed structure designed for seismic compliance (Zone 3)
     </div>
 
     <div>Masonry</div>
-    <div>200mm for external walls & 100mm for internal walls</div>
+    <div>
+      200 mm for external walls and 100 mm for internal walls
+    </div>
 
-    <div>Floor-Floor Height (incl. slab)</div>
-    <div>3200 mm</div>
+    <div>Floor-to-floor Height (including slab)</div>
+    <div>Will be maintained at 3150 mm</div>
 
     <div>ATT</div>
     <div>Anti-termite treatment will be done</div>
@@ -42,42 +369,29 @@ export default function () {
       className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
       onClick={onHeadClick}
     >
-      WALL FINISH
+      2. WALL FINISH
     </div>
 
     <div>Internal Walls</div>
     <div>
-      Finished with 2 coats of putty, 1 coat of primer & 2 coats of Emulsion
+      Finished with 2 coats of putty, 1 coat of primer and 2 coats of
+      emulsion
     </div>
 
     <div>Ceiling</div>
     <div>
-      Finished with 2 coats of putty, 1 coat of primer & 2 coats of Emulsion
+      Finished with 2 coats of putty, 1 coat of primer and 2 coats of
+      emulsion
     </div>
 
     <div>Exterior Walls</div>
     <div>
-      Exterior faces of the building will be finished with 1 coat of primer
-      & 2 coats of Emulsion paint with color as per architect design
-    </div>
-
-    <div>Bathroom</div>
-    <div>
-      Glazed/Matte ceramic wall tile of size 1200 x 600mm for a height of
-      2400mm & above false ceiling will be finished with a coat of primer
+      Finished with 1 coat of primer and 2 coats of emulsion paint, with
+      colour as per architect design
     </div>
 
     <div>Kitchen</div>
-    <div>Open Kitchen</div>
-
-    <div>Washing Machine Area</div>
-    <div>
-      Glazed/Matte ceramic wall tile of size 600 x 600mm for a height of
-      1200mm from finished floor level (wherever applicable)
-    </div>
-
-    <div>Toilet Ceiling</div>
-    <div>Grid type false ceiling</div>
+    <div>Open kitchen</div>
   </div>
 
   {/* FLOOR FINISH */}
@@ -86,29 +400,14 @@ export default function () {
       className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
       onClick={onHeadClick}
     >
-      FLOOR FINISH
+      3. FLOOR FINISH
     </div>
 
-    <div>Living & Dining</div>
-    <div>Engineered Marble</div>
+    <div>Private Open Terrace (if applicable)</div>
+    <div>Pressed clay tile finish</div>
 
-    <div>Bedrooms & Kitchen</div>
-    <div>Vitrified tiles of size 1200 x 600 mm</div>
-
-    <div>Master Bedroom</div>
-    <div>Wooden Flooring</div>
-
-    <div>Bathroom</div>
-    <div>Anti-skid ceramic tiles of size 600 x 600mm</div>
-
-    <div>Balcony / Utility</div>
-    <div>Anti-skid ceramic tiles of size 300 x 300mm</div>
-
-    <div>Private Open Terrace</div>
-    <div>Pressed tiles finish</div>
-
-    <div>Corridor</div>
-    <div>Vitrified tiles</div>
+    <div>Car Parking</div>
+    <div>Durable parking tiles</div>
   </div>
 
   {/* KITCHEN, UTILITY & DINING */}
@@ -117,67 +416,22 @@ export default function () {
       className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
       onClick={onHeadClick}
     >
-      KITCHEN, UTILITY & DINING
+      4. KITCHEN, UTILITY & DINING
     </div>
 
-    <div>Kitchen</div>
-    <div>Open Kitchen</div>
-
-    <div>Electrical Points</div>
+    <div>Kitchen / Utility</div>
     <div>
-      Points for chimney, washing machine, dishwasher & water purifier
+      Open kitchen/utility (plumbing and electrical provision will be
+      provided)
     </div>
 
-    <div>CP Fittings</div>
-    <div>Kohler / American Standard / equivalent will be provided</div>
-
-    <div>Sink</div>
-    <div>Single bowl SS sink with drain board</div>
+    <div>Electrical points</div>
+    <div>
+      Chimney, washing machine, dishwasher and water purifier
+    </div>
 
     <div>Dining Washbasin</div>
-    <div>Based on architect’s design intent wherever applicable</div>
-  </div>
-
-  {/* BALCONY */}
-  <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
-    <div
-      className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
-      onClick={onHeadClick}
-    >
-      BALCONY
-    </div>
-
-    <div>Handrail</div>
-    <div>MS handrail as per architect’s design</div>
-  </div>
-
-  {/* BATHROOMS */}
-  <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
-    <div
-      className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
-      onClick={onHeadClick}
-    >
-      BATHROOMS
-    </div>
-
-    <div>Sanitary Fixtures</div>
-    <div>Kohler / American Standard / equivalent will be provided</div>
-
-    <div>CP Fittings</div>
-    <div>Kohler / American Standard / equivalent will be provided</div>
-
-    <div>Master Bedroom Bathroom</div>
-    <div>
-      Wall mounted WC with cistern, Health faucet, Single lever diverter,
-      Rain Shower along with hand shower with shower partition and a
-      Counter mount wash basin
-    </div>
-
-    <div>Other Bathrooms</div>
-    <div>
-      Wall mounted WC with cistern, Health faucet, Single lever diverter,
-      Overhead shower with a Counter mount wash basin
-    </div>
+    <div>Countertop wash basin</div>
   </div>
 
   {/* JOINERY */}
@@ -186,70 +440,11 @@ export default function () {
       className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
       onClick={onHeadClick}
     >
-      JOINERY
+      5. JOINERY
     </div>
 
-    <div>Main Door</div>
-    <div>
-      Good quality full wrap wooden frame with veneer finish door of size
-      1200 x 2400mm
-    </div>
-
-    <div>Main Door Ironmongeries</div>
-    <div>
-      Digital lock compatible with automation, tower bolts, door viewer &
-      door stopper
-    </div>
-
-    <div>Bedroom Doors</div>
-    <div>
-      Good quality wooden frame with laminated door of size 900 x 2400mm
-    </div>
-
-    <div>Bedroom Door Ironmongeries</div>
-    <div>
-      Yale / Godrej or equivalent lock, door stopper, door bush, tower bolt,
-      etc.
-    </div>
-
-    <div>Bathroom Doors</div>
-    <div>
-      Good quality WPC frame with laminated door of size 750 x 2400mm with
-      waterproofing on inner side
-    </div>
-
-    <div>Bathroom Door Ironmongeries</div>
-    <div>
-      Thumb turn lock of Godrej / equivalent, door bush, etc.
-    </div>
-  </div>
-
-  {/* WINDOWS */}
-  <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
-    <div
-      className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
-      onClick={onHeadClick}
-    >
-      WINDOWS
-    </div>
-
-    <div>Windows</div>
-    <div>
-      UPVC / Aluminium sliding windows with mosquito mesh, see-through plain
-      glass and without grills
-    </div>
-
-    <div>French Doors</div>
-    <div>
-      UPVC / Aluminium frame and doors with toughened glass including
-      mosquito mesh
-    </div>
-
-    <div>Ventilators</div>
-    <div>
-      UPVC / Aluminium frame of fixed louvered / open-able shutter for ODU
-      access
-    </div>
+    <div>Terrace Doors</div>
+    <div>Steel doors</div>
   </div>
 
   {/* ELECTRICAL POINTS */}
@@ -258,55 +453,48 @@ export default function () {
       className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
       onClick={onHeadClick}
     >
-      ELECTRICAL POINTS
+      6. ELECTRICAL POINTS
     </div>
 
     <div>Power Supply</div>
-    <div>3 PHASE power supply connection</div>
+    <div>3-phase power supply connection</div>
 
     <div>Safety Device</div>
-    <div>MCB & ELCB (Earth Leakage Circuit Breaker)</div>
+    <div>MCB and RCCB protection</div>
 
     <div>Switches & Sockets</div>
-    <div>Modular box & modular switches & sockets of good quality IS brand</div>
+    <div>
+      Legrand / equivalent modular box, modular switches and sockets
+    </div>
 
     <div>Wires</div>
     <div>
-      Fire Retardant Low Smoke (FRLS) copper wire of a good quality IS brand
+      Fire Retardant Low Smoke (FRLS) copper wire of a good-quality IS brand
     </div>
-
-    <div>Automation</div>
-    <div>For all lighting & fan control</div>
-
-    <div>Mobile Charging Dock</div>
-    <div>Mobile charging dock provided in Living & Bed 1</div>
 
     <div>Hob Point</div>
     <div>Point provided in the kitchen</div>
 
-    <div>DTH / TV Points</div>
-    <div>Point in Living & all bedrooms</div>
+    <div>DTH/TV Points</div>
+    <div>DTH point will be given in Living and all Bedrooms</div>
 
-    <div>Telephone</div>
-    <div>Point in Living & Master Bedroom</div>
-
-    <div>Data</div>
-    <div>Point in Living & Master Bedroom</div>
+    <div>Internet / FTTH</div>
+    <div>Provision will be given in Living</div>
 
     <div>Split Air Conditioner</div>
-    <div>Point in Living & all Bedrooms</div>
+    <div>Point in living and all Bedrooms</div>
+
+    <div>Home Automation</div>
+    <div>Lighting and fans</div>
 
     <div>Exhaust Fan</div>
     <div>Point will be given in all bathrooms</div>
 
-    <div>Sensor Lights</div>
-    <div>Provided in all bathrooms</div>
-
-    <div>Geyser</div>
-    <div>Geyser point will be provided in all bathrooms</div>
+    <div>Solar Water Heater</div>
+    <div>100 L solar water heater will be provided</div>
 
     <div>Back-up</div>
-    <div>1.5 Kw power backup</div>
+    <div>UPS provision for lighting loads</div>
   </div>
 </section>
 <section
@@ -553,7 +741,7 @@ electrical provision will be provided)</div>
     <div>Provided in car parking</div>
   </div>
 </section>
-<section
+{/* <section
   id="spec-table"
   className="container mx-auto lg:w-2/3 grid items-stretch justify-stretch gap-6 px-4 py-12"
 >
@@ -562,7 +750,7 @@ electrical provision will be provided)</div>
   </h4>
 
   {/* STRUCTURE */}
-  <div
+  {/* <div
     className="tb-heading w-full grid grid-cols-2 gap-px justify-center selected"
     onClick={onHeadClick}
   >
@@ -588,10 +776,10 @@ electrical provision will be provided)</div>
 
     <div>ATT</div>
     <div>Anti-termite treatment will be provided</div>
-  </div>
+  </div> */}
 
   {/* FLOOR FINISHES */}
-  <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
+  {/* <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
     <div
       className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
       onClick={onHeadClick}
@@ -615,11 +803,11 @@ electrical provision will be provided)</div>
     <div>Durable parking tiles</div>
 
     <div>Open Terrace</div>
-    <div>Weather-resistant pressed clay tiles</div>
-  </div>
+    <div>Weather-resistant pressed clay tiles</div> */}
+  {/* </div> */}
 
   {/* WALL & CEILING FINISHES */}
-  <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
+  {/* <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
     <div
       className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
       onClick={onHeadClick}
@@ -637,10 +825,10 @@ electrical provision will be provided)</div>
 
     <div>Bathrooms</div>
     <div>Wall dado – up to 2100mm from FFL</div>
-  </div>
+  </div> */}
 
   {/* KITCHEN */}
-  <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
+  {/* <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
     <div
       className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
       onClick={onHeadClick}
@@ -657,10 +845,10 @@ electrical provision will be provided)</div>
     <div>
       Open kitchen – only walls & electrical / plumbing provisions
     </div>
-  </div>
+  </div> */}
 
   {/* UTILITY */}
-  <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
+  {/* <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
     <div
       className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
       onClick={onHeadClick}
@@ -683,10 +871,10 @@ electrical provision will be provided)</div>
     <div>
       For sink faucet, dishwasher, RO purifier and washing machine
     </div>
-  </div>
+  </div> */}
 
   {/* STAIRCASE */}
-  <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
+  {/* <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
     <div
       className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
       onClick={onHeadClick}
@@ -696,10 +884,10 @@ electrical provision will be provided)</div>
 
     <div>Staircase</div>
     <div>Granite flooring, MS handrails with wooden top</div>
-  </div>
+  </div> */}
 
   {/* BATHROOM */}
-  <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
+  {/* <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
     <div
       className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
       onClick={onHeadClick}
@@ -717,10 +905,10 @@ electrical provision will be provided)</div>
 
     <div>Cistern</div>
     <div>GEBERIT tanks & concealed cisterns</div>
-  </div>
+  </div> */}
 
   {/* DOORS */}
-  <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
+  {/* <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
     <div
       className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
       onClick={onHeadClick}
@@ -745,10 +933,10 @@ electrical provision will be provided)</div>
 
     <div>External Doors</div>
     <div>Weather-proof & secure doors</div>
-  </div>
+  </div> */}
 
   {/* WINDOWS & FRENCH DOORS */}
-  <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
+  {/* <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
     <div
       className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
       onClick={onHeadClick}
@@ -764,10 +952,10 @@ electrical provision will be provided)</div>
 
     <div>Ventilators</div>
     <div>UPVC frames with louvered glass panes</div>
-  </div>
+  </div> */}
 
   {/* ELECTRICAL FIXTURES & FITTINGS */}
-  <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
+  {/* <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
     <div
       className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
       onClick={onHeadClick}
@@ -798,10 +986,10 @@ electrical provision will be provided)</div>
 
     <div>Power Backup</div>
     <div>UPS provision will be provided</div>
-  </div>
+  </div> */}
 
   {/* ADDITIONAL FEATURES */}
-  <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
+  {/* <div className="tb-heading w-full grid grid-cols-2 gap-px justify-center">
     <div
       className="col-span-2 text-center primary-btn px-4 py-2 rounded-sm"
       onClick={onHeadClick}
@@ -822,8 +1010,8 @@ electrical provision will be provided)</div>
 
     <div>Landscaping</div>
     <div>External hard / soft landscaping</div>
-  </div>
-</section>
+  </div> */}
+{/* </section> */} 
     </div>
   );
 }

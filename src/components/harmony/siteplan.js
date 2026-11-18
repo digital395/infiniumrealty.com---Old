@@ -5,47 +5,44 @@ import "react-responsive-carousel/lib/styles/carousel.min.css";
 
 export default function () {
   const [activeG, setActiveG] = useState(2);
-const villa = [
-  "/images/projects/harmony/floorplan/villa/1.webp",
-  "/images/projects/harmony/floorplan/villa/2.webp",
-  "/images/projects/harmony/floorplan/villa/3.webp",
-  "/images/projects/harmony/floorplan/villa/4.webp",
-  "/images/projects/harmony/floorplan/villa/5.webp",
-  "/images/projects/harmony/floorplan/villa/6.webp",
-  "/images/projects/harmony/floorplan/villa/7.webp",
-  "/images/projects/harmony/floorplan/villa/8.webp",
-  "/images/projects/harmony/floorplan/villa/9.webp",
-  "/images/projects/harmony/floorplan/villa/10.webp",
-  "/images/projects/harmony/floorplan/villa/11.webp",
-  "/images/projects/harmony/floorplan/villa/12.webp",
-  "/images/projects/harmony/floorplan/villa/13.webp",
-  "/images/projects/harmony/floorplan/villa/14.webp",
-  "/images/projects/harmony/floorplan/villa/15.webp",
-  "/images/projects/harmony/floorplan/villa/16.webp",
-  "/images/projects/harmony/floorplan/villa/17.webp",
-  "/images/projects/harmony/floorplan/villa/18.webp",
-  "/images/projects/harmony/floorplan/villa/19.webp",
-  "/images/projects/harmony/floorplan/villa/20.webp",
-  "/images/projects/harmony/floorplan/villa/21.webp",
-  "/images/projects/harmony/floorplan/villa/22.webp",
-  "/images/projects/harmony/floorplan/villa/23.webp",
-  "/images/projects/harmony/floorplan/villa/24.webp",
-  "/images/projects/harmony/floorplan/villa/25.webp",
-  "/images/projects/harmony/floorplan/villa/26.webp",
-  "/images/projects/harmony/floorplan/villa/27.webp",
-  "/images/projects/harmony/floorplan/villa/28.webp",
-];
-const apartment = [
-  "/images/projects/harmony/floorplan/apartment/1.webp",
-  "/images/projects/harmony/floorplan/apartment/2.webp",
-  "/images/projects/harmony/floorplan/apartment/3.webp",
-  "/images/projects/harmony/floorplan/apartment/4.webp",
-  "/images/projects/harmony/floorplan/apartment/5.webp",
- ];
- const master = [
-  "/images/projects/harmony/floorplan/master/1.webp",
-
- ];
+  const villa = [
+    "/images/projects/harmony/floorplan/villa/1.webp",
+    "/images/projects/harmony/floorplan/villa/2.webp",
+    "/images/projects/harmony/floorplan/villa/3.webp",
+    "/images/projects/harmony/floorplan/villa/4.webp",
+    "/images/projects/harmony/floorplan/villa/5.webp",
+    "/images/projects/harmony/floorplan/villa/6.webp",
+    "/images/projects/harmony/floorplan/villa/7.webp",
+    "/images/projects/harmony/floorplan/villa/8.webp",
+    "/images/projects/harmony/floorplan/villa/9.webp",
+    "/images/projects/harmony/floorplan/villa/10.webp",
+    "/images/projects/harmony/floorplan/villa/11.webp",
+    "/images/projects/harmony/floorplan/villa/12.webp",
+    "/images/projects/harmony/floorplan/villa/13.webp",
+    "/images/projects/harmony/floorplan/villa/14.webp",
+    "/images/projects/harmony/floorplan/villa/15.webp",
+    "/images/projects/harmony/floorplan/villa/16.webp",
+    "/images/projects/harmony/floorplan/villa/17.webp",
+    "/images/projects/harmony/floorplan/villa/18.webp",
+    "/images/projects/harmony/floorplan/villa/19.webp",
+    "/images/projects/harmony/floorplan/villa/20.webp",
+    "/images/projects/harmony/floorplan/villa/21.webp",
+    "/images/projects/harmony/floorplan/villa/22.webp",
+    "/images/projects/harmony/floorplan/villa/23.webp",
+    "/images/projects/harmony/floorplan/villa/24.webp",
+    "/images/projects/harmony/floorplan/villa/25.webp",
+    "/images/projects/harmony/floorplan/villa/26.webp",
+    "/images/projects/harmony/floorplan/villa/27.webp",
+    "/images/projects/harmony/floorplan/villa/28.webp",
+  ];
+  const apartment = [
+    "/images/projects/harmony/floorplan/apartment/1.webp",
+    "/images/projects/harmony/floorplan/apartment/2.webp",
+    "/images/projects/harmony/floorplan/apartment/3.webp",
+    "/images/projects/harmony/floorplan/apartment/4.webp",
+    "/images/projects/harmony/floorplan/apartment/5.webp",
+  ];
+  const master = ["/images/projects/harmony/floorplan/master/1.webp"];
   const renderPrevArrows = (onClickHandler, hasPrev, label) => {
     return (
       hasPrev && (
@@ -136,107 +133,114 @@ const apartment = [
         </button>
       </div>
 
-      <div className={`${activeG == 1 ? "block" : "hidden"}`}>
+      <div
+        className={`${activeG == 1 ? "block" : "hidden"} px-4 md:px-8 lg:px-12`}
+      >
         <Carousel
-  showArrows={true}
-  className="relative mx-auto w-full px-4"
-  autoPlay={false}
-  verticalSwipe="standard"
-  swipeable={true}
-  preventMovementUntilSwipeScrollTolerance={true}
-  swipeScrollTolerance={50}
-  showThumbs={false}
-  showIndicators={false}
-  renderArrowNext={renderNextArrows}
-  renderArrowPrev={renderPrevArrows}
-  infiniteLoop={true}
-  showStatus={false}
->
-  {apartment.map((src, index) => (
-    <div
-      key={src}
-      className="relative mx-auto flex h-[350px] w-full items-center justify-center bg-white lg:w-2/3 md:h-[600px]"
-    >
-      <Image
-        priority={index === 0}
-        className="rounded-xl object-contain"
-        alt={`Villa Floor Plan ${index + 1}`}
-        fill
-        sizes="(max-width: 1024px) 100vw, 66vw"
-        src={src}
-      />
-    </div>
-  ))}
-</Carousel>
-       
+          showArrows={true}
+          className="relative mx-auto w-full"
+          autoPlay={false}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showThumbs={false}
+          showIndicators={false}
+          renderArrowNext={renderNextArrows}
+          renderArrowPrev={renderPrevArrows}
+          infiniteLoop={true}
+          showStatus={false}
+        >
+          {apartment.map((src, index) => (
+            <div
+              key={src}
+              className="relative mx-auto flex h-[350px] w-full items-center justify-center md:h-[500px] lg:w-2/3"
+            >
+              <div className="relative h-full w-full">
+                <Image
+                  priority={index === 0}
+                  src={src}
+                  alt={`Villa Floor Plan ${index + 1}`}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 66vw"
+                  className="object-contain object-center"
+                />
+              </div>
+            </div>
+          ))}
+        </Carousel>
       </div>
 
       <div className={`${activeG == 2 ? "block" : "hidden"}`}>
-   <Carousel
-  showArrows={true}
-  className="relative mx-auto w-full px-4"
-  autoPlay={false}
-  verticalSwipe="standard"
-  swipeable={true}
-  preventMovementUntilSwipeScrollTolerance={true}
-  swipeScrollTolerance={50}
-  showThumbs={false}
-  showIndicators={false}
-  renderArrowNext={renderNextArrows}
-  renderArrowPrev={renderPrevArrows}
-  infiniteLoop={true}
-  showStatus={false}
->
-  {villa.map((src, index) => (
-    <div
-      key={src}
-      className="relative mx-auto flex h-[350px] w-full items-center justify-center bg-white lg:w-2/3 md:h-[600px]"
-    >
-      <Image
-        priority={index === 0}
-        className="rounded-2xl object-contain"
-        alt={`Villa Floor Plan ${index + 1}`}
-        fill
-        sizes="(max-width: 1024px) 100vw, 66vw"
-        src={src}
-      />
-    </div>
-  ))}
-</Carousel>
+        <Carousel
+          showArrows={true}
+          className="relative mx-auto w-full"
+          autoPlay={false}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showThumbs={false}
+          showIndicators={false}
+          renderArrowNext={renderNextArrows}
+          renderArrowPrev={renderPrevArrows}
+          infiniteLoop={true}
+          showStatus={false}
+        >
+          {villa.map((src, index) => (
+            <div
+              key={src}
+              className="relative mx-auto flex h-[350px] w-full items-center justify-center md:h-[600px] lg:w-2/3"
+            >
+              <div className="relative h-full w-full px-3 md:px-5">
+                <Image
+                  priority={index === 0}
+                  className="rounded-2xl object-contain object-center"
+                  alt={`Villa Floor Plan ${index + 1}`}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 66vw"
+                  src={src}
+                />
+              </div>
+            </div>
+          ))}
+        </Carousel>
       </div>
 
       <div className={`${activeG == 4 ? "block" : "hidden"}`}>
-   <Carousel
-  showArrows={true}
-  className="relative mx-auto w-full px-4"
-  autoPlay={false}
-  verticalSwipe="standard"
-  swipeable={true}
-  preventMovementUntilSwipeScrollTolerance={true}
-  swipeScrollTolerance={50}
-  showThumbs={false}
-  showIndicators={false}
-  renderArrowNext={renderNextArrows}
-  renderArrowPrev={renderPrevArrows}
-  infiniteLoop={true}
-  showStatus={false}
->
-  {master.map((src, index) => (
-    <div
-      key={src}
-      className="relative mx-auto flex h-[350px] w-full items-center justify-center bg-white lg:w-2/3 md:h-[600px]"
-    >
-      <Image
-        priority={index === 0}
-        className="rounded-2xl object-contain"
-        alt={`Villa Floor Plan ${index + 1}`}
-        fill
-        sizes="(max-width: 1024px) 100vw, 66vw"
-        src={src}
-      />
-    </div>
-  ))}
-</Carousel>
+        <Carousel
+          showArrows={true}
+          className="relative mx-auto w-full"
+          autoPlay={false}
+          verticalSwipe="standard"
+          swipeable={true}
+          preventMovementUntilSwipeScrollTolerance={true}
+          swipeScrollTolerance={50}
+          showThumbs={false}
+          showIndicators={false}
+          renderArrowNext={renderNextArrows}
+          renderArrowPrev={renderPrevArrows}
+          infiniteLoop={true}
+          showStatus={false}
+        >
+          {master.map((src, index) => (
+            <div
+              key={src}
+              className="relative mx-auto flex h-[350px] w-full items-center justify-center md:h-[600px] lg:w-2/3"
+            >
+              <div className="relative h-full w-full px-3 md:px-5">
+                <Image
+                  priority={index === 0}
+                  className="rounded-2xl object-contain object-center"
+                  alt={`Master Floor Plan ${index + 1}`}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 66vw"
+                  src={src}
+                />
+              </div>
+            </div>
+          ))}
+        </Carousel>
       </div>
     </section>
   );

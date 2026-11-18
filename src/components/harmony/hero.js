@@ -52,7 +52,9 @@ export default function () {
           <p className="py-2 px-4 border border-gray-500 rounded-xl self-center font-semibold">
             <span className="flex gap-2 items-center text-xl">
               <Location fill="#6b422f" />
-              <span className="py-1 px-2 text-xl">Off.Avinashi Road, opp. Reeds World School</span>
+              <span className="py-1 px-2 text-xl">
+                Off.Avinashi Road, opp. Reeds World School
+              </span>
             </span>
           </p>
           <div className="flex flex-col md:flex-row gap-3 opacity-70 justify-center text-[16px] text-black">
@@ -98,8 +100,6 @@ export default function () {
               priority // Optional: forces immediate loading
               quality={75} // Lower quality (default is 75); reduce to 60–70 for faster load
             />
-
-          
           </div>
           <div className="flex flex-col lg:flex-row gap-4 items-center justify-center">
             <button
@@ -140,13 +140,14 @@ export default function () {
               src="/images/projects/harmony/hero.webp"
               className="object-cover object-center max-h-[600px] w-[100%]"
             />
-          
           </div>
           <div className="w-full flex flex-col items-start">
             <p className="w-full py-4 border-b border-gray-400 font-semibold">
               <span className="flex gap-2 items-center text-xl">
                 <Location fill="#6b422f" />
-                <span className="py-2 px-1 text-2xl">Off.Avinashi Road, opp. Reeds World School</span>
+                <span className="py-2 px-1 text-2xl">
+                  Off.Avinashi Road, opp. Reeds World School
+                </span>
               </span>
             </p>
             <p className="w-full py-4 border-b border-gray-400 font-normal">
@@ -200,24 +201,43 @@ export default function () {
           </div>
         </div>
       </div>
-      {showPopup && (
-        <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/60 p-4">
-          <div
-            className="relative w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-lg"
-            style={{ backgroundColor: "#292465" }}
-          >
-            <button
-              type="button"
-              onClick={() => setShowPopup(false)}
-              className="absolute right-4 top-4 z-20 flex h-8 w-8 items-center justify-center rounded-full bg-black/70 text-xl text-white"
-            >
-              ×
-            </button>
+     {showPopup && (
+  <div
+    className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/70 backdrop-blur-sm p-3 sm:p-5"
+    onClick={() => setShowPopup(false)}
+  >
+    <div
+      className="relative w-full max-w-4xl max-h-[92vh] overflow-y-auto rounded-2xl shadow-2xl"
+      style={{ backgroundColor: "#292465" }}
+      onClick={(e) => e.stopPropagation()}
+    >
+      {/* Close Button */}
+      <button
+        type="button"
+        onClick={() => setShowPopup(false)}
+        aria-label="Close"
+        className="
+          absolute right-4 top-4 z-30
+          flex h-10 w-10 items-center justify-center
+          rounded-full
+          bg-black/40
+          text-2xl font-light text-white
+          transition-all duration-200
+          hover:bg-white hover:text-[#292465]
+          hover:scale-105
+        "
+      >
+        ×
+      </button>
 
-            <QueryForm showBG={false} onSuccess={handleBrochureSuccess} />
-          </div>
-        </div>
-      )}
+      {/* Existing Form - UI untouched */}
+      <QueryForm
+        showBG={false}
+        onSuccess={handleBrochureSuccess}
+      />
+    </div>
+  </div>
+)}
     </section>
   );
 }
