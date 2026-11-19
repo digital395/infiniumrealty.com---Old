@@ -6,7 +6,7 @@ export default function () {
       area: "2316 sq.ft.",
       price: "2.37 Crs",
       launchPrice: "2.26 Crs",
-      specialOffer: "11L",
+      specialOffer: "11 L",
     },
     {
       bhk: "3 BHK",
@@ -14,7 +14,7 @@ export default function () {
       area: "2681 sq.ft.",
       price: "3.12 Crs",
       launchPrice: "2.99 Crs",
-      specialOffer: "13L",
+      specialOffer: "13 L",
     },
     {
       bhk: "4 BHK",
@@ -22,7 +22,7 @@ export default function () {
       area: "3716 sq.ft.",
       price: "4.33 Crs",
       launchPrice: "4.14 Crs",
-      specialOffer: "19L",
+      specialOffer: "19 L",
     },
   ];
 
@@ -33,7 +33,7 @@ export default function () {
       area: "1481 sq.ft.",
       price: "1.15 Crs",
       launchPrice: "1.07 Crs",
-      specialOffer: "8L",
+      specialOffer: "8 L",
     },
     {
       bhk: "3 BHK",
@@ -41,7 +41,7 @@ export default function () {
       area: "1764 sq.ft.",
       price: "1.37 Crs",
       launchPrice: "1.28 Crs",
-      specialOffer: "9L",
+      specialOffer: "9 L",
     },
   ];
 
