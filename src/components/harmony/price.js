@@ -51,7 +51,7 @@ export default function () {
 
         <div className="flex flex-col items-center gap-2 py-2 px-4">
           <p className="subheading capitalize text-2xl md:text-5xl font-bold mb-2">
-            Configuration
+            Configuration Table
           </p>
         </div>
 
