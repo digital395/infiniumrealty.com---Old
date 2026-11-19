@@ -2,7 +2,7 @@ export default function () {
   const villas = [
     {
       bhk: "3 BHK",
-      unitType: "Executive Town Villa",
+      unitType: "Executive Villa",
       area: "2316 sq.ft.",
       price: "2.37 Crs",
       launchPrice: "2.26 Crs",
