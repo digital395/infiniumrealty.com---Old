@@ -90,6 +90,7 @@ export default function () {
           </p>
         </div>
         <div className="flex flex-col items-center gap-6 w-full lg:w-[60%] py-5">
+           <span className="text-sm">Rera ID: TNRERA/11/BLG/0373/2026</span>
           <div className="relative">
             <Image
               src="/images/projects/harmony/hero.webp"
@@ -135,6 +136,7 @@ export default function () {
           <p className="text-2xl text-center">
             Where Life Finds Its Own Rhythm
           </p>
+           <span className="text-sm">Rera ID: TNRERA/11/BLG/0373/2026</span>
           <div className="relative">
             <img
               src="/images/projects/harmony/hero.webp"
