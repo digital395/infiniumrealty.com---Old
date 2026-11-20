@@ -8,6 +8,12 @@ import "react-responsive-carousel/lib/styles/carousel.min.css";
 import { FaChevronLeft, FaChevronRight, FaTimes } from "react-icons/fa";
 
 const bannerItems = [
+  {
+    url: "/projects/infinium-harmony",
+    desktopImage: "/images/banners/harmony-desktop.jpeg",
+    mobileImage: "/images/banners/harmony-phone.jpeg",
+    alt: "Harmony",
+  },
     {
     url: "/projects/4bhk-villas-for-sale-coimbatore-central-16",
     desktopImage: "/images/banners/central-desktop.jpeg",
