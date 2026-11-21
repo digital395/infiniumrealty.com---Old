@@ -70,7 +70,7 @@ export default function () {
               55 Apartments + 35 Villas{" "}
             </span>
             <span className="rounded-2xl border border-gray-500 px-3 py-2">
-              3 BHK Villas from <span className="font-bold">3.2 Crs</span>{" "}
+              3 BHK Villas from <span className="font-bold">2.26 Crs</span>{" "}
               Onwards*
             </span>
           </div>
