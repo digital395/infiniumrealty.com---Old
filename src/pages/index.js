@@ -142,7 +142,7 @@ useEffect(() => {
 
       {/* <Link href="/projects/infinium-sky-9-luxury-2-3bhk-apartments-coimbatore"> */}
         <Image
-          src="/images/banners/roadblock-popup.webp"
+          src="/images/banners/roadblock-popup1.webp"
           className="h-[50vh] lg:h-[80vh] w-auto mx-auto"
           width={1024}
           height={1024}

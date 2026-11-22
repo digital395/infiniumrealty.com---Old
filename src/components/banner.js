@@ -10,8 +10,8 @@ import { FaChevronLeft, FaChevronRight, FaTimes } from "react-icons/fa";
 const bannerItems = [
   {
     url: "/projects/infinium-harmony",
-    desktopImage: "/images/banners/harmony-desktop.jpeg",
-    mobileImage: "/images/banners/harmony-phone.jpeg",
+    desktopImage: "/images/banners/harmony-desktop1.jpeg",
+    mobileImage: "/images/banners/harmony-phone1.jpeg",
     alt: "Harmony",
   },
     {

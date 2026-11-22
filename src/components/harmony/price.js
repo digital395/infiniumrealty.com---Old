@@ -5,7 +5,7 @@ export default function () {
       unitType: "Executive Villa",
       area: "2316 sq.ft.",
       price: "2.37 Crs",
-      launchPrice: "2.26 Crs",
+      launchPrice: "2.40 Crs",
       specialOffer: "11 L",
     },
     {
