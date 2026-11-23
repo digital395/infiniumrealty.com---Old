@@ -139,7 +139,7 @@ export default function () {
            <span className="text-sm">Rera ID: TNRERA/11/BLG/0373/2026</span>
           <div className="relative">
             <img
-              src="/images/projects/harmony/hero.webp"
+              src="/images/projects/harmony/hero2.webp"
               className="object-cover object-center max-h-[600px] w-[100%]"
             />
           </div>
