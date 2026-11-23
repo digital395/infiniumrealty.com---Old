@@ -31,7 +31,7 @@ export default function () {
       bhk: "3 BHK",
       unitType: "Apartment",
       area: "1481 sq.ft.",
-      price: "1.15 Crs",
+      price: "1.10 Crs",
       launchPrice: "1.07 Crs",
       specialOffer: "8 L",
     },

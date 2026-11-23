@@ -51,6 +51,10 @@ export default function ({ isSticky = 0 }) {
 
   const ongoingProjects = [
     {
+      name: "Harmony - Avinashi Road",
+      href: "/projects/infinium-harmony",
+    },
+    {
       name: "Onelife – Vedapatti",
       href: "https://onelifehomes.com/vedapatti/",
     },
@@ -69,8 +73,8 @@ export default function ({ isSticky = 0 }) {
   ];
   const upcomingProjects = [
     {
-      name: "Harmony - Avinashi Road",
-      href: "/projects/infinium-harmony",
+      name: "Infinium SHIS",
+      href: "",
     },
     // {
     //   name: "Harmony Villa",

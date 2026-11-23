@@ -93,7 +93,7 @@ export default function () {
            <span className="text-sm">Rera ID: TNRERA/11/BLG/0373/2026</span>
           <div className="relative">
             <Image
-              src="/images/projects/harmony/hero.webp"
+              src="/images/projects/harmony/hero2.webp"
               alt="Infinium Banner"
               width={1200} // adjust based on actual layout
               height={600}
