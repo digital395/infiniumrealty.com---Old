@@ -56,7 +56,7 @@ export default function ({ isSticky = 0 }) {
     },
     {
       name: "Onelife – Vedapatti",
-      href: "https://onelifehomes.com/vedapatti/",
+      href: "https://onelifehomes.com/",
     },
     {
       name: "Altitude – Ganapathy",
@@ -198,7 +198,7 @@ export default function ({ isSticky = 0 }) {
               className="w-10 md:w-auto"
             />
           </Link>*/}
-          <Link href={"https://onelifehomes.com/vedapatti/"}>
+          <Link href={"https://onelifehomes.com/"}>
             <Image
               src="/images/banners/one-life-logo.png"
               width={120}
