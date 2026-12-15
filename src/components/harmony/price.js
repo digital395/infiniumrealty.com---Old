@@ -5,24 +5,18 @@ export default function () {
       unitType: "Executive Villa",
       area: "2316 sq.ft.",
       price: "2.37 Crs",
-      launchPrice: "2.40 Crs",
-      specialOffer: "11 L",
     },
     {
       bhk: "3 BHK",
       unitType: "Signature Villa",
       area: "2681 sq.ft.",
       price: "3.12 Crs",
-      launchPrice: "2.99 Crs",
-      specialOffer: "13 L",
     },
     {
       bhk: "4 BHK",
       unitType: "Signature Villa",
       area: "3716 sq.ft.",
       price: "4.33 Crs",
-      launchPrice: "4.14 Crs",
-      specialOffer: "19 L",
     },
   ];
 
@@ -32,16 +26,12 @@ export default function () {
       unitType: "Apartment",
       area: "1481 sq.ft.",
       price: "1.10 Crs",
-      launchPrice: "1.07 Crs",
-      specialOffer: "8 L",
     },
     {
       bhk: "3 BHK",
       unitType: "Apartment Grande",
       area: "1764 sq.ft.",
       price: "1.37 Crs",
-      launchPrice: "1.28 Crs",
-      specialOffer: "9 L",
     },
   ];
 
@@ -79,12 +69,6 @@ export default function () {
                   <th className="py-2 px-4 border border-gray-400">
                     Price
                   </th>
-                  <th className="py-2 px-4 border border-gray-400">
-                    Launch Price
-                  </th>
-                  <th className="py-2 px-4 border border-gray-400">
-                    Spl. Offer
-                  </th>
                 </tr>
               </thead>
 
@@ -105,14 +89,6 @@ export default function () {
 
                     <td className="py-2 px-4 border border-gray-400">
                       {villa.price}
-                    </td>
-
-                    <td className="py-2 px-4 border border-gray-400">
-                      {villa.launchPrice}
-                    </td>
-
-                    <td className="py-2 px-4 border border-gray-400">
-                      {villa.specialOffer}
                     </td>
                   </tr>
                 ))}
@@ -162,24 +138,6 @@ export default function () {
                         {villa.price}
                       </td>
                     </tr>
-
-                    <tr>
-                      <th className="p-4 border border-gray-400 text-start">
-                        Launch Price
-                      </th>
-                      <td className="p-4 border border-gray-400 text-start">
-                        {villa.launchPrice}
-                      </td>
-                    </tr>
-
-                    <tr>
-                      <th className="p-4 border border-gray-400 text-start">
-                        Spl. Offer
-                      </th>
-                      <td className="p-4 border border-gray-400 text-start">
-                        {villa.specialOffer}
-                      </td>
-                    </tr>
                   </tbody>
                 </table>
               ))}
@@ -214,14 +172,6 @@ export default function () {
                   <th className="py-2 px-4 border border-gray-400">
                     Price
                   </th>
-
-                  <th className="py-2 px-4 border border-gray-400">
-                    Launch Price
-                  </th>
-
-                  <th className="py-2 px-4 border border-gray-400">
-                    Spl. Offer
-                  </th>
                 </tr>
               </thead>
 
@@ -242,14 +192,6 @@ export default function () {
 
                     <td className="py-2 px-4 border border-gray-400">
                       {apartment.price}
-                    </td>
-
-                    <td className="py-2 px-4 border border-gray-400">
-                      {apartment.launchPrice}
-                    </td>
-
-                    <td className="py-2 px-4 border border-gray-400">
-                      {apartment.specialOffer}
                     </td>
                   </tr>
                 ))}
@@ -297,24 +239,6 @@ export default function () {
                       </th>
                       <td className="p-4 border border-gray-400 text-start">
                         {apartment.price}
-                      </td>
-                    </tr>
-
-                    <tr>
-                      <th className="p-4 border border-gray-400 text-start">
-                        Launch Price
-                      </th>
-                      <td className="p-4 border border-gray-400 text-start">
-                        {apartment.launchPrice}
-                      </td>
-                    </tr>
-
-                    <tr>
-                      <th className="p-4 border border-gray-400 text-start">
-                        Spl. Offer
-                      </th>
-                      <td className="p-4 border border-gray-400 text-start">
-                        {apartment.specialOffer}
                       </td>
                     </tr>
                   </tbody>
