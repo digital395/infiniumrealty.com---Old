@@ -73,7 +73,7 @@ export default function ({ isSticky = 0 }) {
   ];
   const upcomingProjects = [
     {
-      name: "Infinium SHIS",
+      name: "Infinium SIHS",
       href: "",
     },
     // {
